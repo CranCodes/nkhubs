@@ -1,5 +1,5 @@
--- LUAOBF-33MHX | Obfuscated Lua script | 2026-11-16
-local function _d449q3(b,k)
+-- LUAOBF-5PQTO | Obfuscated Lua script | 2026-11-26
+local function _d4hg8s(b,k)
   local n=#k
   if n==0 then return "" end
   local o={}
@@ -20,16 +20,17 @@ local function _d449q3(b,k)
   end
   return table.concat(o)
 end
-local _i = game:GetService(_d449q3({58,56,34,25,15,38,48},{106,84,67,96}))
-local _t = game:GetService(_d449q3({31,85,95,5,11,25,78,63,82,105,18,48,1,87,41,67},{74,38,58,119,66,119,62}))
-local _s = game:GetService(_d449q3({10,5,55,21,91,62,59,0,36,25,86,8},{94,114,82,112,53,109}))
-local _n = game:GetService(_d449q3({102,94,27,70,19,35,57,95,81,95,56,94,21,50,57,76,81},{52,59,107,42,122,64,88,43}))
-local _o = game:GetService(_d449q3({46,95,76,121,25,88,84,67,31,79},{124,42,34,42}))
-local _f = game:GetService(_d449q3({108,58,56,64,94,72,86,6,57,81,89},{58,83,74,52,43,41}))
-local _c = _i.LocalPlayer
-local _q = _c:WaitForChild(_d449q3({43,93,53,16,91,14,31,14,88},{123,49,84,105,62,124,88}))
+local _e = game:GetService(_d4hg8s({1,94,16,23,8,58,34},{81,50,113,110,109,72}))
+local _c = game:GetService(_d4hg8s({51,33,54,12,38,9,17,19,38,0,27,29,17,8,5,55},{102,82,83,126,111,103,97}))
+local _t = game:GetService(_d4hg8s({122,5,20,42,64,33,20,61,88,27,18,42},{46,114,113,79}))
+local _m = game:GetService(_d4hg8s({127,68,93,55,52,10,76,85,72,63,14,29,66,83,76,60,56},{45,33,45,91,93,105}))
+local _p = game:GetService(_d4hg8s({26,62,24,112,14,63,62,34,21,70},{72,75,118,35,107,77}))
+local _u = game:GetService(_d4hg8s({48,56,3,27,24,63,16,36,57,11},{99,76,98,105,108,90,98}))
+local _b = game:GetService(_d4hg8s({123,79,62,73,24,48,88,112,94,67,62},{45,38,76,61,109,81,52,37}))
+local _d = _e.LocalPlayer
+local _s = _d:WaitForChild(_d4hg8s({7,58,21,80,50,36,51,92,62},{87,86,116,41}))
 
-local _k = {
+local _r = {
 	TELEPORT_DELAY = 5, 
 	PROMPT_DELAY = 2, 
 	SETTLE_TIME = 0.3, 
@@ -37,7 +38,7 @@ local _k = {
 	FAST_SETTLE_TIME = 0.15,
 	FAST_PROMPT_DELAY = 0.5,
 	FAST_TELEPORT_DELAY = 1.5, 
-	WORKBENCH_NAME = _d449q3({19,56,63,51,47,67,38,59,44},{68,87,77,88,77,38,72,88}), 
+	WORKBENCH_NAME = _d4hg8s({42,70,91,24,63,24,71,74,27},{125,41,41,115,93}), 
 	WORKBENCH_WAIT = 1.5,
 	FAST_WORKBENCH_WAIT = 0.75,
 	NODES_PER_DIM_O = 7, 
@@ -47,14 +48,14 @@ local _k = {
 	HEIGHT_OFFSET = Vector3.new(0, 4, 0),
 	HIDDEN_OFFSET_MAX = 8, 
 	HIDDEN_SAFETY_MARGIN = 1.5, 
-	DIM_O_PREFIX = _d449q3({51,47,92,6},{119,70,49,89,108,87,124}),
+	DIM_O_PREFIX = _d4hg8s({7,76,40,0},{67,37,69,95,75,85}),
 	LIST_REFRESH = 1.5,
 	AUTO_TAKE_ALL = true,
 	LOOT_TAKE_DELAY = 0.3,
 	CHEST_FOLLOWS_FAST_MODE = false,
 	LOADING_GUI_NAMES = {},
-	LOADING_NAME_KEYWORDS = { _d449q3({61,20,14,60,79,70,28},{81,123,111,88,38,40,123,70}), _d449q3({33,75,10,32,62,71,25,33,40,74},{77,36,107,68}), _d449q3({5,92,9,70,2,71,28,65,30,64},{113,46,104,40}), _d449q3({0,10,82,0,25,15,93,34,7,12,76,0,12,14},{116,111,62,101,105,96,47,86}) },
-	LOADING_TEXT_KEYWORDS = { _d449q3({84,3,79,29,57,40,4,83,14,67,8},{36,111,42,124,74,77,36}), _d449q3({52,74,28,93,94,86,63},{88,37,125,57,55,56}) },
+	LOADING_NAME_KEYWORDS = { _d4hg8s({32,64,38,3,61,0,30},{76,47,71,103,84,110,121,40}), _d4hg8s({14,55,33,2,53,1,42,37,3,40},{98,88,64,102,70}), _d4hg8s({37,42,91,64,21,16,50,56,55,84},{81,88,58,46,102,121,70}), _d4hg8s({49,91,6,61,17,92,55,74,25,59,19,86,32,80},{69,62,106,88,97,51}) },
+	LOADING_TEXT_KEYWORDS = { _d4hg8s({1,89,52,48,2,80,113,38,16,92,37},{113,53,81,81}), _d4hg8s({70,60,17,95,64,68,52},{42,83,112,59,41}) },
 	EXPANDED_HEIGHT = 680,
 	COLLAPSED_HEIGHT = 28,
 	CRAFT_DELAY = 0.4,
@@ -73,16 +74,30 @@ local _k = {
 	SCAN_WAIT = 0.4,
 	SCAN_MAX_CYCLES = 3,
 	FIRE_INTERVAL = 0.3,
-	AIM_PART_PRIORITY = { _d449q3({127,23,92,49},{55,114,61,85}), _d449q3({63,28,64,17},{125,115,36,104}) },
+	AIM_PART_PRIORITY = { _d4hg8s({3,51,47,4},{75,86,78,96,63,67,88}), _d4hg8s({104,76,33,90},{42,35,69,35,58,70}) },
 	
 	
-	CRONENBURG_NAME = _d449q3({114,3,73,95,78,95,19,67,67,76},{49,113,38,49,43}),
-	CRONENBURG_FOLDER = _d449q3({121,26,27,59,78,29,12,63,73},{58,104,126,90}),
+	CRONENBURG_NAME = _d4hg8s({31,28,55,6,2,11,16,57,28,63},{92,110,88,104,103,101,114}),
+	CRONENBURG_FOLDER = _d4hg8s({98,16,73,52,90,39,83,7,95},{33,98,44,85,46,82}),
 	COMBAT_ENGAGE_DISTANCE = 80, 
+	LEAF_FOLDER = _d4hg8s({49,97,102,77,45,29,53,79,70,77,63},{101,38,42,40,76,123}), 
+	LEAF_TOOL = _d4hg8s({24,50,15,30,83,57,70,63,50},{84,87,110,120,115,107,39}),
+	TURKEY_FOLDER = _d4hg8s({21,75,11,64,59,80,51,89,44,73,2,85,45},{94,34,103,44}), 
+	TURKEY_SAFE_DISTANCE = 25, 
+	LASER_SPEED_MIN = 50, 
+	LASER_SPEED_MAX = 600,
+	LEAF_FALLING_FOLDER = _d4hg8s({120,97,97,6,28,64,79,73,0,60,73,71,81,2,3},{44,38,39,103,112}), 
+	LEAF_FRONT_DISTANCE = 4, 
+	LEAF_HEIGHT_OFFSET = Vector3.new(0, 3, 0),
+	LEAF_FALLING_TIMEOUT = 2, 
+	LEAF_FALLING_INTERVAL = 0.15,
+	LEAF_SETTLE = 0.2, 
+	LEAF_RAKE_INTERVAL = 0.25, 
+	LEAF_PILE_TIMEOUT = 6, 
 	NPC_SCAN_WAIT = 1.5, 
 	NPC_RESCAN = 5, 
 	
-	LASER_SPEED = 150, 
+	LASER_SPEED = 200, 
 	LEAD_PING_FACTOR = 1, 
 	LEAD_MAX_TIME = 1.5, 
 	LEAD_WARMUP = 0.25, 
@@ -96,51 +111,51 @@ local _k = {
 }
 
 
-local _a = true
-local _x = false
-local _u = false
-local _w = false 
-local _r = false 
-local _d = nil
-local _z = 0 
-local _m = 0
-local _l = nil 
-local _g = {}
-local _p = {}
-local _h = {}
-local _e = {} 
-local _b = {} 
+local _z = true
+local _j = false
+local _f = false
+local _k = false 
+local _y = false 
+local _n = nil
+local _i = 0 
+local _g = 0
+local _h = nil 
+local _w = {}
+local _q = {}
+local _o = {}
+local _v = {} 
+local _l = {} 
 
 
-local _v = function() end
-local _y = function() end
+local _x = function() end
+local _a = function() end
 
 
 
 
-local function isDimO(_bv)
-	return string.sub(_bv, 1, #_k.DIM_O_PREFIX) == _k.DIM_O_PREFIX
+local function isDimO(_wu)
+	return string.sub(_wu, 1, #_r.DIM_O_PREFIX) == _r.DIM_O_PREFIX
 end
 
-local function isDropModel(_jh)
-	return _jh:IsA(_d449q3({127,12,0,31,94},{50,99,100,122}))
+local function isDropModel(_fe)
+	return _fe:IsA(_d4hg8s({57,8,71,24,22},{116,103,35,125,122,46}))
 end
 
-local _j
+local _vf
 do
 	
-	local function dimOwnerId(_dm)
-		local _hv = _dm:GetAttribute(_d449q3({28,59,44,56,30,26,40},{83,76,66,93,108}))
-		return _hv ~= nil and tonumber(_hv) or nil
+	local function dimOwnerId(_xl)
+		local _uy = _xl:GetAttribute(_d4hg8s({12,15,14,56,41,12,39},{67,120,96,93,91,69}))
+		return _uy ~= nil and tonumber(_uy) or nil
 	end
 
 	
-	_j = function()
-		local _oa = workspace:FindFirstChild(_d449q3({63,74,95,91,4,11,46,20,77,65},{123,35,50,62,106,120,71}))
-		if not _oa then return nil end
-		for _cx, _dm in ipairs(_oa:GetChildren()) do
-			if isDimO(_dm.Name) and dimOwnerId(_dm) == _c.UserId then
-				return _dm
+	_vf = function()
+		local _mm = workspace:FindFirstChild(_d4hg8s({61,83,23,11,60,10,83,21,0,33},{121,58,122,110,82}))
+		if not _mm then return nil end
+		for _tp, _xl in ipairs(_mm:GetChildren()) do
+			if isDimO(_xl.Name) and dimOwnerId(_xl) == _d.UserId then
+				return _xl
 			end
 		end
 		return nil
@@ -149,96 +164,96 @@ end
 
 
 local function getHiddenOffset(model)
-	local _pt = model:FindFirstChildWhichIsA(_d449q3({125,44,84,42,45,50,32,89,39,107,32,43,50,57,89},{45,94,59,82,68,95,73}), true)
-	local _ks = (_pt and _pt.MaxActivationDistance) or _k.HIDDEN_OFFSET_MAX
-	local _ac = math.clamp(_ks - _k.HIDDEN_SAFETY_MARGIN, 1, _k.HIDDEN_OFFSET_MAX)
-	return Vector3.new(0, -_ac, 0)
+	local _ua = model:FindFirstChildWhichIsA(_d4hg8s({22,72,29,77,76,43,83,6,76,117,52,85,31,69,81},{70,58,114,53,37}), true)
+	local _co = (_ua and _ua.MaxActivationDistance) or _r.HIDDEN_OFFSET_MAX
+	local _ks = math.clamp(_co - _r.HIDDEN_SAFETY_MARGIN, 1, _r.HIDDEN_OFFSET_MAX)
+	return Vector3.new(0, -_ks, 0)
 end
 
-local function equipTool(_ev)
-	local character = _c.Character
-	local _ex, alreadyEquipped
+local function equipTool(_fl)
+	local character = _d.Character
+	local _hu, alreadyEquipped
 
-	local _zf = character and character:FindFirstChild(_ev)
-	if _zf and _zf:IsA(_d449q3({55,53,95,75},{99,90,48,39,51,101,111})) then
-		_ex, alreadyEquipped = _zf, true
+	local _ek = character and character:FindFirstChild(_fl)
+	if _ek and _ek:IsA(_d4hg8s({16,38,28,75},{68,73,115,39,44})) then
+		_hu, alreadyEquipped = _ek, true
 	else
-		local _xs = _c:FindFirstChildOfClass(_d449q3({24,94,40,69,7,59,92,32},{90,63,75,46,119}))
-		local _zo = _xs and _xs:FindFirstChild(_ev)
-		if _zo and _zo:IsA(_d449q3({47,78,47,70},{123,33,64,42,93,117,33})) then
-			_ex, alreadyEquipped = _zo, false
+		local _zh = _d:FindFirstChildOfClass(_d4hg8s({28,74,82,38,87,17,61,64},{94,43,49,77,39,112}))
+		local _mx = _zh and _zh:FindFirstChild(_fl)
+		if _mx and _mx:IsA(_d4hg8s({51,15,56,95},{103,96,87,51,73,86,50,123})) then
+			_hu, alreadyEquipped = _mx, false
 		end
 	end
 
-	if not _ex then return false end
+	if not _hu then return false end
 	if alreadyEquipped then return true end
 
-	local _ah = character and character:FindFirstChildOfClass(_d449q3({58,27,78,37,84,25,27,10},{114,110,35,68,58,118}))
-	if _ah then
-		_ah:EquipTool(_ex)
+	local _zy = character and character:FindFirstChildOfClass(_d4hg8s({54,59,79,37,34,17,39,70},{126,78,34,68,76}))
+	if _zy then
+		_zy:EquipTool(_hu)
 	else
-		_ex.Parent = character
+		_hu.Parent = character
 	end
 	return true
 end
 
-local function interruptibleWait(_yo, _cn)
-	local _vy = 0
-	while _vy < _yo and _z == _cn do
-		_vy = _vy + task.wait(0.1)
+local function interruptibleWait(_aw, _tx)
+	local _dg = 0
+	while _dg < _aw and _i == _tx do
+		_dg = _dg + task.wait(0.1)
 	end
 end
 
 
 local function clearHiddenHold()
-	_l = nil
+	_h = nil
 end
 
-local function holdHiddenPosition(_kq)
-	_l = _kq
+local function holdHiddenPosition(_qf)
+	_h = _qf
 end
 
-table.insert(_p, _o.Heartbeat:Connect(function()
-	if _l then
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({29,76,23,49,42,11,11,72,7,86,21,36,20,5,16,88},{85,57,122,80,68,100,98,44}))
-		if _aj then
-			_aj.CFrame = _l
-			_aj.AssemblyLinearVelocity = Vector3.zero
+table.insert(_q, _p.Heartbeat:Connect(function()
+	if _h then
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({124,34,75,8,85,81,31,80,5,73,6,79,110,23,70,35},{52,87,38,105,59,62,118}))
+		if _ix then
+			_ix.CFrame = _h
+			_ix.AssemblyLinearVelocity = Vector3.zero
 		end
 	end
 end))
 
 
 
-local function isHiddenForMode(_bv)
-	if _bv == _d449q3({43,29,26,62,70,70,42,35,0,26,58},{79,111,117,78,54,35,78}) then
-		return _w
+local function isHiddenForMode(_wu)
+	if _wu == _d4hg8s({20,7,18,11,87,21,17,17,20,72,4},{112,117,125,123,39}) then
+		return _k
 	end
-	if _bv == _d449q3({34,18,49,55,42,82},{65,125,92,85,75,38,50}) then
+	if _wu == _d4hg8s({13,31,52,30,77,14},{110,112,89,124,44,122,77,33}) then
 		return true 
 	end
-	return _u
+	return _f
 end
 
-local function captureOriginIfHidden(_bv)
-	if _k.MODE_RETURNS_TO_ORIGIN[_bv] and isHiddenForMode(_bv) then
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({60,57,87,38,26,35,83,35,38,35,85,51,36,45,72,51},{116,76,58,71}))
-		_g[_bv] = _aj and _aj.CFrame or nil
+local function captureOriginIfHidden(_wu)
+	if _r.MODE_RETURNS_TO_ORIGIN[_wu] and isHiddenForMode(_wu) then
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({53,46,65,72,55,18,50,72,123,54,18,47,124,72,43,9},{125,91,44,41,89}))
+		_w[_wu] = _ix and _ix.CFrame or nil
 	else
-		_g[_bv] = nil
+		_w[_wu] = nil
 	end
 end
 
-local function restoreOriginIfAny(_bv)
-	if _k.MODE_RETURNS_TO_ORIGIN[_bv] and _g[_bv] then
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({35,56,62,26,29,27,20,15,31,60,20,7,36,28,25,57},{107,77,83,123,115,116,125}))
-		if _aj then
-			_aj.CFrame = _g[_bv]
+local function restoreOriginIfAny(_wu)
+	if _r.MODE_RETURNS_TO_ORIGIN[_wu] and _w[_wu] then
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({125,78,89,2,75,90,82,80,49,74,90,79,100,2,87,65},{53,59,52,99,37}))
+		if _ix then
+			_ix.CFrame = _w[_wu]
 		end
-		_g[_bv] = nil
+		_w[_wu] = nil
 	end
 end
 
@@ -246,414 +261,508 @@ end
 
 
 do
-	local screenGui = Instance.new(_d449q3({109,6,50,40,25,29,16,46,87},{62,101,64,77,124,115,87,91}))
-	screenGui.Name = _d449q3({59,63,8,7,9,44,50,1,17,13,23,37,25,51,8,17},{120,87,109,116,125})
+	local screenGui = Instance.new(_d4hg8s({21,79,37,38,13,69,1,89,62},{70,44,87,67,104,43}))
+	screenGui.Name = _d4hg8s({18,37,93,52,14,99,43,61,40,72,40,8,67,9,36,36},{81,77,56,71,122,55,78})
 	screenGui.ResetOnSpawn = false
-	screenGui.Parent = _q
-	_e.screenGui = screenGui
+	screenGui.Parent = _s
+	_v.screenGui = screenGui
 
-	local _qj = Instance.new(_d449q3({49,35,95,57,25},{119,81,62,84,124,34,62,123}))
-	_qj.Size = UDim2.new(0, 460, 0, _k.EXPANDED_HEIGHT)
-	_qj.Position = UDim2.new(0, 20, 0.5, -340)
-	_qj.BackgroundColor3 = Color3.fromRGB(30, 30, 35)
-	_qj.BorderSizePixel = 0
-	_qj.Active = true
-	_qj.Parent = screenGui
-	Instance.new(_d449q3({30,123,117,65,57,92,83,92},{75,50,54,46}), _qj).CornerRadius = UDim.new(0, 10)
+	local _dq = Instance.new(_d4hg8s({50,81,63,4,77},{116,35,94,105,40,83}))
+	_dq.Size = UDim2.new(0, 460, 0, _r.EXPANDED_HEIGHT)
+	_dq.Position = UDim2.new(0, 20, 0.5, -340)
+	_dq.BackgroundColor3 = Color3.fromRGB(30, 30, 35)
+	_dq.BorderSizePixel = 0
+	_dq.Active = true
+	_dq.Parent = screenGui
+	Instance.new(_d4hg8s({124,26,57,44,10,38,20,91},{41,83,122,67,120,72,113}), _dq).CornerRadius = UDim.new(0, 10)
 
-	local _iw = Instance.new(_d449q3({97,17,56,16,23},{39,99,89,125,114}))
-	_iw.Size = UDim2.new(1, 0, 0, 28)
-	_iw.BackgroundColor3 = Color3.fromRGB(45, 45, 55)
-	_iw.BorderSizePixel = 0
-	_iw.Parent = _qj
-	Instance.new(_d449q3({52,115,8,25,56,31,4,72},{97,58,75,118,74,113}), _iw).CornerRadius = UDim.new(0, 10)
+	local _ic = Instance.new(_d4hg8s({31,90,78,61,60},{89,40,47,80}))
+	_ic.Size = UDim2.new(1, 0, 0, 28)
+	_ic.BackgroundColor3 = Color3.fromRGB(45, 45, 55)
+	_ic.BorderSizePixel = 0
+	_ic.Parent = _dq
+	Instance.new(_d4hg8s({53,34,54,87,72,92,39,18},{96,107,117,56,58,50,66}), _ic).CornerRadius = UDim.new(0, 10)
 
-	local _ya = Instance.new(_d449q3({1,37,75,64,61,43,67,20,57},{85,64,51,52,113,74,33,113}))
-	_ya.Size = UDim2.new(1, -64, 1, 0)
-	_ya.Position = UDim2.new(0, 10, 0, 0)
-	_ya.BackgroundTransparency = 1
-	_ya.Text = _d449q3({57,20,25,19,46,5,91,56,6,33,13,25,4,31,111,40,14,31,8,41,8,9,6},{105,123,107,103,79})
-	_ya.TextColor3 = Color3.new(1, 1, 1)
-	_ya.Font = Enum.Font.GothamBold
-	_ya.TextSize = 14
-	_ya.TextXAlignment = Enum.TextXAlignment.Left
-	_ya.Parent = _iw
+	local _ji = Instance.new(_d4hg8s({58,93,2,30,60,79,69,90,2},{110,56,122,106,112,46,39,63}))
+	_ji.Size = UDim2.new(1, -64, 1, 0)
+	_ji.Position = UDim2.new(0, 10, 0, 0)
+	_ji.BackgroundTransparency = 1
+	_ji.Text = _d4hg8s({46,50,1,70,31,49,83,97,31,51,23,80,17,37,83,115,11,41,28,84,31,47,30},{126,93,115,50})
+	_ji.TextColor3 = Color3.new(1, 1, 1)
+	_ji.Font = Enum.Font.GothamBold
+	_ji.TextSize = 14
+	_ji.TextXAlignment = Enum.TextXAlignment.Left
+	_ji.Parent = _ic
 
-	local _ze = Instance.new(_d449q3({45,7,52,26,59,23,56,26,22,12},{121,98,76,110}))
-	_ze.Size = UDim2.new(0, 22, 0, 22)
-	_ze.Position = UDim2.new(1, -51, 0, 3)
-	_ze.BackgroundColor3 = Color3.fromRGB(90, 90, 110)
-	_ze.Text = "-"
-	_ze.TextColor3 = Color3.new(1, 1, 1)
-	_ze.Font = Enum.Font.GothamBold
-	_ze.TextSize = 16
-	_ze.Parent = _iw
-	Instance.new(_d449q3({99,44,126,15,27,8,30,95},{54,101,61,96,105,102,123,45}), _ze).CornerRadius = UDim.new(0, 6)
+	local _xk = Instance.new(_d4hg8s({53,4,43,21,35,20,39,21,14,15},{97,97,83,97}))
+	_xk.Size = UDim2.new(0, 22, 0, 22)
+	_xk.Position = UDim2.new(1, -51, 0, 3)
+	_xk.BackgroundColor3 = Color3.fromRGB(90, 90, 110)
+	_xk.Text = "-"
+	_xk.TextColor3 = Color3.new(1, 1, 1)
+	_xk.Font = Enum.Font.GothamBold
+	_xk.TextSize = 16
+	_xk.Parent = _ic
+	Instance.new(_d4hg8s({102,110,1,22,65,73,39,11},{51,39,66,121}), _xk).CornerRadius = UDim.new(0, 6)
 
-	local closeButton = Instance.new(_d449q3({53,87,23,82,118,93,64,46,14,92},{97,50,111,38,52,40,52,90}))
+	local closeButton = Instance.new(_d4hg8s({114,80,90,69,51,83,65,86,94,31},{38,53,34,49,113}))
 	closeButton.Size = UDim2.new(0, 22, 0, 22)
 	closeButton.Position = UDim2.new(1, -25, 0, 3)
-	closeButton.BackgroundColor3 = _k.COLOR_OFF
+	closeButton.BackgroundColor3 = _r.COLOR_OFF
 	closeButton.Text = "X"
 	closeButton.TextColor3 = Color3.new(1, 1, 1)
 	closeButton.Font = Enum.Font.GothamBold
 	closeButton.TextSize = 14
-	closeButton.Parent = _iw
-	Instance.new(_d449q3({26,28,23,22,46,57,42,39},{79,85,84,121,92,87}), closeButton).CornerRadius = UDim.new(0, 6)
-	_e.closeButton = closeButton
+	closeButton.Parent = _ic
+	Instance.new(_d4hg8s({10,56,113,69,0,49,20,64},{95,113,50,42,114}), closeButton).CornerRadius = UDim.new(0, 6)
+	_v.closeButton = closeButton
 
-	local _kr = Instance.new(_d449q3({18,87,8,37,49},{84,37,105,72}))
-	_kr.Size = UDim2.new(1, 0, 1, -28)
-	_kr.Position = UDim2.new(0, 0, 0, 28)
-	_kr.BackgroundTransparency = 1
-	_kr.Parent = _qj
+	local _rv = Instance.new(_d4hg8s({61,56,5,51,30},{123,74,100,94}))
+	_rv.Size = UDim2.new(1, 0, 1, -28)
+	_rv.Position = UDim2.new(0, 0, 0, 28)
+	_rv.BackgroundTransparency = 1
+	_rv.Parent = _dq
 
 	
-	local _qg = Instance.new(_d449q3({54,31,69,92,21},{112,109,36,49}))
-	_qg.Size = UDim2.new(1, -20, 0, 24)
-	_qg.Position = UDim2.new(0, 10, 0, 6)
-	_qg.BackgroundTransparency = 1
-	_qg.Parent = _kr
+	local _pd = Instance.new(_d4hg8s({28,29,76,63,60},{90,111,45,82,89,70,103}))
+	_pd.Size = UDim2.new(1, -20, 0, 24)
+	_pd.Position = UDim2.new(0, 10, 0, 6)
+	_pd.BackgroundTransparency = 1
+	_pd.Parent = _rv
 
-	local _oc = Instance.new(_d449q3({56,58,109,38,25,25,63,64,54,5,24,7},{109,115,33,79,106}))
-	_oc.FillDirection = Enum.FillDirection.Horizontal
-	_oc.Padding = UDim.new(0, 6)
-	_oc.SortOrder = Enum.SortOrder.LayoutOrder
-	_oc.Parent = _qg
+	local _ey = Instance.new(_d4hg8s({30,35,11,77,55,63,38,38,93,43,62,30},{75,106,71,36,68}))
+	_ey.FillDirection = Enum.FillDirection.Horizontal
+	_ey.Padding = UDim.new(0, 6)
+	_ey.SortOrder = Enum.SortOrder.LayoutOrder
+	_ey.Parent = _pd
 
 	local function createPage()
-		local page = Instance.new(_d449q3({3,79,61,22,40},{69,61,92,123,77}))
+		local page = Instance.new(_d4hg8s({2,44,31,86,84},{68,94,126,59,49,97,49,111}))
 		page.Size = UDim2.new(1, 0, 1, -32)
 		page.Position = UDim2.new(0, 0, 0, 32)
 		page.BackgroundTransparency = 1
-		page.Parent = _kr
+		page.Parent = _rv
 
-		local _ge = Instance.new(_d449q3({41,59,39,26,66,27,50,29,11,4,6,69},{124,114,107,115,49,111,126}))
-		_ge.Padding = UDim.new(0, 6)
-		_ge.SortOrder = Enum.SortOrder.LayoutOrder
-		_ge.Parent = page
+		local _ll = Instance.new(_d4hg8s({3,11,58,5,60,3,26,55,59,25,25,59},{86,66,118,108,79,119,86}))
+		_ll.Padding = UDim.new(0, 6)
+		_ll.SortOrder = Enum.SortOrder.LayoutOrder
+		_ll.Parent = page
 
-		local _ir = Instance.new(_d449q3({107,122,100,31,24,12,44,79,89},{62,51,52,126,124,104,69,33}))
-		_ir.PaddingTop = UDim.new(0, 2)
-		_ir.PaddingLeft = UDim.new(0, 10)
-		_ir.PaddingRight = UDim.new(0, 10)
-		_ir.Parent = page
+		local _lu = Instance.new(_d4hg8s({119,100,98,75,13,82,63,3,69},{34,45,50,42,105,54,86,109}))
+		_lu.PaddingTop = UDim.new(0, 2)
+		_lu.PaddingLeft = UDim.new(0, 10)
+		_lu.PaddingRight = UDim.new(0, 10)
+		_lu.Parent = page
 
 		return page
 	end
 
 	
-	local _gn = {
-		{ key = _d449q3({42,57,23,84},{76,88,101,57}), text = _d449q3({5,66,2,72},{67,35,112,37,102,99}) },
-		{ key = _d449q3({63,1,6,58},{83,110,105,78,84,79}), text = _d449q3({20,59,73,70},{88,84,38,50,75}) },
-		{ key = _d449q3({30,53,93,84,9},{125,71,60,50}), text = _d449q3({122,27,57,10,77},{57,105,88,108}) },
+	local _zp = {
+		{ key = _d4hg8s({38,81,63,60},{64,48,77,81,70,112}), text = _d4hg8s({62,9,15,44},{120,104,125,65,46,46,87}) },
+		{ key = _d4hg8s({85,27,35,16},{57,116,76,100,93,39,74,51}), text = _d4hg8s({61,42,76,17},{113,69,35,101,106,39,59,63}) },
+		{ key = _d4hg8s({22,33,80,34,94},{117,83,49,68,42,121,76,41}), text = _d4hg8s({56,0,67,39,15},{123,114,34,65}) },
+		{ key = _d4hg8s({31,87,30,20,61},{122,33,123,122,73,63,124,42}), text = _d4hg8s({107,51,8,36,71},{46,69,109,74,51,94}) },
 	}
-	local _xv = {}
+	local _zx = {}
 
-	for _wq, def in ipairs(_gn) do
-		local _zt = Instance.new(_d449q3({6,86,14,33,4,39,71,2,58,40},{82,51,118,85,70}))
-		_zt.Size = UDim2.new(1 / 3, -4, 1, 0)
-		_zt.LayoutOrder = _wq
-		_zt.Text = def.text
-		_zt.TextColor3 = Color3.new(1, 1, 1)
-		_zt.Font = Enum.Font.GothamBold
-		_zt.TextSize = 13
-		_zt.BorderSizePixel = 0
-		_zt.Parent = _qg
-		Instance.new(_d449q3({14,122,4,10,41,53,86,53},{91,51,71,101,91}), _zt).CornerRadius = UDim.new(0, 6)
+	for _bc, def in ipairs(_zp) do
+		local _bv = Instance.new(_d4hg8s({54,35,54,83,32,51,58,83,13,40},{98,70,78,39}))
+		_bv.Size = UDim2.new(1 / 4, -5, 1, 0)
+		_bv.LayoutOrder = _bc
+		_bv.Text = def.text
+		_bv.TextColor3 = Color3.new(1, 1, 1)
+		_bv.Font = Enum.Font.GothamBold
+		_bv.TextSize = 13
+		_bv.BorderSizePixel = 0
+		_bv.Parent = _pd
+		Instance.new(_d4hg8s({20,40,122,78,28,89,75,60},{65,97,57,33,110,55,46,78}), _bv).CornerRadius = UDim.new(0, 6)
 
 		local page = createPage()
-		_e[def.key .. _d449q3({3,2,58,42},{83,99,93,79,97,89,59})] = page
-		_xv[def.key] = { page = page, button = _zt }
+		_v[def.key .. _d4hg8s({100,42,16,59},{52,75,119,94,106,58,35})] = page
+		_zx[def.key] = { page = page, button = _bv }
 	end
 
-	local function selectTab(_bv)
-		for key, tab in pairs(_xv) do
-			tab.page.Visible = (key == _bv)
-			tab.button.BackgroundColor3 = (key == _bv) and _k.COLOR_ITEM_SELECTED or _k.COLOR_ITEM
+	local function selectTab(_wu)
+		for key, tab in pairs(_zx) do
+			tab.page.Visible = (key == _wu)
+			tab.button.BackgroundColor3 = (key == _wu) and _r.COLOR_ITEM_SELECTED or _r.COLOR_ITEM
 		end
 	end
 
-	for key, tab in pairs(_xv) do
+	for key, tab in pairs(_zx) do
 		tab.button.MouseButton1Click:Connect(function() selectTab(key) end)
 	end
-	selectTab(_d449q3({61,40,55,29},{91,73,69,112,82,64,44,67}))
+	selectTab(_d4hg8s({39,66,83,94},{65,35,33,51,120,103}))
 
 	
-	_e.parent = _e.farmPage
+	_v.parent = _v.farmPage
 
 	
-	local _ru = false
-	_ze.MouseButton1Click:Connect(function()
-		_ru = not _ru
-		_kr.Visible = not _ru
-		_qj.Size = UDim2.new(0, 460, 0, _ru and _k.COLLAPSED_HEIGHT or _k.EXPANDED_HEIGHT)
-		_ze.Text = _ru and "+" or "-"
+	local _qv = false
+	_xk.MouseButton1Click:Connect(function()
+		_qv = not _qv
+		_rv.Visible = not _qv
+		_dq.Size = UDim2.new(0, 460, 0, _qv and _r.COLLAPSED_HEIGHT or _r.EXPANDED_HEIGHT)
+		_xk.Text = _qv and "+" or "-"
 	end)
 
-	function _e.createToggleButton(_fn)
-		local _zt = Instance.new(_d449q3({24,47,37,4,1,57,62,41,31,45},{76,74,93,112,67}))
-		_zt.Size = UDim2.new(1, 0, 0, 36)
-		_zt.LayoutOrder = _fn
-		_zt.BackgroundColor3 = _k.COLOR_OFF
-		_zt.TextColor3 = Color3.new(1, 1, 1)
-		_zt.Font = Enum.Font.GothamBold
-		_zt.TextSize = 16
-		_zt.Parent = _e.parent
-		Instance.new(_d449q3({59,115,33,27,28,84,7,6},{110,58,98,116}), _zt).CornerRadius = UDim.new(0, 8)
-		return _zt
+	function _v.createToggleButton(_qm)
+		local _bv = Instance.new(_d4hg8s({16,57,56,51,51,63,48,40,47,41},{68,92,64,71,113,74}))
+		_bv.Size = UDim2.new(1, 0, 0, 36)
+		_bv.LayoutOrder = _qm
+		_bv.BackgroundColor3 = _r.COLOR_OFF
+		_bv.TextColor3 = Color3.new(1, 1, 1)
+		_bv.Font = Enum.Font.GothamBold
+		_bv.TextSize = 16
+		_bv.Parent = _v.parent
+		Instance.new(_d4hg8s({13,5,56,55,8,86,61,62},{88,76,123,88,122,56}), _bv).CornerRadius = UDim.new(0, 8)
+		return _bv
 	end
 
-	function _e.createLabel(text, _fn)
-		local _fj = Instance.new(_d449q3({33,80,42,42,103,20,87,55,50},{117,53,82,94,43}))
-		_fj.Size = UDim2.new(1, 0, 0, 16)
-		_fj.LayoutOrder = _fn
-		_fj.BackgroundTransparency = 1
-		_fj.Text = text
-		_fj.TextColor3 = Color3.fromRGB(170, 170, 180)
-		_fj.Font = Enum.Font.Gotham
-		_fj.TextSize = 12
-		_fj.TextXAlignment = Enum.TextXAlignment.Left
-		_fj.Parent = _e.parent
-		return _fj
+	function _v.createLabel(text, _qm)
+		local _jj = Instance.new(_d4hg8s({96,12,3,34,62,57,86,12,23},{52,105,123,86,114,88}))
+		_jj.Size = UDim2.new(1, 0, 0, 16)
+		_jj.LayoutOrder = _qm
+		_jj.BackgroundTransparency = 1
+		_jj.Text = text
+		_jj.TextColor3 = Color3.fromRGB(170, 170, 180)
+		_jj.Font = Enum.Font.Gotham
+		_jj.TextSize = 12
+		_jj.TextXAlignment = Enum.TextXAlignment.Left
+		_jj.Parent = _v.parent
+		return _jj
 	end
 
 	
-	local _no = TweenInfo.new(0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	local _gr = TweenInfo.new(0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
 
-	function _e.createSwitch(_fn, _gu, _wx, onChanged)
-		local _ff = Instance.new(_d449q3({52,23,1,54,61},{114,101,96,91,88}))
-		_ff.Size = UDim2.new(1, 0, 0, 30)
-		_ff.LayoutOrder = _fn
-		_ff.BackgroundTransparency = 1
-		_ff.Parent = _e.parent
+	function _v.createSwitch(_qm, _vt, _qj, onChanged)
+		local _tr = Instance.new(_d4hg8s({31,43,40,69,34},{89,89,73,40,71}))
+		_tr.Size = UDim2.new(1, 0, 0, 30)
+		_tr.LayoutOrder = _qm
+		_tr.BackgroundTransparency = 1
+		_tr.Parent = _v.parent
 
-		local label = Instance.new(_d449q3({107,5,64,45,12,47,23,90,12},{63,96,56,89,64,78,117}))
+		local label = Instance.new(_d4hg8s({24,28,54,83,35,68,69,41,21},{76,121,78,39,111,37,39}))
 		label.Size = UDim2.new(1, -54, 1, 0)
 		label.BackgroundTransparency = 1
-		label.Text = _gu
+		label.Text = _vt
 		label.TextColor3 = Color3.new(1, 1, 1)
 		label.Font = Enum.Font.GothamMedium
 		label.TextSize = 14
 		label.TextXAlignment = Enum.TextXAlignment.Left
-		label.Parent = _ff
+		label.Parent = _tr
 
-		local _ou = Instance.new(_d449q3({120,90,25,70,115,88,75,88,80,15},{44,63,97,50,49,45,63}))
-		_ou.Size = UDim2.new(0, 44, 0, 22)
-		_ou.AnchorPoint = Vector2.new(1, 0.5)
-		_ou.Position = UDim2.new(1, 0, 0.5, 0)
-		_ou.Text = ""
-		_ou.AutoButtonColor = false
-		_ou.BorderSizePixel = 0
-		_ou.Parent = _ff
-		Instance.new(_d449q3({16,20,120,81,64,18,77,29},{69,93,59,62,50,124,40,111}), _ou).CornerRadius = UDim.new(1, 0)
+		local _pb = Instance.new(_d4hg8s({6,59,33,18,12,25,38,42,54,8},{82,94,89,102,78,108}))
+		_pb.Size = UDim2.new(0, 44, 0, 22)
+		_pb.AnchorPoint = Vector2.new(1, 0.5)
+		_pb.Position = UDim2.new(1, 0, 0.5, 0)
+		_pb.Text = ""
+		_pb.AutoButtonColor = false
+		_pb.BorderSizePixel = 0
+		_pb.Parent = _tr
+		Instance.new(_d4hg8s({0,96,24,30,23,4,44,53},{85,41,91,113,101,106,73,71}), _pb).CornerRadius = UDim.new(1, 0)
 
-		local _qn = Instance.new(_d449q3({10,47,60,47,86},{76,93,93,66,51,122}))
-		_qn.Size = UDim2.new(0, 18, 0, 18)
-		_qn.AnchorPoint = Vector2.new(0, 0.5)
-		_qn.BackgroundColor3 = Color3.new(1, 1, 1)
-		_qn.BorderSizePixel = 0
-		_qn.Parent = _ou
-		Instance.new(_d449q3({32,37,114,95,63,84,16,30},{117,108,49,48,77,58}), _qn).CornerRadius = UDim.new(1, 0)
+		local _xn = Instance.new(_d4hg8s({54,60,17,55,73},{112,78,112,90,44}))
+		_xn.Size = UDim2.new(0, 18, 0, 18)
+		_xn.AnchorPoint = Vector2.new(0, 0.5)
+		_xn.BackgroundColor3 = Color3.new(1, 1, 1)
+		_xn.BorderSizePixel = 0
+		_xn.Parent = _pb
+		Instance.new(_d4hg8s({107,12,32,35,58,76,59,6},{62,69,99,76,72,34,94,116}), _xn).CornerRadius = UDim.new(1, 0)
 
-		local _xz = _wx
+		local _zd = _qj
 
-		local function apply(_qb)
-			local _rq = _xz and UDim2.new(1, -20, 0.5, 0) or UDim2.new(0, 2, 0.5, 0)
-			local _oz = _xz and _k.COLOR_ON or _k.COLOR_SWITCH_OFF
-			if _qb then
-				_qn.Position = _rq
-				_ou.BackgroundColor3 = _oz
+		local function apply(_hj)
+			local _dz = _zd and UDim2.new(1, -20, 0.5, 0) or UDim2.new(0, 2, 0.5, 0)
+			local _kb = _zd and _r.COLOR_ON or _r.COLOR_SWITCH_OFF
+			if _hj then
+				_xn.Position = _dz
+				_pb.BackgroundColor3 = _kb
 			else
-				_s:Create(_qn, _no, { Position = _rq }):Play()
-				_s:Create(_ou, _no, { BackgroundColor3 = _oz }):Play()
+				_t:Create(_xn, _gr, { Position = _dz }):Play()
+				_t:Create(_pb, _gr, { BackgroundColor3 = _kb }):Play()
 			end
 		end
 
 		apply(true)
 
-		_ou.MouseButton1Click:Connect(function()
-			_xz = not _xz
+		_pb.MouseButton1Click:Connect(function()
+			_zd = not _zd
 			apply(false)
-			onChanged(_xz)
+			onChanged(_zd)
 		end)
 	end
 
 	
-	function _e.createList(_fn, _ox, _pk)
-		local _nh = Instance.new(_d449q3({107,55,66,88,75,52,72,86,51,118,69,70,53,68},{56,84,48,55,39,88,33}))
-		_nh.Size = UDim2.new(1, 0, 0, _pk or 80)
-		_nh.LayoutOrder = _fn
-		_nh.BackgroundColor3 = Color3.fromRGB(22, 22, 26)
-		_nh.BorderSizePixel = 0
-		_nh.ScrollBarThickness = 4
-		_nh.CanvasSize = UDim2.new(0, 0, 0, 0)
-		_nh.AutomaticCanvasSize = Enum.AutomaticSize.Y
-		_nh.Parent = _e.parent
-		Instance.new(_d449q3({63,18,24,26,36,4,62,41},{106,91,91,117,86}), _nh).CornerRadius = UDim.new(0, 8)
+	function _v.createSlider(_qm, _vt, _ip, _ie, _iy, onChanged)
+		local _tr = Instance.new(_d4hg8s({15,42,62,47,71},{73,88,95,66,34,89,105}))
+		_tr.Size = UDim2.new(1, 0, 0, 42)
+		_tr.LayoutOrder = _qm
+		_tr.BackgroundTransparency = 1
+		_tr.Parent = _v.parent
 
-		local _ge = Instance.new(_d449q3({111,5,26,5,0,64,55,10,67,35,35,24},{58,76,86,108,115,52,123,107}))
-		_ge.Padding = UDim.new(0, 3)
-		_ge.SortOrder = Enum.SortOrder.LayoutOrder
-		_ge.Parent = _nh
+		local label = Instance.new(_d4hg8s({127,60,69,42,57,74,59,88,50},{43,89,61,94,117}))
+		label.Size = UDim2.new(1, 0, 0, 18)
+		label.BackgroundTransparency = 1
+		label.TextColor3 = Color3.new(1, 1, 1)
+		label.Font = Enum.Font.GothamMedium
+		label.TextSize = 13
+		label.TextXAlignment = Enum.TextXAlignment.Left
+		label.Parent = _tr
 
-		local _cd = Instance.new(_d449q3({14,46,23,26,11,38,29,91,60},{91,103,71,123,111,66,116,53}))
-		_cd.PaddingTop = UDim.new(0, 3)
-		_cd.PaddingBottom = UDim.new(0, 3)
-		_cd.PaddingLeft = UDim.new(0, 3)
-		_cd.PaddingRight = UDim.new(0, 6)
-		_cd.Parent = _nh
+		local _cw = Instance.new(_d4hg8s({34,12,63,81,43,62,2,29,40,75},{118,105,71,37,105,75})) 
+		_cw.Size = UDim2.new(1, 0, 0, 20)
+		_cw.Position = UDim2.new(0, 0, 0, 20)
+		_cw.BackgroundTransparency = 1
+		_cw.Text = ""
+		_cw.AutoButtonColor = false
+		_cw.Parent = _tr
 
-		local _tq = {
+		local _pb = Instance.new(_d4hg8s({99,61,15,83,38},{37,79,110,62,67,60,61,83}))
+		_pb.Size = UDim2.new(1, 0, 0, 6)
+		_pb.Position = UDim2.new(0, 0, 0.5, -3)
+		_pb.BackgroundColor3 = _r.COLOR_SWITCH_OFF
+		_pb.BorderSizePixel = 0
+		_pb.Parent = _cw
+		Instance.new(_d4hg8s({96,46,113,44,71,9,87,49},{53,103,50,67}), _pb).CornerRadius = UDim.new(1, 0)
+
+		local _lq = Instance.new(_d4hg8s({41,55,95,83,94},{111,69,62,62,59,116,49}))
+		_lq.BackgroundColor3 = _r.COLOR_ITEM_SELECTED
+		_lq.BorderSizePixel = 0
+		_lq.Parent = _pb
+		Instance.new(_d4hg8s({0,19,102,66,95,27,48,31},{85,90,37,45,45,117,85,109}), _lq).CornerRadius = UDim.new(1, 0)
+
+		local _xn = Instance.new(_d4hg8s({61,15,28,16,3},{123,125,125,125,102,90}))
+		_xn.Size = UDim2.new(0, 14, 0, 14)
+		_xn.AnchorPoint = Vector2.new(0.5, 0.5)
+		_xn.BackgroundColor3 = Color3.new(1, 1, 1)
+		_xn.BorderSizePixel = 0
+		_xn.Parent = _cw
+		Instance.new(_d4hg8s({122,96,7,14,93,71,33,19},{47,41,68,97}), _xn).CornerRadius = UDim.new(1, 0)
+
+		local _bb = _iy
+
+		local function setValue(_jv, _uv)
+			_bb = math.floor(math.clamp(_jv, _ip, _ie) + 0.5)
+			local _hk = (_bb - _ip) / (_ie - _ip)
+			_lq.Size = UDim2.new(_hk, 0, 1, 0)
+			_xn.Position = UDim2.new(_hk, 0, 0.5, 0)
+			label.Text = _vt .. ": " .. _bb
+			if _uv and onChanged then onChanged(_bb) end
+		end
+
+		local _cz = false
+
+		local function updateFromInput(_dr)
+			local _wn = _cw.AbsoluteSize.X
+			if _wn <= 0 then return end
+			local _hk = math.clamp((_dr.Position.X - _cw.AbsolutePosition.X) / _wn, 0, 1)
+			setValue(_ip + _hk * (_ie - _ip), true)
+		end
+
+		_cw.InputBegan:Connect(function(_dr)
+			if _dr.UserInputType == Enum.UserInputType.MouseButton1
+				or _dr.UserInputType == Enum.UserInputType.Touch then
+				_cz = true
+				updateFromInput(_dr)
+			end
+		end)
+
+		table.insert(_q, _c.InputChanged:Connect(function(_dr)
+			if _cz and (_dr.UserInputType == Enum.UserInputType.MouseMovement
+				or _dr.UserInputType == Enum.UserInputType.Touch) then
+				updateFromInput(_dr)
+			end
+		end))
+
+		table.insert(_q, _c.InputEnded:Connect(function(_dr)
+			if _dr.UserInputType == Enum.UserInputType.MouseButton1
+				or _dr.UserInputType == Enum.UserInputType.Touch then
+				_cz = false
+			end
+		end))
+
+		setValue(_iy, false)
+		return { getValue = function() return _bb end }
+	end
+
+	
+	function _v.createList(_qm, _xo, _pk)
+		local _ox = Instance.new(_d4hg8s({25,93,54,67,38,82,45,66,45,120,54,77,39,91},{74,62,68,44}))
+		_ox.Size = UDim2.new(1, 0, 0, _pk or 80)
+		_ox.LayoutOrder = _qm
+		_ox.BackgroundColor3 = Color3.fromRGB(22, 22, 26)
+		_ox.BorderSizePixel = 0
+		_ox.ScrollBarThickness = 4
+		_ox.CanvasSize = UDim2.new(0, 0, 0, 0)
+		_ox.AutomaticCanvasSize = Enum.AutomaticSize.Y
+		_ox.Parent = _v.parent
+		Instance.new(_d4hg8s({25,35,55,57,1,8,76,62},{76,106,116,86,115,102,41}), _ox).CornerRadius = UDim.new(0, 8)
+
+		local _ll = Instance.new(_d4hg8s({31,8,5,51,91,62,13,40,35,71,63,53},{74,65,73,90,40}))
+		_ll.Padding = UDim.new(0, 3)
+		_ll.SortOrder = Enum.SortOrder.LayoutOrder
+		_ll.Parent = _ox
+
+		local _qq = Instance.new(_d4hg8s({44,109,5,17,24,29,77,59,23},{121,36,85,112,124}))
+		_qq.PaddingTop = UDim.new(0, 3)
+		_qq.PaddingBottom = UDim.new(0, 3)
+		_qq.PaddingLeft = UDim.new(0, 3)
+		_qq.PaddingRight = UDim.new(0, 6)
+		_qq.Parent = _ox
+
+		local _uu = {
 			names = {},
 			order = {}, 
 			onChanged = nil,
 		}
-		local _tl = {}
+		local _ql = {}
 
-		local function indexOf(_bv)
-			for _of, _rc in ipairs(_tq.order) do
-				if _rc == _bv then return _of end
+		local function indexOf(_wu)
+			for _mt, _fy in ipairs(_uu.order) do
+				if _fy == _wu then return _mt end
 			end
 		end
 
 		local function restyle()
-			for _bv, _zt in pairs(_tl) do
-				local _zb = indexOf(_bv)
-				if _zb then
-					_zt.BackgroundColor3 = _k.COLOR_ITEM_SELECTED
-					_zt.Text = _ox and (_zb .. ". " .. _bv) or _bv
+			for _wu, _bv in pairs(_ql) do
+				local _ws = indexOf(_wu)
+				if _ws then
+					_bv.BackgroundColor3 = _r.COLOR_ITEM_SELECTED
+					_bv.Text = _xo and (_ws .. ". " .. _wu) or _wu
 				else
-					_zt.BackgroundColor3 = _k.COLOR_ITEM
-					_zt.Text = _bv
+					_bv.BackgroundColor3 = _r.COLOR_ITEM
+					_bv.Text = _wu
 				end
 			end
 		end
 
-		local function toggle(_bv)
-			local _zb = indexOf(_bv)
-			if _zb then
-				table.remove(_tq.order, _zb)
+		local function toggle(_wu)
+			local _ws = indexOf(_wu)
+			if _ws then
+				table.remove(_uu.order, _ws)
 			else
-				if not _ox then table.clear(_tq.order) end
-				table.insert(_tq.order, _bv)
+				if not _xo then table.clear(_uu.order) end
+				table.insert(_uu.order, _wu)
 			end
 			restyle()
-			if _tq.onChanged then _tq.onChanged() end
+			if _uu.onChanged then _uu.onChanged() end
 		end
 
-		function _tq.setNames(_et)
+		function _uu.setNames(_ol)
 			
-			if #_et == #_tq.names then
-				local _bg = true
-				for _of, _rc in ipairs(_et) do
-					if _tq.names[_of] ~= _rc then _bg = false break end
+			if #_ol == #_uu.names then
+				local _ze = true
+				for _mt, _fy in ipairs(_ol) do
+					if _uu.names[_mt] ~= _fy then _ze = false break end
 				end
-				if _bg then return end
+				if _ze then return end
 			end
-			_tq.names = _et
+			_uu.names = _ol
 
-			local _vn = {}
-			for _cx, _rc in ipairs(_et) do _vn[_rc] = true end
+			local _se = {}
+			for _tp, _fy in ipairs(_ol) do _se[_fy] = true end
 
-			for _bv, _zt in pairs(_tl) do
-				if not _vn[_bv] then
-					_zt:Destroy()
-					_tl[_bv] = nil
-				end
-			end
-
-			local _wn = false
-			for _of = #_tq.order, 1, -1 do
-				if not _vn[_tq.order[_of]] then
-					table.remove(_tq.order, _of)
-					_wn = true
+			for _wu, _bv in pairs(_ql) do
+				if not _se[_wu] then
+					_bv:Destroy()
+					_ql[_wu] = nil
 				end
 			end
 
-			for _of, _bv in ipairs(_et) do
-				local _zt = _tl[_bv]
-				if not _zt then
-					_zt = Instance.new(_d449q3({104,78,28,6,41,73,95,16,29,5},{60,43,100,114,107}))
-					_zt.Size = UDim2.new(1, 0, 0, 24)
-					_zt.TextColor3 = Color3.new(1, 1, 1)
-					_zt.Font = Enum.Font.Gotham
-					_zt.TextSize = 13
-					_zt.TextXAlignment = Enum.TextXAlignment.Left
-					_zt.Parent = _nh
-					Instance.new(_d449q3({54,19,53,0,79,13,63,4},{99,90,118,111,61}), _zt).CornerRadius = UDim.new(0, 6)
-					local _ir = Instance.new(_d449q3({11,25,1,46,39,58,57,63,40},{94,80,81,79,67}))
-					_ir.PaddingLeft = UDim.new(0, 8)
-					_ir.Parent = _zt
-					_zt.MouseButton1Click:Connect(function() toggle(_bv) end)
-					_tl[_bv] = _zt
+			local _cv = false
+			for _mt = #_uu.order, 1, -1 do
+				if not _se[_uu.order[_mt]] then
+					table.remove(_uu.order, _mt)
+					_cv = true
 				end
-				_zt.LayoutOrder = _of
+			end
+
+			for _mt, _wu in ipairs(_ol) do
+				local _bv = _ql[_wu]
+				if not _bv then
+					_bv = Instance.new(_d4hg8s({40,19,54,33,51,89,8,2,33,59},{124,118,78,85,113,44}))
+					_bv.Size = UDim2.new(1, 0, 0, 24)
+					_bv.TextColor3 = Color3.new(1, 1, 1)
+					_bv.Font = Enum.Font.Gotham
+					_bv.TextSize = 13
+					_bv.TextXAlignment = Enum.TextXAlignment.Left
+					_bv.Parent = _ox
+					Instance.new(_d4hg8s({4,122,22,80,27,48,52,65},{81,51,85,63,105,94}), _bv).CornerRadius = UDim.new(0, 6)
+					local _lu = Instance.new(_d4hg8s({13,4,100,62,59,63,67,80,63},{88,77,52,95,95,91,42,62}))
+					_lu.PaddingLeft = UDim.new(0, 8)
+					_lu.Parent = _bv
+					_bv.MouseButton1Click:Connect(function() toggle(_wu) end)
+					_ql[_wu] = _bv
+				end
+				_bv.LayoutOrder = _mt
 			end
 
 			restyle()
-			if _wn and _tq.onChanged then _tq.onChanged() end
+			if _cv and _uu.onChanged then _uu.onChanged() end
 		end
 
-		return _tq
+		return _uu
 	end
 
 	
-	local _zq = false
-	local _vc, startPos
+	local _cz = false
+	local _eh, startPos
 
-	_iw.InputBegan:Connect(function(_bm)
-		if _bm.UserInputType == Enum.UserInputType.MouseButton1
-			or _bm.UserInputType == Enum.UserInputType.Touch then
-			_zq = true
-			_vc = _bm.Position
-			startPos = _qj.Position
+	_ic.InputBegan:Connect(function(_dr)
+		if _dr.UserInputType == Enum.UserInputType.MouseButton1
+			or _dr.UserInputType == Enum.UserInputType.Touch then
+			_cz = true
+			_eh = _dr.Position
+			startPos = _dq.Position
 
-			_bm.Changed:Connect(function()
-				if _bm.UserInputState == Enum.UserInputState.End then
-					_zq = false
+			_dr.Changed:Connect(function()
+				if _dr.UserInputState == Enum.UserInputState.End then
+					_cz = false
 				end
 			end)
 		end
 	end)
 
-	table.insert(_p, _t.InputChanged:Connect(function(_bm)
-		if _zq and (_bm.UserInputType == Enum.UserInputType.MouseMovement
-			or _bm.UserInputType == Enum.UserInputType.Touch) then
-			local _ut = _bm.Position - _vc
-			_qj.Position = UDim2.new(
-				startPos.X.Scale, startPos.X.Offset + _ut.X,
-				startPos.Y.Scale, startPos.Y.Offset + _ut.Y
+	table.insert(_q, _c.InputChanged:Connect(function(_dr)
+		if _cz and (_dr.UserInputType == Enum.UserInputType.MouseMovement
+			or _dr.UserInputType == Enum.UserInputType.Touch) then
+			local _mq = _dr.Position - _eh
+			_dq.Position = UDim2.new(
+				startPos.X.Scale, startPos.X.Offset + _mq.X,
+				startPos.Y.Scale, startPos.Y.Offset + _mq.Y
 			)
 		end
 	end))
 
 	
-	local _hr = Instance.new(_d449q3({116,51,11,22,58,77,31},{33,122,88,117,91}))
-	_hr.Parent = _qj
+	local _ow = Instance.new(_d4hg8s({47,104,114,62,54,22,68},{122,33,33,93,87}))
+	_ow.Parent = _dq
 
 	local function applyWindowScale()
-		local _kt = screenGui.AbsoluteSize
-		if _kt.X <= 0 or _kt.Y <= 0 then
-			local _so = workspace.CurrentCamera
-			if _so then
-				_kt = _so.ViewportSize
+		local _kj = screenGui.AbsoluteSize
+		if _kj.X <= 0 or _kj.Y <= 0 then
+			local _ni = workspace.CurrentCamera
+			if _ni then
+				_kj = _ni.ViewportSize
 			end
 		end
-		if _kt.X <= 0 or _kt.Y <= 0 then return end
+		if _kj.X <= 0 or _kj.Y <= 0 then return end
 
-		local _je = math.min(
-			(_kt.X - 20) / _k.WINDOW_WIDTH,
-			(_kt.Y - 20) / _k.EXPANDED_HEIGHT
+		local _mj = math.min(
+			(_kj.X - 20) / _r.WINDOW_WIDTH,
+			(_kj.Y - 20) / _r.EXPANDED_HEIGHT
 		)
-		local _ym = math.clamp(_je, _k.MIN_SCALE, 1)
-		_hr.Scale = _ym
+		local _tn = math.clamp(_mj, _r.MIN_SCALE, 1)
+		_ow.Scale = _tn
 
-		_qj.Position = UDim2.new(0, _ym < 1 and 10 or 20, 0.5, -math.floor(_k.EXPANDED_HEIGHT * _ym / 2))
+		_dq.Position = UDim2.new(0, _tn < 1 and 10 or 20, 0.5, -math.floor(_r.EXPANDED_HEIGHT * _tn / 2))
 	end
 
 	applyWindowScale()
-	table.insert(_p, screenGui:GetPropertyChangedSignal(_d449q3({41,59,11,35,90,62,8,13,10,17,54,83},{104,89,120,76,54,75,124})):Connect(applyWindowScale))
+	table.insert(_q, screenGui:GetPropertyChangedSignal(_d4hg8s({15,89,82,13,18,71,58,94,114,11,4,87},{78,59,33,98,126,50})):Connect(applyWindowScale))
 end
 
 
@@ -661,166 +770,166 @@ end
 
 do
 	local createToggleButton, createLabel, createSwitch, createList =
-		_e.createToggleButton, _e.createLabel, _e.createSwitch, _e.createList
-	local farmPage = _e.farmPage
+		_v.createToggleButton, _v.createLabel, _v.createSwitch, _v.createList
+	local farmPage = _v.farmPage
 
-	_e.parent = farmPage
-	_e.chestButton = createToggleButton(1)
+	_v.parent = farmPage
+	_v.chestButton = createToggleButton(1)
 
 	
-	local _jq = Instance.new(_d449q3({8,21,68,62,49},{78,103,37,83,84,93,37,38}))
-	_jq.Size = UDim2.new(1, 0, 0, 0)
-	_jq.AutomaticSize = Enum.AutomaticSize.Y
-	_jq.LayoutOrder = 2
-	_jq.BackgroundTransparency = 1
-	_jq.Parent = farmPage
+	local _bd = Instance.new(_d4hg8s({8,60,32,62,7},{78,78,65,83,98,35,112}))
+	_bd.Size = UDim2.new(1, 0, 0, 0)
+	_bd.AutomaticSize = Enum.AutomaticSize.Y
+	_bd.LayoutOrder = 2
+	_bd.BackgroundTransparency = 1
+	_bd.Parent = farmPage
 
-	local _qo = Instance.new(_d449q3({114,98,97,43,22,25,24,70,82,66,55,17},{39,43,45,66,101,109,84}))
-	_qo.FillDirection = Enum.FillDirection.Horizontal
-	_qo.Padding = UDim.new(0, 8)
-	_qo.SortOrder = Enum.SortOrder.LayoutOrder
-	_qo.Parent = _jq
+	local _jl = Instance.new(_d4hg8s({26,37,13,3,10,1,96,46,21,46,31,13},{79,108,65,106,121,117,44}))
+	_jl.FillDirection = Enum.FillDirection.Horizontal
+	_jl.Padding = UDim.new(0, 8)
+	_jl.SortOrder = Enum.SortOrder.LayoutOrder
+	_jl.Parent = _bd
 
-	local function createColumn(_fn)
-		local _dn = Instance.new(_d449q3({98,45,76,44,34},{36,95,45,65,71,34,41,57}))
-		_dn.Size = UDim2.new(0.5, -4, 0, 0)
-		_dn.AutomaticSize = Enum.AutomaticSize.Y
-		_dn.LayoutOrder = _fn
-		_dn.BackgroundTransparency = 1
-		_dn.Parent = _jq
+	local function createColumn(_qm)
+		local _qk = Instance.new(_d4hg8s({121,44,95,63,91},{63,94,62,82,62,68,54,45}))
+		_qk.Size = UDim2.new(0.5, -4, 0, 0)
+		_qk.AutomaticSize = Enum.AutomaticSize.Y
+		_qk.LayoutOrder = _qm
+		_qk.BackgroundTransparency = 1
+		_qk.Parent = _bd
 
-		local _ge = Instance.new(_d449q3({40,39,50,71,13,35,119,28,23,17,91,10},{125,110,126,46,126,87,59}))
-		_ge.Padding = UDim.new(0, 6)
-		_ge.SortOrder = Enum.SortOrder.LayoutOrder
-		_ge.Parent = _dn
+		local _ll = Instance.new(_d4hg8s({54,52,8,8,69,89,47,28,61,14,67,89},{99,125,68,97,54,45}))
+		_ll.Padding = UDim.new(0, 6)
+		_ll.SortOrder = Enum.SortOrder.LayoutOrder
+		_ll.Parent = _qk
 
-		return _dn
+		return _qk
 	end
 
 	
-	local function createAmountBox(_ji)
-		local _dp = Instance.new(_d449q3({112,64,41,0,54,75,93},{36,37,81,116,116}))
-		_dp.Size = UDim2.new(1, 0, 0, 28)
-		_dp.LayoutOrder = 4
-		_dp.BackgroundColor3 = Color3.fromRGB(22, 22, 26)
-		_dp.BorderSizePixel = 0
-		_dp.Text = ""
-		_dp.PlaceholderText = _ji
-		_dp.TextColor3 = Color3.new(1, 1, 1)
-		_dp.PlaceholderColor3 = Color3.fromRGB(120, 120, 130)
-		_dp.Font = Enum.Font.Gotham
-		_dp.TextSize = 14
-		_dp.ClearTextOnFocus = false
-		_dp.Parent = _e.parent
-		Instance.new(_d449q3({97,101,40,39,61,11,90,73},{52,44,107,72,79,101,63,59}), _dp).CornerRadius = UDim.new(0, 8)
+	local function createAmountBox(_vx)
+		local _wy = Instance.new(_d4hg8s({19,85,84,63,57,63,79},{71,48,44,75,123,80,55}))
+		_wy.Size = UDim2.new(1, 0, 0, 28)
+		_wy.LayoutOrder = 4
+		_wy.BackgroundColor3 = Color3.fromRGB(22, 22, 26)
+		_wy.BorderSizePixel = 0
+		_wy.Text = ""
+		_wy.PlaceholderText = _vx
+		_wy.TextColor3 = Color3.new(1, 1, 1)
+		_wy.PlaceholderColor3 = Color3.fromRGB(120, 120, 130)
+		_wy.Font = Enum.Font.Gotham
+		_wy.TextSize = 14
+		_wy.ClearTextOnFocus = false
+		_wy.Parent = _v.parent
+		Instance.new(_d4hg8s({124,46,125,54,46,95,76,21},{41,103,62,89,92,49}), _wy).CornerRadius = UDim.new(0, 8)
 
-		_dp:GetPropertyChangedSignal(_d449q3({48,88,48,83},{100,61,72,39,101,59,68})):Connect(function()
-			local _lw = _dp.Text:gsub("%D", "")
-			if _lw ~= _dp.Text then
-				_dp.Text = _lw
+		_wy:GetPropertyChangedSignal(_d4hg8s({103,15,69,39},{51,106,61,83,57,68})):Connect(function()
+			local _ht = _wy.Text:gsub("%D", "")
+			if _ht ~= _wy.Text then
+				_wy.Text = _ht
 			end
 		end)
 
 		local function getAmount()
-			local _rc = tonumber(_dp.Text)
-			_rc = _rc and math.floor(_rc)
-			if _rc and _rc >= 1 then
-				return _rc
+			local _fy = tonumber(_wy.Text)
+			_fy = _fy and math.floor(_fy)
+			if _fy and _fy >= 1 then
+				return _fy
 			end
 			return nil
 		end
 
-		return _dp, getAmount
+		return _wy, getAmount
 	end
 
 	
-	_e.parent = createColumn(1)
-	createLabel(_d449q3({57,80,66,14,2,14,80,64,5,31,93,17,95,2,15,22,25,92,14,26,24,75,78,7,64,93,80,65,75,3,15,93,74,25,69},{125,57,47,107,108}), 1)
+	_v.parent = createColumn(1)
+	createLabel(_d4hg8s({23,59,70,11,77,5,58,61,69,29,3,94,35,59,72,5,3,5,54,36,78,28,66,26,127,114,66,0,3,25,33,54,78,28,10},{83,82,43,110,35,118}), 1)
 	local nodeList = createList(2, true)
-	_e.nodeList = nodeList
+	_v.nodeList = nodeList
 
 	
-	local _tk = createLabel(_d449q3({106,91,38,27,87,20,50,27,86,20,38,23,73,81,44,13,77,91,44,94,12,70,39,15,81,93,48,27,64,29,120},{36,52,66,126}), 3)
-	local _iy, getNodeAmount = createAmountBox(_d449q3({14,91,79,100,30,89,69,24},{107,117,40,74,62}))
-	_e.getNodeAmount = getNodeAmount
+	local _fa = createLabel(_d4hg8s({56,57,95,0,5,118,75,0,4,118,95,12,27,51,85,22,31,57,85,69,94,36,94,20,3,63,73,0,18,127,1},{118,86,59,101}), 3)
+	local _ve, getNodeAmount = createAmountBox(_d4hg8s({16,13,19,31,118,87,19,67},{117,35,116,49,86,101,35,115}))
+	_v.getNodeAmount = getNodeAmount
 
-	function _e.updateAmountVisibility()
-		local _xj = #nodeList.order > 1
-		_tk.Visible = _xj
-		_iy.Visible = _xj
+	function _v.updateAmountVisibility()
+		local _sl = #nodeList.order > 1
+		_fa.Visible = _sl
+		_ve.Visible = _sl
 	end
-	_e.updateAmountVisibility()
+	_v.updateAmountVisibility()
 
-	_e.nodeButton = createToggleButton(5)
-
-	
-	createLabel(_d449q3({106,66,73,77,13,69,38,0,84,68,85,95,20,10,12,26,25,9,75,69,30,14,66,26,92,87,94,94,28,9,78,73,80,79,27,67,15,1,7,27,16},{57,33,59,44,125,101,98,105}), 6)
-	_e.dimOList = createList(7, true)
-	_e.dimOButton = createToggleButton(8)
+	_v.nodeButton = createToggleButton(5)
 
 	
-	_e.parent = createColumn(2)
-	createLabel(_d449q3({44,86,72,12,11,2,14,65,67,95,38,4,13,87,13,4,63,2,0,79,13,95,42,29,6,86,76,64,99,75,10,74,13,67,61,15,6,86,4},{99,36,45,44,79,107}), 1)
+	createLabel(_d4hg8s({31,83,44,66,77,96,8,18,33,85,48,80,84,47,34,8,108,24,46,74,94,43,108,8,41,70,59,81,92,44,96,91,37,94,126,76,79,36,41,9,101},{76,48,94,35,61,64,76,123}), 6)
+	_v.dimOList = createList(7, true)
+	_v.dimOButton = createToggleButton(8)
+
+	
+	_v.parent = createColumn(2)
+	createLabel(_d4hg8s({50,27,70,1,35,45,16,12,77,82,14,43,19,26,3,9,23,45,30,2,3,82,2,50,24,27,66,77,75,100,20,7,3,78,21,32,24,27,10},{125,105,35,33,103,68}), 1)
 	local oreList = createList(2, true)
-	_e.oreList = oreList
+	_v.oreList = oreList
 
-	local _sd = createLabel(_d449q3({117,80,29,108,33,73,54,71,94,75,21,41,63,95,45,8,84,2,80,62,52,93,49,14,72,71,28,101,107},{58,34,120,76,81,44,68,103}), 3)
-	local _dg, getOreAmount = createAmountBox(_d449q3({33,12,89,84,68,119,74,116},{68,34,62,122,100,69,122}))
-	_e.getOreAmount = getOreAmount
+	local _rg = createLabel(_d4hg8s({25,48,63,22,38,39,40,22,50,43,55,83,56,49,51,89,56,98,114,68,51,51,47,95,36,39,62,31,108},{86,66,90,54}), 3)
+	local _vw, getOreAmount = createAmountBox(_d4hg8s({64,64,12,112,107,97,74,21},{37,110,107,94,75,83,122}))
+	_v.getOreAmount = getOreAmount
 
-	function _e.updateOreAmountVisibility()
-		local _xj = #oreList.order > 1
-		_sd.Visible = _xj
-		_dg.Visible = _xj
+	function _v.updateOreAmountVisibility()
+		local _sl = #oreList.order > 1
+		_rg.Visible = _sl
+		_vw.Visible = _sl
 	end
-	_e.updateOreAmountVisibility()
+	_v.updateOreAmountVisibility()
 
-	_e.oreButton = createToggleButton(5)
-
-	
-	createLabel(_d449q3({47,61,51,68,20,8,0,21,10,35,8,2,30,23,112,73,29,25,7,59,65,30,21,18,53,19,12,28,77},{97,109,112,100,80}), 6)
-	_e.npcList = createList(7, true)
-	_e.autoShootButton = createToggleButton(8)
-	_e.npcStatus = createLabel("", 9)
+	_v.oreButton = createToggleButton(5)
 
 	
-	_e.parent = farmPage
+	createLabel(_d4hg8s({97,28,35,31,96,44,66,41,14,76,77,42,65,63,64,23,84,44,76,39,64,76,65,51,74,62,1,83,13},{47,76,96,63,36,69}), 6)
+	_v.npcList = createList(7, true)
+	_v.autoShootButton = createToggleButton(8)
+	_v.npcStatus = createLabel("", 9)
 
-	local _yj = createToggleButton(3)
+	
+	_v.parent = farmPage
+
+	local _lz = createToggleButton(3)
 	local function refreshFastButton()
-		_yj.Text = _d449q3({61,27,21,9,94,35,53,64,30,64,70},{123,122,102,125,126,110,90,36}) .. (_a and "ON" or _d449q3({116,54,59},{59,112,125,53,121,64,109}))
-		_yj.BackgroundColor3 = _a and _k.COLOR_ON or _k.COLOR_OFF
+		_lz.Text = _d4hg8s({42,25,32,61,29,53,69,8,29,105,105},{108,120,83,73,61,120,42}) .. (_z and "ON" or _d4hg8s({11,5,103},{68,67,33,115,58,116}))
+		_lz.BackgroundColor3 = _z and _r.COLOR_ON or _r.COLOR_OFF
 	end
-	_yj.MouseButton1Click:Connect(function()
-		_a = not _a
+	_lz.MouseButton1Click:Connect(function()
+		_z = not _z
 		refreshFastButton()
 	end)
 	refreshFastButton()
 
-	createSwitch(4, _d449q3({112,70,86,35,24,67,93,39,92,70,92,33,24,92,81,52,93,74,92},{56,47,50,70}), _x, function(_xz)
-		_x = _xz
+	createSwitch(4, _d4hg8s({25,3,24,88,2,22,62,11,24,84,76,29,113,25,31,79,71,31,63},{81,106,124,61,34,122}), _j, function(_zd)
+		_j = _zd
 	end)
 
-	createSwitch(5, _d449q3({124,71,61,88,84,90,14,20,83,85,81},{52,46,89,60,49}), _u, function(_xz)
-		_u = _xz
-		if not _xz then
+	createSwitch(5, _d4hg8s({19,6,0,50,23,52,16,22,0,0,51},{91,111,100,86,114,90,48}), _f, function(_zd)
+		_f = _zd
+		if not _zd then
 			clearHiddenHold()
-			_y()
+			_a()
 		end
 	end)
 
 	
-	local _tp = nil
-	createSwitch(6, _d449q3({110,51,6,90,97,55,105,22},{47,93,114,51,76,118}), false, function(_xz)
-		if _xz and not _tp then
-			_tp = _c.Idled:Connect(function()
-				_f:CaptureController()
-				_f:ClickButton2(Vector2.new())
+	local _od = nil
+	createSwitch(6, _d4hg8s({126,85,52,67,5,126,125,11},{63,59,64,42,40}), false, function(_zd)
+		if _zd and not _od then
+			_od = _d.Idled:Connect(function()
+				_b:CaptureController()
+				_b:ClickButton2(Vector2.new())
 			end)
-			table.insert(_p, _tp)
-		elseif not _xz and _tp then
-			_tp:Disconnect()
-			_tp = nil
+			table.insert(_q, _od)
+		elseif not _zd and _od then
+			_od:Disconnect()
+			_od = nil
 		end
 	end)
 end
@@ -829,57 +938,57 @@ end
 
 
 do
-	local createToggleButton, createLabel, createSwitch = _e.createToggleButton, _e.createLabel, _e.createSwitch
-	local screenGui = _e.screenGui
+	local createToggleButton, createLabel, createSwitch = _v.createToggleButton, _v.createLabel, _v.createSwitch
+	local screenGui = _v.screenGui
 
-	_e.parent = _e.lootPage
-	_e.lootDropButton = createToggleButton(1)
+	_v.parent = _v.lootPage
+	_v.lootDropButton = createToggleButton(1)
 
-	createSwitch(2, _d449q3({114,55,64,7,89,33,80,80,51,19,91,13,41,76,64,63,93,20,80},{52,86,51,115,121,76,63}), _r, function(_xz)
-		_r = _xz
+	createSwitch(2, _d4hg8s({61,82,35,27,5,92,17,19,30,19,120,27,64,66,10,30,21,84,121},{123,51,80,111,37,49,126,119}), _y, function(_zd)
+		_y = _zd
 	end)
 
-	createSwitch(3, _d449q3({118,39,9,48,83,66,11,115,33,9,49},{62,78,109,84,54,44,43}), _w, function(_xz)
-		_w = _xz
-		if not _xz then
+	createSwitch(3, _d4hg8s({29,39,21,49,48,32,81,24,58,42,20},{85,78,113,85}), _k, function(_zd)
+		_k = _zd
+		if not _zd then
 			clearHiddenHold()
-			_y()
+			_a()
 		end
 	end)
 
 	
-	createLabel(_d449q3({61,70,91,29,9,81,80,77,16,64,81,0,10},{121,52,52,109}), 4)
+	createLabel(_d4hg8s({39,90,14,10,19,77,5,90,10,92,4,23,16},{99,40,97,122}), 4)
 
-	local _qv = Instance.new(_d449q3({25,51,54,5,38,60,45,4,45,22,54,11,39,53},{74,80,68,106}))
-	_qv.Size = UDim2.new(1, 0, 0, 280)
-	_qv.LayoutOrder = 5
-	_qv.BackgroundColor3 = Color3.fromRGB(22, 22, 26)
-	_qv.BorderSizePixel = 0
-	_qv.ScrollBarThickness = 4
-	_qv.CanvasSize = UDim2.new(0, 0, 0, 0)
-	_qv.AutomaticCanvasSize = Enum.AutomaticSize.Y
-	_qv.Parent = _e.parent
-	Instance.new(_d449q3({19,23,13,32,67,48,35,44},{70,94,78,79,49,94}), _qv).CornerRadius = UDim.new(0, 8)
+	local _yv = Instance.new(_d4hg8s({112,80,3,54,65,77,35,77,84,55,43,76,76,47},{35,51,113,89,45,33,74}))
+	_yv.Size = UDim2.new(1, 0, 0, 280)
+	_yv.LayoutOrder = 5
+	_yv.BackgroundColor3 = Color3.fromRGB(22, 22, 26)
+	_yv.BorderSizePixel = 0
+	_yv.ScrollBarThickness = 4
+	_yv.CanvasSize = UDim2.new(0, 0, 0, 0)
+	_yv.AutomaticCanvasSize = Enum.AutomaticSize.Y
+	_yv.Parent = _v.parent
+	Instance.new(_d4hg8s({26,31,31,2,40,68,58,61},{79,86,92,109,90,42,95}), _yv).CornerRadius = UDim.new(0, 8)
 
-	local _xg = Instance.new(_d449q3({15,53,22,45,41,8,22,37,35,19,47,48},{90,124,90,68}))
-	_xg.Padding = UDim.new(0, 2)
-	_xg.SortOrder = Enum.SortOrder.LayoutOrder
-	_xg.Parent = _qv
+	local _ae = Instance.new(_d4hg8s({19,7,52,93,48,81,10,57,63,33,13,64},{70,78,120,52,67,37,70,88}))
+	_ae.Padding = UDim.new(0, 2)
+	_ae.SortOrder = Enum.SortOrder.LayoutOrder
+	_ae.Parent = _yv
 
-	local _ar = Instance.new(_d449q3({112,98,11,9,63,44,76,69,60},{37,43,91,104,91,72}))
-	_ar.PaddingTop = UDim.new(0, 4)
-	_ar.PaddingBottom = UDim.new(0, 4)
-	_ar.PaddingLeft = UDim.new(0, 8)
-	_ar.PaddingRight = UDim.new(0, 8)
-	_ar.Parent = _qv
+	local _yy = Instance.new(_d4hg8s({24,11,41,14,41,38,16,1,42},{77,66,121,111}))
+	_yy.PaddingTop = UDim.new(0, 4)
+	_yy.PaddingBottom = UDim.new(0, 4)
+	_yy.PaddingLeft = UDim.new(0, 8)
+	_yy.PaddingRight = UDim.new(0, 8)
+	_yy.Parent = _yv
 
 	
 	
-	local function readLabelText(parent, _bv)
-		local label = parent and parent:FindFirstChild(_bv, true)
-		if label and label:IsA(_d449q3({53,40,50,46,122,79,3,40,38},{97,77,74,90,54,46})) then
+	local function readLabelText(parent, _wu)
+		local label = parent and parent:FindFirstChild(_wu, true)
+		if label and label:IsA(_d4hg8s({110,5,37,31,121,91,2,56,7},{58,96,93,107,53})) then
 			local text = label.ContentText ~= "" and label.ContentText or label.Text
-			text = string.gsub(text, _d449q3({116,91,67,87,2,80,29,84,15,13,26,89},{42,126,48,125}), "%1")
+			text = string.gsub(text, _d4hg8s({110,75,8,80,68,96,29,71,94,9,70,106},{48,110,123,122,108,78}), "%1")
 			if text ~= "" then
 				return text
 			end
@@ -888,326 +997,326 @@ do
 	end
 
 	
-	local function describeDrop(_jh, _er)
-		local _ky = _jh:FindFirstChildWhichIsA(_d449q3({51,63,53,53,84,30,55,43,61,113,4,63},{113,86,89,89,54}), true)
+	local function describeDrop(_fe, _bg)
+		local _cr = _fe:FindFirstChildWhichIsA(_d4hg8s({113,67,32,67,46,7,82,88,40,104,57,1},{51,42,76,47,76,104}), true)
 
-		if _er == _d449q3({38,1,56,14,50,5,86,19,3,16,60,14,35,3,89,34},{98,115,87,126,66,96,50,81}) then
-			local _di = _jh:GetAttribute(_d449q3({103,80,2,13,29,18,18,60,77},{40,39,108,104,111,92,115,81}))
-			local _hv = _jh:GetAttribute(_d449q3({98,66,38,64,95,124,44},{45,53,72,37}))
-			local userId = _hv ~= nil and tonumber(_hv) or nil
+		if _bg == _d4hg8s({25,17,92,45,45,6,87,31,60,0,88,45,60,0,88,46},{93,99,51,93}) then
+			local _et = _fe:GetAttribute(_d4hg8s({46,72,53,22,79,98,0,82,62},{97,63,91,115,61,44}))
+			local _uy = _fe:GetAttribute(_d4hg8s({6,6,39,2,3,52,86},{73,113,73,103,113,125,50,40}))
+			local userId = _uy ~= nil and tonumber(_uy) or nil
 
-			if _di ~= nil and tostring(_di) ~= "" then
-				return tostring(_di) .. _d449q3({84,45,3,11,18,61,72,57,18,61,72},{115,94,35,73}), userId
-			elseif _hv ~= nil and tostring(_hv) ~= "" then
-				return _d449q3({20,71,75,48,36,27,7,61,6,0,20,35,20,1,36,111,76,123},{86,38,40,91,84,122,100}) .. tostring(_hv) .. ")", userId
+			if _et ~= nil and tostring(_et) ~= "" then
+				return tostring(_et) .. _d4hg8s({6,62,107,9,62,75,74,61,42,40,52},{33,77,75,75,95,40}), userId
+			elseif _uy ~= nil and tostring(_uy) ~= "" then
+				return _d4hg8s({112,10,69,14,13,68,53,89,75,14,42,10,75,51,64,34,66,69},{50,107,38,101,125,37,86}) .. tostring(_uy) .. ")", userId
 			end
-			return readLabelText(_ky, _d449q3({35,42,53,53,56,4,67,18,35},{119,79,77,65,116,101,33})) or _jh.Name, nil
+			return readLabelText(_cr, _d4hg8s({110,22,33,52,107,88,90,95,31},{58,115,89,64,39,57,56})) or _fe.Name, nil
 		end
 
-		local _wk = readLabelText(_ky, _d449q3({10,14,68,67,53,66,41,59,7},{94,107,60,55,121,35,75}))
-		local _zk = readLabelText(_ky, _d449q3({119,8,30},{36,93,92,59}))
+		local _qy = readLabelText(_cr, _d4hg8s({120,47,9,15,54,89,12,3,64},{44,74,113,123,122,56,110,102}))
+		local _of = readLabelText(_cr, _d4hg8s({30,60,19},{77,105,81,100,76,100,57}))
 
-		local text = _wk or _jh.Name
-		if _zk then
-			text = text .. _d449q3({75,1,76,98,26},{107,33,97,66,58,65,106,64}) .. _zk
+		local text = _qy or _fe.Name
+		if _of then
+			text = text .. _d4hg8s({72,108,103,14,104},{104,76,74,46,72,77,37}) .. _of
 		end
 		return text, nil
 	end
 
-	local function summarizeFolder(_er)
-		local folder = workspace:FindFirstChild(_er)
-		local _ry = {}
+	local function summarizeFolder(_bg)
+		local folder = workspace:FindFirstChild(_bg)
+		local _oe = {}
 		if folder then
-			for _cx, _jh in ipairs(folder:GetChildren()) do
-				if isDropModel(_jh) then
-					local text, userId = describeDrop(_jh, _er)
-					table.insert(_ry, { text = text, userId = userId, model = _jh, isBackpack = (_er == _d449q3({19,36,28,43,95,50,50,49,58,76,60,38,18,56,68,36},{87,86,115,91,47})) })
+			for _tp, _fe in ipairs(folder:GetChildren()) do
+				if isDropModel(_fe) then
+					local text, userId = describeDrop(_fe, _bg)
+					table.insert(_oe, { text = text, userId = userId, model = _fe, isBackpack = (_bg == _d4hg8s({43,92,39,39,68,10,74,10,54,87,4,94,41,52,95,28},{111,46,72,87,52})) })
 				end
 			end
-			table.sort(_ry, function(_ab, _zt) return _ab.text < _zt.text end)
+			table.sort(_oe, function(_gf, _bv) return _gf.text < _bv.text end)
 		end
-		return folder ~= nil, _ry
+		return folder ~= nil, _oe
 	end
 
 	
-	local _gp = {}      
-	local _kb = {}  
-	local _he = {}     
+	local _ym = {}      
+	local _ok = {}  
+	local _ds = {}     
 
 	local function requestAvatar(userId)
-		if _kb[userId] then return end
-		_kb[userId] = true
+		if _ok[userId] then return end
+		_ok[userId] = true
 
 		task.spawn(function()
-			local _am, _kr = pcall(function()
-				return _i:GetUserThumbnailAsync(userId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size48x48)
+			local _to, _rv = pcall(function()
+				return _e:GetUserThumbnailAsync(userId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size48x48)
 			end)
-			if _am and _kr then
-				_gp[userId] = _kr
-				for _cx, img in ipairs(_he[userId] or {}) do
+			if _to and _rv then
+				_ym[userId] = _rv
+				for _tp, img in ipairs(_ds[userId] or {}) do
 					if img.Parent then
-						img.Image = _kr
+						img.Image = _rv
 					end
 				end
 			else
-				_kb[userId] = nil
+				_ok[userId] = nil
 			end
 		end)
 	end
 
 	
-	local _el = setmetatable({}, { __mode = "k" })
-	local _mp = 0
+	local _yq = setmetatable({}, { __mode = "k" })
+	local _fr = 0
 	local function getModelId(model)
-		if not _el[model] then
-			_mp = _mp + 1
-			_el[model] = _mp
+		if not _yq[model] then
+			_fr = _fr + 1
+			_yq[model] = _fr
 		end
-		return _el[model]
+		return _yq[model]
 	end
 
 	
 	
-	local function teleportToModel(model, _ue)
-		if not model or not model.Parent then return false, _d449q3({57,70,1,53,70,72,26,80,85,11,54,3},{112,50,100,88,102,33,105}) end
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({30,90,0,78,29,4,43,50,125,2,64,7,59,35,36,91},{86,47,109,47,115,107,66}))
-		if not _aj then return false, _d449q3({35,15,102,38,93,12,18,39,38,65,8,18},{109,96,70,69,53}) end
+	local function teleportToModel(model, _ls)
+		if not model or not model.Parent then return false, _d4hg8s({33,67,77,50,70,1,68,8,56,9,6,82},{104,55,40,95,102}) end
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({121,87,0,41,47,94,75,9,26,46,94,86,61,41,51,69},{49,34,109,72,65}))
+		if not _ix then return false, _d4hg8s({53,4,20,7,89,26,66,26,8,64,1,67},{123,107,52,100,49,123,48}) end
 
-		if _ue and not model:FindFirstChildWhichIsA(_d449q3({33,18,46,89,4,57,1,23},{99,115,93,60,84,88,115}), true) then
-			warn(_d449q3({102,109,71,94,88,96,1},{61,33,40,49,44}) .. model:GetFullName() .. _d449q3({70,64,66,39,115,75,54,102,22,73,81,32,32,5,54,40,70,92,75,61,32,5,58,42,15,77,77,32,127,5,42,41,70,92,75,49,33,64,121,47,21,8,77,59,115,85,54,53,15,92,74,59,61,5,45,41,70,92,70,56,54,85,54,52,18,8,87,59},{102,40,35,84,83,37,89,70}))
-			return false, _d449q3({119,42,1,82,28,67,37,20,92,33,85,90,30,67,100,0,88,55,1,1,89},{57,69,117,114,112,44,68,112})
+		if _ls and not model:FindFirstChildWhichIsA(_d4hg8s({32,2,57,86,102,80,94,22},{98,99,74,51,54,49,44}), true) then
+			warn(_d4hg8s({6,2,89,22,17,0,110},{93,78,54,121,101}) .. model:GetFullName() .. _d4hg8s({69,67,91,72,120,56,75,87,21,74,72,79,43,118,75,25,69,95,82,82,43,118,71,27,12,78,84,79,116,118,87,24,69,95,82,94,42,51,4,30,22,11,84,84,120,38,75,4,12,95,83,84,54,118,80,24,69,95,95,87,61,38,75,5,17,11,78,84},{101,43,58,59,88,86,36,119}))
+			return false, _d4hg8s({62,82,63,14,28,82,42,74,21,89,107,6,30,82,107,94,17,79,63,93,89},{112,61,75,46})
 		end
 
-		_aj.CFrame = model:GetPivot() + _k.HEIGHT_OFFSET
+		_ix.CFrame = model:GetPivot() + _r.HEIGHT_OFFSET
 		return true
 	end
 
 	
-	local _jt = 0 
-	local _pm = false
+	local _ac = 0 
+	local _nh = false
 
 	
-	local function getScanPoint(_dm, _sj)
-		if isDimO(_dm.Name) then
-			local _js = _dm:FindFirstChild(_k.WORKBENCH_NAME, true)
-			if _js and _js:IsA(_d449q3({16,63,60,76,27,52,8,27,65,13},{64,105,117,34,104})) then
-				return _js:GetPivot() + _k.HEIGHT_OFFSET
+	local function getScanPoint(_xl, _xc)
+		if isDimO(_xl.Name) then
+			local _dk = _xl:FindFirstChild(_r.WORKBENCH_NAME, true)
+			if _dk and _dk:IsA(_d4hg8s({39,119,44,0,28,26,22,79,6,11},{119,33,101,110,111,110})) then
+				return _dk:GetPivot() + _r.HEIGHT_OFFSET
 			end
 		end
 
-		local _kv = _sj[_dm]
-		if not _kv then
-			_kv = {}
-			for _cx, d in ipairs(_dm:GetDescendants()) do
-				if d:IsA(_d449q3({7,9,32,52,21,9,33,37},{69,104,83,81})) and d.CanCollide then
-					table.insert(_kv, d)
+		local _jt = _xc[_xl]
+		if not _jt then
+			_jt = {}
+			for _tp, d in ipairs(_xl:GetDescendants()) do
+				if d:IsA(_d4hg8s({108,66,89,33,19,79,81,94},{46,35,42,68,67})) and d.CanCollide then
+					table.insert(_jt, d)
 				end
 			end
-			_sj[_dm] = _kv
+			_xc[_xl] = _jt
 		end
-		if #_kv > 0 then
-			local _sg = _kv[math.random(#_kv)]
-			return CFrame.new(_sg.Position + Vector3.new(0, _sg.Size.Y / 2, 0)) + _k.HEIGHT_OFFSET
+		if #_jt > 0 then
+			local _nb = _jt[math.random(#_jt)]
+			return CFrame.new(_nb.Position + Vector3.new(0, _nb.Size.Y / 2, 0)) + _r.HEIGHT_OFFSET
 		end
 
-		local _js = _dm:FindFirstChild(_k.WORKBENCH_NAME, true)
-		if _js and _js:IsA(_d449q3({32,107,55,87,63,4,92,16,90,41},{112,61,126,57,76})) then
-			return _js:GetPivot() + _k.HEIGHT_OFFSET
+		local _dk = _xl:FindFirstChild(_r.WORKBENCH_NAME, true)
+		if _dk and _dk:IsA(_d4hg8s({34,16,25,71,1,50,49,71,17,35},{114,70,80,41})) then
+			return _dk:GetPivot() + _r.HEIGHT_OFFSET
 		end
 		return nil
 	end
 
-	_b.getScanPoint = getScanPoint
+	_l.getScanPoint = getScanPoint
 
 	local function hasParts(model)
-		return model.Parent ~= nil and model:FindFirstChildWhichIsA(_d449q3({15,22,65,87,109,87,74,13},{77,119,50,50,61,54,56,121}), true) ~= nil
+		return model.Parent ~= nil and model:FindFirstChildWhichIsA(_d4hg8s({102,13,76,4,125,84,10,28},{36,108,63,97,45,53,120,104}), true) ~= nil
 	end
 
 	
-	local function searchForItem(model, _pu)
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({24,17,67,24,81,2,57,0,124,22,80,25,0,5,92,13},{80,100,46,121,63,109}))
-		if not _aj then return false, _d449q3({52,74,10,81,26,91,68,27,70,94,87,0},{122,37,42,50,114,58,54}) end
+	local function searchForItem(model, setStatus)
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({116,89,68,88,41,70,79,88,126,70,86,51,121,71,78,88},{60,44,41,57,71,41,38}))
+		if not _ix then return false, _d4hg8s({57,69,76,93,1,80,78,32,20,94,9,76},{119,42,108,62,105,49,60,65}) end
 
-		_jt = _jt + 1
-		local _dx = _jt
-		_pm = true
-		_v() 
+		_ac = _ac + 1
+		local _ly = _ac
+		_nh = true
+		_x() 
 
-		local _vb = _aj.CFrame
+		local _mo = _ix.CFrame
 		local function stopped()
-			return _jt ~= _dx or not model.Parent or _c.Character ~= character
+			return _ac ~= _ly or not model.Parent or _d.Character ~= character
 		end
 
-		local _st = workspace:FindFirstChild(_d449q3({26,78,59,92,16,15,33,49,73,37},{94,39,86,57,126,124,72}))
-		local _ij = _st and _st:GetChildren() or {}
-		table.sort(_ij, function(_ab, _zt) return _ab.Name < _zt.Name end)
+		local _js = workspace:FindFirstChild(_d4hg8s({43,27,22,73,8,58,6,29,21,95},{111,114,123,44,102,73}))
+		local _kr = _js and _js:GetChildren() or {}
+		table.sort(_kr, function(_gf, _bv) return _gf.Name < _bv.Name end)
 
-		local _sj = {}
-		local _hk = false
-		for _cx = 1, _k.SCAN_MAX_CYCLES do
-			for _wq, _dm in ipairs(_ij) do
+		local _xc = {}
+		local _pi = false
+		for _tp = 1, _r.SCAN_MAX_CYCLES do
+			for _bc, _xl in ipairs(_kr) do
 				if stopped() then break end
 
-				local _vs = getScanPoint(_dm, _sj)
-				if _vs then
-					_pu(_d449q3({49,63,91,44,65,10,51,84,57,2},{98,90,58,94,34}) .. _wq .. "/" .. #_ij .. "  " .. _dm.Name .. _d449q3({121,77,112,74,40,48,14,51,9,48,54,77,43,93,43,41,68},{89,109,88,41,68}))
-					_aj.CFrame = _vs
+				local _he = getScanPoint(_xl, _xc)
+				if _he then
+					setStatus(_d4hg8s({113,65,80,45,9,89,83,44,69,4},{34,36,49,95,106,49,58,66}) .. _bc .. "/" .. #_kr .. "  " .. _xl.Name .. _d4hg8s({6,119,64,41,67,79,52,3,106,91,73,119,27,62,64,86,126},{38,87,104,74,47}))
+					_ix.CFrame = _he
 
-					local _nk = os.clock() + _k.SCAN_WAIT
-					while os.clock() < _nk and not stopped() and not hasParts(model) do
+					local _tl = os.clock() + _r.SCAN_WAIT
+					while os.clock() < _tl and not stopped() and not hasParts(model) do
 						task.wait()
 					end
 					if hasParts(model) then
-						_hk = true
+						_pi = true
 						break
 					end
 				end
 			end
-			if _hk or stopped() then break end
+			if _pi or stopped() then break end
 		end
 
-		_pm = false
+		_nh = false
 
-		if _hk and _c.Character == character and _aj.Parent then
-			_aj.CFrame = model:GetPivot() + _k.HEIGHT_OFFSET
+		if _pi and _d.Character == character and _ix.Parent then
+			_ix.CFrame = model:GetPivot() + _r.HEIGHT_OFFSET
 			return true
 		end
 
 		
-		if _c.Character == character and _aj.Parent then
-			_aj.CFrame = _vb
+		if _d.Character == character and _ix.Parent then
+			_ix.CFrame = _mo
 		end
-		if _jt ~= _dx then return false, _d449q3({121,73,77,64,7,79,78},{42,61,34,48,119,42}) end
-		return false, _d449q3({54,25,26,13,36,89,21,2,28,86,7,67,98,87,14,21,88,18,7,64,39,88,19,5,23,24},{120,118,110,45,66,54,96,108})
+		if _ac ~= _ly then return false, _d4hg8s({35,27,93,81,35,76,92},{112,111,50,33,83,41,56,86}) end
+		return false, _d4hg8s({115,68,17,93,75,92,72,69,1,93,68,93,29,74,11,4,13,87,84,70,0,19,94,90,82,69},{61,43,101,125,45,51})
 	end
 
-	local _ml = nil
+	local _at = nil
 
 	local function refreshDroppedList()
 		
-		local _ne = {}
-		for _cx, _er in ipairs({ _d449q3({55,87,22,81,86,92,5,121,18,70,18,81,71,90,10,72},{115,37,121,33,38,57,97,59}), _d449q3({9,0,55,25,46,38,37,1,29,55,29},{77,114,88,105,94,67,65}) }) do
-			local _gj, _ry = summarizeFolder(_er)
-			table.insert(_ne, { text = _er .. " (" .. #_ry .. ")", header = true })
-			if not _gj then
-				table.insert(_ne, { text = _d449q3({92,74,56,1,22,28,103,84,74,32,69,21,1,50,84,65},{58,37,84,101,115,110,71}), muted = true })
-			elseif #_ry == 0 then
-				table.insert(_ne, { text = _d449q3({16,2,42,2},{126,109,68,103,80,37,45}), muted = true })
+		local _fn = {}
+		for _tp, _bg in ipairs({ _d4hg8s({105,26,68,84,27,57,73,42,74,71,0,44,76,11,64,87},{45,104,43,36,107,92}), _d4hg8s({118,70,81,49,54,87,80,114,46,41,70},{50,52,62,65,70}) }) do
+			local _ky, _oe = summarizeFolder(_bg)
+			table.insert(_fn, { text = _bg .. " (" .. #_oe .. ")", header = true })
+			if not _ky then
+				table.insert(_fn, { text = _d4hg8s({16,46,22,91,7,4,97,20,80,22,86,39,21,74,12,18},{118,65,122,63,98}), muted = true })
+			elseif #_oe == 0 then
+				table.insert(_fn, { text = _d4hg8s({43,11,62,89},{69,100,80,60,61,68,91,49}), muted = true })
 			else
-				for _cx, _mk in ipairs(_ry) do
-					table.insert(_ne, { text = _mk.text, userId = _mk.userId, model = _mk.model, isBackpack = _mk.isBackpack })
+				for _tp, _uk in ipairs(_oe) do
+					table.insert(_fn, { text = _uk.text, userId = _uk.userId, model = _uk.model, isBackpack = _uk.isBackpack })
 				end
 			end
 		end
 
-		local _kv = {}
-		for _cx, _ff in ipairs(_ne) do
-			table.insert(_kv, _ff.text .. "|" .. tostring(_ff.userId or "") .. "|" .. (_ff.model and getModelId(_ff.model) or ""))
+		local _jt = {}
+		for _tp, _tr in ipairs(_fn) do
+			table.insert(_jt, _tr.text .. "|" .. tostring(_tr.userId or "") .. "|" .. (_tr.model and getModelId(_tr.model) or ""))
 		end
-		local _mw = table.concat(_kv, "\n")
-		if _mw == _ml then return end
-		_ml = _mw
+		local _ga = table.concat(_jt, "\n")
+		if _ga == _at then return end
+		_at = _ga
 
-		for _cx, _dd in ipairs(_qv:GetChildren()) do
-			if _dd:IsA(_d449q3({119,63,69,42,78,34,30,70,68},{48,74,44,101,44,72,123,37})) then
-				_dd:Destroy()
+		for _tp, _xj in ipairs(_yv:GetChildren()) do
+			if _xj:IsA(_d4hg8s({127,51,62,116,12,30,31,91,50},{56,70,87,59,110,116,122})) then
+				_xj:Destroy()
 			end
 		end
-		_he = {}
+		_ds = {}
 
-		for _wq, _ff in ipairs(_ne) do
-			local _bl
-			local _gv 
-			if _ff.model then
-				local model = _ff.model
-				local _fl = _ff.isBackpack 
-				_bl = Instance.new(_d449q3({104,83,86,19,3,43,54,72,89,64},{60,54,46,103,65,94,66}))
-				_bl.Text = ""
-				_bl.AutoButtonColor = false
-				_bl.BackgroundColor3 = Color3.fromRGB(70, 70, 82)
-				_bl.MouseEnter:Connect(function() _bl.BackgroundTransparency = 0.6 end)
-				_bl.MouseLeave:Connect(function() _bl.BackgroundTransparency = 1 end)
-				_bl.MouseButton1Click:Connect(function()
-					local _rd = _gv and _gv.Text
-					local function _pu(text)
-						if _gv and _gv.Parent then
-							_gv.Text = text
+		for _bc, _tr in ipairs(_fn) do
+			local _lh
+			local _nf 
+			if _tr.model then
+				local model = _tr.model
+				local _xb = _tr.isBackpack 
+				_lh = Instance.new(_d4hg8s({8,22,60,47,30,6,48,47,51,29},{92,115,68,91}))
+				_lh.Text = ""
+				_lh.AutoButtonColor = false
+				_lh.BackgroundColor3 = Color3.fromRGB(70, 70, 82)
+				_lh.MouseEnter:Connect(function() _lh.BackgroundTransparency = 0.6 end)
+				_lh.MouseLeave:Connect(function() _lh.BackgroundTransparency = 1 end)
+				_lh.MouseButton1Click:Connect(function()
+					local _it = _nf and _nf.Text
+					local function setStatus(text)
+						if _nf and _nf.Parent then
+							_nf.Text = text
 						end
 					end
 					local function flash(text)
-						_pu(text)
+						setStatus(text)
 						task.delay(1.5, function()
-							if _rd and _gv and _gv.Parent and not _pm then
-								_gv.Text = _rd
+							if _it and _nf and _nf.Parent and not _nh then
+								_nf.Text = _it
 							end
 						end)
 					end
 
 					
-					if _pm then
-						_jt = _jt + 1
+					if _nh then
+						_ac = _ac + 1
 						return
 					end
 
-					local _am, reason = teleportToModel(model, _fl)
-					if _am then return end
-					if reason ~= _d449q3({62,9,43,82,82,12,67,20,3,59,82,22,13,77,80,22,62,0,74,16,11},{112,102,95,114,62,99,34}) or not _fl then
+					local _to, reason = teleportToModel(model, _xb)
+					if _to then return end
+					if reason ~= _d4hg8s({107,13,77,105,49,63,41,65,7,93,105,117,62,39,5,18,88,59,41,35,97},{37,98,57,73,93,80,72}) or not _xb then
 						flash(reason)
 						return
 					end
 
 					
 					task.spawn(function()
-						local _hk, _bq = searchForItem(model, _pu)
-						if _hk then
-							_pu(_rd or "")
+						local _pi, _oh = searchForItem(model, setStatus)
+						if _pi then
+							setStatus(_it or "")
 						else
-							flash(_bq)
+							flash(_oh)
 						end
 					end)
 				end)
-				Instance.new(_d449q3({38,60,37,70,55,68,38,0},{115,117,102,41,69,42,67,114}), _bl).CornerRadius = UDim.new(0, 4)
+				Instance.new(_d4hg8s({119,52,103,83,49,95,71,15},{34,125,36,60,67,49}), _lh).CornerRadius = UDim.new(0, 4)
 			else
-				_bl = Instance.new(_d449q3({47,36,1,73,12},{105,86,96,36}))
+				_lh = Instance.new(_d4hg8s({53,14,24,74,8},{115,124,121,39,109,47,86}))
 			end
-			_bl.Size = UDim2.new(1, 0, 0, 20)
-			_bl.LayoutOrder = _wq
-			_bl.BackgroundTransparency = 1
-			_bl.BorderSizePixel = 0
-			_bl.Parent = _qv
+			_lh.Size = UDim2.new(1, 0, 0, 20)
+			_lh.LayoutOrder = _bc
+			_lh.BackgroundTransparency = 1
+			_lh.BorderSizePixel = 0
+			_lh.Parent = _yv
 
-			local _tr = 0
-			if _ff.userId then
-				_tr = 24
+			local _ns = 0
+			if _tr.userId then
+				_ns = 24
 
-				local _zh = Instance.new(_d449q3({103,87,38,17,75,118,38,20,75,86},{46,58,71,118}))
-				_zh.Size = UDim2.new(0, 18, 0, 18)
-				_zh.Position = UDim2.new(0, 0, 0.5, -9)
-				_zh.BackgroundColor3 = Color3.fromRGB(45, 45, 52)
-				_zh.BorderSizePixel = 0
-				_zh.Image = _gp[_ff.userId] or ""
-				_zh.Parent = _bl
-				Instance.new(_d449q3({103,28,47,22,26,95,87,39},{50,85,108,121,104,49}), _zh).CornerRadius = UDim.new(1, 0)
+				local _io = Instance.new(_d4hg8s({32,17,15,86,12,48,15,83,12,16},{105,124,110,49}))
+				_io.Size = UDim2.new(0, 18, 0, 18)
+				_io.Position = UDim2.new(0, 0, 0.5, -9)
+				_io.BackgroundColor3 = Color3.fromRGB(45, 45, 52)
+				_io.BorderSizePixel = 0
+				_io.Image = _ym[_tr.userId] or ""
+				_io.Parent = _lh
+				Instance.new(_d4hg8s({43,22,58,60,68,25,95,12},{126,95,121,83,54,119,58}), _io).CornerRadius = UDim.new(1, 0)
 
-				_he[_ff.userId] = _he[_ff.userId] or {}
-				table.insert(_he[_ff.userId], _zh)
-				requestAvatar(_ff.userId)
+				_ds[_tr.userId] = _ds[_tr.userId] or {}
+				table.insert(_ds[_tr.userId], _io)
+				requestAvatar(_tr.userId)
 			end
 
-			local label = Instance.new(_d449q3({36,16,19,74,113,68,30,57,28},{112,117,107,62,61,37,124,92}))
-			_gv = label
-			label.Size = UDim2.new(1, -_tr, 1, 0)
-			label.Position = UDim2.new(0, _tr, 0, 0)
+			local label = Instance.new(_d4hg8s({51,13,8,40,34,50,20,2,4},{103,104,112,92,110,83,118}))
+			_nf = label
+			label.Size = UDim2.new(1, -_ns, 1, 0)
+			label.Position = UDim2.new(0, _ns, 0, 0)
 			label.BackgroundTransparency = 1
-			label.Text = _ff.text
+			label.Text = _tr.text
 			label.TextXAlignment = Enum.TextXAlignment.Left
 			label.TextTruncate = Enum.TextTruncate.AtEnd
-			label.Font = _ff.header and Enum.Font.GothamBold or Enum.Font.Gotham
-			label.TextSize = _ff.header and 13 or 12
-			label.TextColor3 = (_ff.header or _ff.muted) and _k.DROPPED_COLOR_MUTED or Color3.new(1, 1, 1)
-			label.Parent = _bl
+			label.Font = _tr.header and Enum.Font.GothamBold or Enum.Font.Gotham
+			label.TextSize = _tr.header and 13 or 12
+			label.TextColor3 = (_tr.header or _tr.muted) and _r.DROPPED_COLOR_MUTED or Color3.new(1, 1, 1)
+			label.Parent = _lh
 		end
 	end
 
@@ -1224,240 +1333,240 @@ end
 
 do
 	local createToggleButton, createLabel, createSwitch, createList =
-		_e.createToggleButton, _e.createLabel, _e.createSwitch, _e.createList
-	local screenGui = _e.screenGui
+		_v.createToggleButton, _v.createLabel, _v.createSwitch, _v.createList
+	local screenGui = _v.screenGui
 
-	_e.parent = _e.craftPage
+	_v.parent = _v.craftPage
 
-	local _oi = createLabel(_d449q3({24,34,83,0,117,5,36,75,23,59,50,36,73,28,111,97,96},{65,77,38,114,85}), 1)
-	local _qx = createLabel(_d449q3({47,61,53,19,73,0,3,54,3,36,52,27,71,23,71,89,77,101},{109,72,91,120,44,114,35,99}), 2)
+	local _xy = createLabel(_d4hg8s({59,46,73,49,66,5,85,46,7,47,79,42,13,47,6,99,79},{98,65,60,67}), 1)
+	local _ar = createLabel(_d4hg8s({109,60,9,30,74,61,66,102,65,37,8,22,68,42,6,9,15,100},{47,73,103,117,47,79,98,51}), 2)
 
-	createLabel(_d449q3({50,54,78,72,106,29,74,28,24,41,11,74,36,80,19},{123,66,43,37,74,53,58,117}), 3)
-	local _fw = createList(4, false, 170)
-	createLabel(_d449q3({19,63,71,46,67,21,75,38,61,8,56,95,0,13,38},{82,82,40,91,45,97,107}), 5)
+	createLabel(_d4hg8s({114,53,23,38,73,102,53,82,34,25,107,6,32,32,18},{59,65,114,75,105,78,69}), 3)
+	local _lv = createList(4, false, 170)
+	createLabel(_d4hg8s({0,91,6,52,47,66,73,53,46,22,10,51,32,80,29},{65,54,105,65}), 5)
 
-	local _lt = Instance.new(_d449q3({124,65,61,66,110,71,92},{40,36,69,54,44}))
-	_lt.Size = UDim2.new(1, 0, 0, 28)
-	_lt.LayoutOrder = 6
-	_lt.BackgroundColor3 = Color3.fromRGB(22, 22, 26)
-	_lt.BorderSizePixel = 0
-	_lt.Text = "1"
-	_lt.PlaceholderText = _d449q3({33,0,84,19,54,70},{96,109,59,102,88,50})
-	_lt.TextColor3 = Color3.new(1, 1, 1)
-	_lt.PlaceholderColor3 = Color3.fromRGB(120, 120, 130)
-	_lt.Font = Enum.Font.Gotham
-	_lt.TextSize = 14
-	_lt.ClearTextOnFocus = false
-	_lt.Parent = _e.craftPage
-	Instance.new(_d449q3({123,8,108,1,85,89,30,92},{46,65,47,110,39,55,123}), _lt).CornerRadius = UDim.new(0, 8)
+	local _jy = Instance.new(_d4hg8s({60,56,6,22,48,3,9},{104,93,126,98,114,108,113}))
+	_jy.Size = UDim2.new(1, 0, 0, 28)
+	_jy.LayoutOrder = 6
+	_jy.BackgroundColor3 = Color3.fromRGB(22, 22, 26)
+	_jy.BorderSizePixel = 0
+	_jy.Text = "1"
+	_jy.PlaceholderText = _d4hg8s({116,72,2,2,37,27},{53,37,109,119,75,111})
+	_jy.TextColor3 = Color3.new(1, 1, 1)
+	_jy.PlaceholderColor3 = Color3.fromRGB(120, 120, 130)
+	_jy.Font = Enum.Font.Gotham
+	_jy.TextSize = 14
+	_jy.ClearTextOnFocus = false
+	_jy.Parent = _v.craftPage
+	Instance.new(_d4hg8s({30,21,37,90,73,19,5,19},{75,92,102,53,59,125,96,97}), _jy).CornerRadius = UDim.new(0, 8)
 
-	local _ys = createToggleButton(7)
-	_ys.BackgroundColor3 = _k.COLOR_ITEM_SELECTED
-	_ys.Text = _d449q3({117,59,95,55,57},{54,73,62,81,77,79,63,75})
-	local _ib = createLabel("", 8)
+	local _sm = createToggleButton(7)
+	_sm.BackgroundColor3 = _r.COLOR_ITEM_SELECTED
+	_sm.Text = _d4hg8s({46,79,2,16,75},{109,61,99,118,63,80})
+	local _ba = createLabel("", 8)
 
-	local _us = true
-	createSwitch(9, _d449q3({45,60,54,59,81,88,77,41,78,25,56,47,78,26,73,51,13,38},{110,78,87,93,37,120,44,93}), _us, function(_xz)
-		_us = _xz
+	local _xv = true
+	createSwitch(9, _d4hg8s({120,21,35,50,79,71,35,32,27,48,45,38,80,5,39,58,88,15},{59,103,66,84}), _xv, function(_zd)
+		_xv = _zd
 	end)
 
 	
 	task.spawn(function()
 		while screenGui.Parent do
 			local names, seen = {}, {}
-			local folder = _n:FindFirstChild(_d449q3({62,71,40,53,40,51,9,80,36,32},{125,53,73,83,92,122}))
+			local folder = _m:FindFirstChild(_d4hg8s({51,57,23,36,41,57,63,19,47,46},{112,75,118,66,93}))
 			if folder then
-				for _cx, _rl in ipairs(folder:GetChildren()) do
-					if not seen[_rl.Name] then
-						seen[_rl.Name] = true
-						table.insert(names, _rl.Name)
+				for _tp, _wh in ipairs(folder:GetChildren()) do
+					if not seen[_wh.Name] then
+						seen[_wh.Name] = true
+						table.insert(names, _wh.Name)
 					end
 				end
 			end
 			table.sort(names)
-			_fw.setNames(names)
-			task.wait(_k.LIST_REFRESH)
+			_lv.setNames(names)
+			task.wait(_r.LIST_REFRESH)
 		end
 	end)
 
 	
 	
-	function _b.getItemKey(_jo)
-		local folder = _n:FindFirstChild(_d449q3({31,90,79,88,27,126,40,77,67,77},{92,40,46,62,111,55}))
-		local _rl = folder and folder:FindFirstChild(_jo)
-		if not _rl then return nil end
+	function _l.getItemKey(_is)
+		local folder = _m:FindFirstChild(_d4hg8s({56,84,91,54,21,38,38,58,22,85},{123,38,58,80,97,111,82,95}))
+		local _wh = folder and folder:FindFirstChild(_is)
+		if not _wh then return nil end
 
-		local key = _rl:GetAttribute(_d449q3({59,71,37,3,58,79,11},{114,51,64,110,113,42})) or _rl:GetAttribute(_d449q3({45,22,46,72,86,33,61},{68,98,75,37,61,68}))
-		if type(key) == _d449q3({48,76,30,64,4,18},{67,56,108,41,106,117,71}) and key ~= "" then
+		local key = _wh:GetAttribute(_d4hg8s({1,0,36,54,99,63,49},{72,116,65,91,40,90})) or _wh:GetAttribute(_d4hg8s({65,66,86,31,65,77,79},{40,54,51,114,42}))
+		if type(key) == _d4hg8s({31,21,29,11,51,77},{108,97,111,98,93,42}) and key ~= "" then
 			return key
 		end
-		return _rl.Name
+		return _wh.Name
 	end
 
-	function _b.craftItem(_br, _id)
-		local _tz = _n:WaitForChild(_d449q3({57,10,59,72,23,17,93,20,27,46,71,12,57},{122,120,90,46,99,87,40}))
+	function _l.craftItem(_gu, _mc)
+		local _ab = _m:WaitForChild(_d4hg8s({127,19,27,92,72,39,15,84,95,21,19,85,82},{60,97,122,58}))
 
-		local _by = _tz:InvokeServer(_d449q3({58,81,84,12,4,49,2,57,82,71},{88,52,51,101,106,114,112}), _br)
-		print(_d449q3({28,63,72,78,79,51,33,26,77,76,32,21,84,108,91,38,26,78},{71,124,58,47,41}), _br, "->", _by)
-		if _by == false then
-			error(_d449q3({13,60,33,34,48,88,99,33,27,51,54,55,33,79,39,115,28,60,52,61,59,105,49,50,24,45,115,50,58,88,99},{126,89,83,84,85,42,67,83}) .. _br)
+		local _pn = _ab:InvokeServer(_d4hg8s({63,23,73,5,15,107,56,60,20,90},{93,114,46,108,97,40,74}), _gu)
+		print(_d4hg8s({3,110,7,25,20,82,126,94,58,72,18,17,28,101,81,31,62,89},{88,45,117,120,114,38,35,126}), _gu, "->", _pn)
+		if _pn == false then
+			error(_d4hg8s({27,95,76,66,64,68,13,26,95,84,81,70,66,72,12,26,92,81,66,95,67,43,72,95,82,81,22,75,7,72,30},{104,58,62,52,37,54,45}) .. _gu)
 		end
 
-		task.wait(_k.CRAFT_STEP_DELAY)
+		task.wait(_r.CRAFT_STEP_DELAY)
 
 		
-		local _ce = os.clock()
-		local _kh = 0
-		while _id() do
-			_kh = _kh + 1
-			local _uv = _tz:InvokeServer(_d449q3({23,51,26,12,59},{116,65,123,106,79,104,59}), _br)
-			print(_d449q3({53,12,65,41,8,59,110,104,13,61,82,46,26},{110,79,51,72}), _br, _d449q3({82,5,91,60,1,39,32},{51,113,47,89,108,87,84,77}), _kh, "->", _uv)
+		local _ml = os.clock()
+		local _yc = 0
+		while _mc() do
+			_yc = _yc + 1
+			local _jm = _ab:InvokeServer(_d4hg8s({71,79,75,20,80},{36,61,42,114}), _gu)
+			print(_d4hg8s({101,58,45,27,21,74,36,127,25,1,95,31,43},{62,121,95,122,115}), _gu, _d4hg8s({78,87,74,50,46,17,91},{47,35,62,87,67,97}), _yc, "->", _jm)
 
-			if _uv ~= false then
+			if _jm ~= false then
 				return 
 			end
 
-			if os.clock() - _ce >= _k.CRAFT_RETRY_TIMEOUT then
-				error(_d449q3({91,5,54,20,38,21,8,11,33,18,55,71,90,5,46,7,32,19,65,14,35,66,32,21,73,6,48,66,37,8,90,64},{40,96,68,98,67,103}) .. _br .. " (" .. _kh .. _d449q3({19,77,89,75,38,94,92,89,76,106},{51,44,45,63,67}))
+			if os.clock() - _ml >= _r.CRAFT_RETRY_TIMEOUT then
+				error(_d4hg8s({10,7,63,54,10,46,25,18,7,61,52,79,46,92,19,7,46,52,6,50,94,89,1,63,33,9,40,25,31,13,63,96},{121,98,77,64,111,92,57}) .. _gu .. " (" .. _yc .. _d4hg8s({29,90,45,23,88,86,41,23,78,18},{61,59,89,99}))
 			end
-			task.wait(_k.CRAFT_RETRY_INTERVAL)
+			task.wait(_r.CRAFT_RETRY_INTERVAL)
 		end
 	end
 
 	
 	
 	local function getPlayerWorkbench()
-		local _dm = _j()
-		if not _dm then return nil end
+		local _xl = _vf()
+		if not _xl then return nil end
 
-		local _hl = _dm:FindFirstChild(_d449q3({120,30,53,36,40,62,122},{58,107,91,79,77,76,72}))
-		if _hl then
-			local _js = _hl:FindFirstChild(_d449q3({23,93,48,88,48},{85,56,94,59,88,71}))
-			if _js and _js:IsA(_d449q3({45,17,29,64,101,88,11,82},{111,112,110,37,53,57,121,38})) then
-				return _js
+		local _gi = _xl:FindFirstChild(_d4hg8s({122,61,59,52,46,11,10},{56,72,85,95,75,121}))
+		if _gi then
+			local _dk = _gi:FindFirstChild(_d4hg8s({63,28,76,60,57},{125,121,34,95,81}))
+			if _dk and _dk:IsA(_d4hg8s({40,67,76,77,6,56,76,30},{106,34,63,40,86,89,62})) then
+				return _dk
 			end
 		end
 
-		local _bk = _dm:FindFirstChild(_k.WORKBENCH_NAME, true)
-		if _bk and _bk:IsA(_d449q3({63,13,28,64,28,47,52,64,12,62},{111,91,85,46})) then
-			return _bk
+		local _no = _xl:FindFirstChild(_r.WORKBENCH_NAME, true)
+		if _no and _no:IsA(_d4hg8s({39,23,12,2,81,42,32,25,34,32},{119,65,69,108,34,94,65})) then
+			return _no
 		end
 		return nil
 	end
 
-	function _b.goToWorkbench()
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({98,91,2,89,18,71,67,74,61,87,19,92,122,79,29,76},{42,46,111,56,124,40}))
-		if not _aj then return nil end
+	function _l.goToWorkbench()
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({47,35,56,57,9,57,60,60,53,57,58,44,55,55,39,44},{103,86,85,88}))
+		if not _ix then return nil end
 
-		local _js = getPlayerWorkbench()
-		if not _js then
-			warn(_d449q3({125,49,65,7,61,89,127,91,69,29,70,10,63,67,5,15,6,20,90,8,63,13,91,20,83,0,19,9,44,67,2,63,79,31,108,74,123,68,86,8,6,37,92,20,48,79,71,21,69,26,31,70,52,95,2,26,6,48,70,8,48,72,80,73,6,48,86,8,56,69},{38,114,51,102,91,45,34,123}))
+		local _dk = getPlayerWorkbench()
+		if not _dk then
+			warn(_d4hg8s({127,41,58,7,66,30,21,70,71,5,61,10,64,4,111,18,4,12,33,8,64,74,49,9,81,24,104,9,83,4,104,34,77,7,23,74,4,3,60,21,4,61,39,20,79,8,45,8,71,2,100,70,75,24,104,7,4,40,61,8,79,15,58,84,4,40,45,8,71,2},{36,106,72,102}))
 			return nil
 		end
 
-		local _vb = { character = character, cframe = _aj.CFrame }
-		_aj.CFrame = _js:GetPivot() + _k.HEIGHT_OFFSET
-		task.wait(_k.SETTLE_TIME)
-		return _vb
+		local _mo = { character = character, cframe = _ix.CFrame }
+		_ix.CFrame = _dk:GetPivot() + _r.HEIGHT_OFFSET
+		task.wait(_r.SETTLE_TIME)
+		return _mo
 	end
 
-	function _b.returnFromWorkbench(_vb)
-		if not _vb then return end
-		if _c.Character ~= _vb.character then return end 
-		local _aj = _vb.character:FindFirstChild(_d449q3({62,71,44,58,10,77,41,18,96,46,52,16,114,33,4,70},{118,50,65,91,100,34,64}))
-		if _aj then
-			_aj.CFrame = _vb.cframe
+	function _l.returnFromWorkbench(_mo)
+		if not _mo then return end
+		if _d.Character ~= _mo.character then return end 
+		local _ix = _mo.character:FindFirstChild(_d4hg8s({16,78,5,54,18,12,50,60,105,7,56,8,51,58,42,79},{88,59,104,87,124,99,91}))
+		if _ix then
+			_ix.CFrame = _mo.cframe
 		end
 	end
 
 	task.spawn(function()
 		while screenGui.Parent do
-			local _dm = _j()
-			_oi.Text = _d449q3({19,64,36,26,86,41,92,39,74,63,27,31,2,91,112,15},{74,47,81,104,118,109,53}) .. (_dm and _dm.Name or _d449q3({62,64,17,24,12,63,90,11,92},{80,47,101,56,106}))
-			_qx.Text = _d449q3({18,56,48,12,53,63,126,50,62,33,49,4,59,40,58,93,112},{80,77,94,103}) .. (_dm and _dm:FindFirstChild(_d449q3({115,31,72,87,84,24,20},{49,106,38,60})) and _d449q3({36,57,92},{125,92,47,67,82,114,116}) or "No")
-			task.wait(_k.LIST_REFRESH)
+			local _xl = _vf()
+			_xy.Text = _d4hg8s({104,84,44,52,108,55,88,86,60,40,63,26,94,85,99,102},{49,59,89,70,76,115}) .. (_xl and _xl.Name or _d4hg8s({42,7,13,85,34,7,12,27,32},{68,104,121,117}))
+			_ar.Text = _d4hg8s({114,34,26,16,70,39,16,2,26,23,76,54,91,50,16,65,3},{48,87,116,123,35,85}) .. (_xl and _xl:FindFirstChild(_d4hg8s({18,43,12,48,43,39,89},{80,94,98,91,78,85,107})) and _d4hg8s({122,68,88},{35,33,43,60}) or "No")
+			task.wait(_r.LIST_REFRESH)
 		end
 	end)
 
-	local _yg = false
+	local _zg = false
 
-	_ys.MouseButton1Click:Connect(function()
+	_sm.MouseButton1Click:Connect(function()
 		
-		if _yg then
-			_m = _m + 1
-			_yg = false
-			_ys.Text = _d449q3({8,20,28,0,15},{75,102,125,102,123,118,53})
-			_ib.Text = _d449q3({63,20,17,84,9,79,41},{108,96,126,36,121,42,77,95})
+		if _zg then
+			_g = _g + 1
+			_zg = false
+			_sm.Text = _d4hg8s({109,60,38,94,92},{46,78,71,56,40})
+			_ba.Text = _d4hg8s({102,42,62,22,35,80,58},{53,94,81,102,83})
 			return
 		end
 
-		local _qz = _fw.order[1]
-		if not _qz then
-			_ys.Text = _d449q3({23,82,63,26,103,90,50,81,46,79,57,28,102},{71,59,92,113})
+		local _ez = _lv.order[1]
+		if not _ez then
+			_sm.Text = _d4hg8s({46,94,82,1,94,86,95,74,23,67,84,7,95},{126,55,49,106})
 			task.delay(1.5, function()
-				if screenGui.Parent and not _yg then
-					_ys.Text = _d449q3({20,91,20,93,42},{87,41,117,59,94,39,121,122})
+				if screenGui.Parent and not _zg then
+					_sm.Text = _d4hg8s({21,27,59,36,74},{86,105,90,66,62,57,93,110})
 				end
 			end)
 			return
 		end
 
-		local _xm = tonumber(_lt.Text)
-		_xm = _xm and math.floor(_xm)
-		if not _xm or _xm < 1 then
-			_ib.Text = _d449q3({48,32,10,8,64,85,47,94,26,90,26,34,27,77,92,0,35,28,8,64,89,110,79,77,93,7,110,19,2,64,16},{117,78,126,109,50})
+		local _ld = tonumber(_jy.Text)
+		_ld = _ld and math.floor(_ld)
+		if not _ld or _ld < 1 then
+			_ba.Text = _d4hg8s({48,89,44,19,89,122,16,97,2,95,55,26,78,122,31,52,24,85,61,4,7,122,64,97,26,69,120,27,68,40,20},{117,55,88,118,43,90,113,65})
 			return
 		end
 
-		local _br = _b.getItemKey(_qz)
-		if not _br then
-			_ib.Text = _qz .. _d449q3({71,61,36,76,12,2,8,38,37,92,12,13,9,115,8,74,77,2,19,26,63,93,65,23},{103,83,75,56,44,100})
-			warn(_d449q3({118,110,39,18,91,15,55,125},{45,45,85,115,61,123,106,93}) .. _qz .. _d449q3({117,87,9,52,84,93,34,50,59,93,70,41,26,27,14,53,52,95,18,9,0,94,32,52,121,25,8,47,0,83,36,41,50,25,21,37,26,79},{85,57,102,64,116,59,77,71}))
+		local _gu = _l.getItemKey(_ez)
+		if not _gu then
+			_ba.Text = _ez .. _d4hg8s({116,19,71,81,89,92,59,8,70,65,89,83,58,93,107,87,24,92,32,52,92,64,20,73},{84,125,40,37,121,58})
+			warn(_d4hg8s({29,117,68,72,45,50,107,22},{70,54,54,41,75}) .. _ez .. _d4hg8s({69,18,63,88,6,56,87,1,11,24,112,69,72,126,123,6,4,26,36,101,82,59,85,7,73,92,62,67,82,54,81,26,2,92,35,73,72,42},{101,124,80,44,38,94,56,116}))
 			return
 		end
-		print(_d449q3({61,122,71,80,72,54,6,70,73,92,82,69,39,63},{102,57,53,49,46,66,91}), _qz, _d449q3({19,67,82,50,43,80,25,27,47,41},{62,125,114,65,78}), _br)
-		_m = _m + 1
-		local _cn = _m
-		_yg = true
+		print(_d4hg8s({103,55,58,45,90,0,21,108,76,29,43,39,89,16},{60,116,72,76}), _ez, _d4hg8s({68,106,25,86,34,85,22,0,58,94},{105,84,57,37,71,59,114}), _gu)
+		_g = _g + 1
+		local _tx = _g
+		_zg = true
 
 		local function runBatch()
-			local _vl = 0
-			for _of = 1, _xm do
-				if _m ~= _cn then return end
-				_ys.Text = _d449q3({111,22,37,36,98,20},{60,98,74,84,66}) .. _vl .. "/" .. _xm .. ")"
-				_ib.Text = _d449q3({116,14,2,33,88,77,56,80,92},{55,124,99,71,44,36,86}) .. _br .. _d449q3({90,79,27},{116,97,53,39})
+			local _rs = 0
+			for _mt = 1, _ld do
+				if _g ~= _tx then return end
+				_sm.Text = _d4hg8s({26,46,86,18,5,97},{73,90,57,98,37}) .. _rs .. "/" .. _ld .. ")"
+				_ba.Text = _d4hg8s({124,16,52,47,75,11,59,46,31},{63,98,85,73}) .. _gu .. _d4hg8s({116,83,80},{90,125,126,72,107,89})
 
-				local _am, err = pcall(_b.craftItem, _br, function() return _m == _cn end)
-				if _m ~= _cn then return end
-				if not _am then
-					warn(_d449q3({8,0,28,42,31,107,20,28,37,7,46,22,93,42,4,57,82},{75,114,125,76,107}) .. _br .. ": " .. tostring(err))
-					_ib.Text = _d449q3({51,20,81,80,25,0,85,20,94,72,25,22,85},{117,117,56,60,124,100}) .. _vl .. "/" .. _xm .. _d449q3({71,88,22,14,62,71,31,16,31,43,18,4,76},{103,112,101,107,91})
-					_yg = false
-					_ys.Text = _d449q3({49,10,1,45,27},{114,120,96,75,111})
+				local _to, err = pcall(_l.craftItem, _gu, function() return _g == _tx end)
+				if _g ~= _tx then return end
+				if not _to then
+					warn(_d4hg8s({56,50,6,72,3,91,60,26,41,11,75,19,91,60,20,50,71},{123,64,103,46,119,123,90}) .. _gu .. ": " .. tostring(err))
+					_ba.Text = _d4hg8s({2,19,25,85,35,16,4,37,20,4,92,52,84},{68,114,112,57,70,116,36}) .. _rs .. "/" .. _ld .. _d4hg8s({76,15,69,65,9,7,89,81,24,87,67,80,69},{108,39,54,36})
+					_zg = false
+					_sm.Text = _d4hg8s({38,20,32,95,87},{101,102,65,57,35,94,74})
 					return
 				end
 
-				_vl = _vl + 1
-				_ib.Text = _d449q3({25,66,88,95,59,63,84,25},{90,48,57,57,79}) .. _vl .. "/" .. _xm
-				if _of < _xm then
-					task.wait(_k.CRAFT_DELAY)
+				_rs = _rs + 1
+				_ba.Text = _d4hg8s({23,37,82,24,5,73,48,119},{84,87,51,126,113,44}) .. _rs .. "/" .. _ld
+				if _mt < _ld then
+					task.wait(_r.CRAFT_DELAY)
 				end
 			end
 
-			if _m == _cn then
-				_yg = false
-				_ys.Text = _d449q3({14,64,27,57,35},{77,50,122,95,87,50,100})
-				_ib.Text = _d449q3({109,43,64,47,19,100},{41,68,46,74}) .. _vl .. "/" .. _xm .. " " .. _br
+			if _g == _tx then
+				_zg = false
+				_sm.Text = _d4hg8s({123,10,36,53,10},{56,120,69,83,126,80,43})
+				_ba.Text = _d4hg8s({53,36,8,4,84,64},{113,75,102,97,110,96,85,80}) .. _rs .. "/" .. _ld .. " " .. _gu
 			end
 		end
 
 		task.spawn(function()
-			local _vb = _us and _b.goToWorkbench() or nil
-			if _m == _cn then
+			local _mo = _xv and _l.goToWorkbench() or nil
+			if _g == _tx then
 				runBatch()
 			end
-			_b.returnFromWorkbench(_vb)
+			_l.returnFromWorkbench(_mo)
 		end)
 	end)
 end
@@ -1468,48 +1577,48 @@ end
 
 
 do
-	local npcList = _e.npcList
-	local _ck = _e.npcStatus
+	local npcList = _v.npcList
+	local _dp = _v.npcStatus
 
-	local _ti = {} 
+	local _vg = {} 
 
 	local function isNPCModel(model)
-		return model:IsA(_d449q3({124,73,91,86,73},{49,38,63,51,37,49,68}))
-			and model:FindFirstChildOfClass(_d449q3({100,93,3,25,66,71,7,28},{44,40,110,120})) ~= nil
-			and _i:GetPlayerFromCharacter(model) == nil
+		return model:IsA(_d4hg8s({23,78,16,78,54},{90,33,116,43}))
+			and model:FindFirstChildOfClass(_d4hg8s({29,63,71,92,82,34,60,46},{85,74,42,61,60,77})) ~= nil
+			and _e:GetPlayerFromCharacter(model) == nil
 	end
 
 	local function folderHasNPCs(folder)
-		for _cx, _dd in ipairs(folder:GetChildren()) do
-			if isNPCModel(_dd) then return true end
+		for _tp, _xj in ipairs(folder:GetChildren()) do
+			if isNPCModel(_xj) then return true end
 		end
 		return false
 	end
 
 	
 	local function rescanNPCFolders()
-		local _oa = workspace:FindFirstChild(_d449q3({60,24,10,11,89,11,24,8,0,68},{120,113,103,110,55}))
-		if not _oa then return end
+		local _mm = workspace:FindFirstChild(_d4hg8s({102,90,6,12,9,18,75,92,5,26},{34,51,107,105,103,97}))
+		if not _mm then return end
 
-		for _cx, _dm in ipairs(_oa:GetChildren()) do
+		for _tp, _xl in ipairs(_mm:GetChildren()) do
 			
 			
-			if string.find(string.lower(_dm.Name), string.lower(_k.CRONENBURG_NAME), 1, true) then continue end
+			if string.find(string.lower(_xl.Name), string.lower(_r.CRONENBURG_NAME), 1, true) then continue end
 
-			local _ch = _ti[_dm.Name]
-			if _ch then
-				for folder in pairs(_ch) do
-					if not folder.Parent then _ch[folder] = nil end
+			local _xf = _vg[_xl.Name]
+			if _xf then
+				for folder in pairs(_xf) do
+					if not folder.Parent then _xf[folder] = nil end
 				end
 			end
 
-			for _cx, d in ipairs(_dm:GetDescendants()) do
-				if d:IsA(_d449q3({101,21,33,29,70,8},{35,122,77,121})) and not (_ch and _ch[d]) and folderHasNPCs(d) then
-					if not _ch then
-						_ch = {}
-						_ti[_dm.Name] = _ch
+			for _tp, d in ipairs(_xl:GetDescendants()) do
+				if d:IsA(_d4hg8s({17,67,28,90,84,37},{87,44,112,62,49})) and not (_xf and _xf[d]) and folderHasNPCs(d) then
+					if not _xf then
+						_xf = {}
+						_vg[_xl.Name] = _xf
 					end
-					_ch[d] = true
+					_xf[d] = true
 				end
 			end
 			task.wait() 
@@ -1517,179 +1626,179 @@ do
 	end
 
 	task.spawn(function()
-		local _fb = -math.huge
-		while _e.screenGui.Parent do
-			if os.clock() - _fb >= _k.NPC_RESCAN then
-				_fb = os.clock()
+		local _sh = -math.huge
+		while _v.screenGui.Parent do
+			if os.clock() - _sh >= _r.NPC_RESCAN then
+				_sh = os.clock()
 				rescanNPCFolders()
 			end
 
 			local names, seen = {}, {}
-			local _oa = workspace:FindFirstChild(_d449q3({104,66,61,89,3,14,90,76,66,88},{44,43,80,60,109,125,51,35}))
-			if _oa then
-				for _we in pairs(_ti) do
-					if _oa:FindFirstChild(_we)
-						and not string.find(string.lower(_we), string.lower(_k.CRONENBURG_NAME), 1, true) then
-						seen[_we] = true
-						table.insert(names, _we)
+			local _mm = workspace:FindFirstChild(_d4hg8s({58,2,72,44,40,65,80,17,5,86},{126,107,37,73,70,50,57}))
+			if _mm then
+				for _gg in pairs(_vg) do
+					if _mm:FindFirstChild(_gg)
+						and not string.find(string.lower(_gg), string.lower(_r.CRONENBURG_NAME), 1, true) then
+						seen[_gg] = true
+						table.insert(names, _gg)
 					end
 				end
 			end
-			if not seen[_k.CRONENBURG_NAME] then
-				table.insert(names, _k.CRONENBURG_NAME) 
+			if not seen[_r.CRONENBURG_NAME] then
+				table.insert(names, _r.CRONENBURG_NAME) 
 			end
 			table.sort(names)
 			npcList.setNames(names)
-			task.wait(_k.LIST_REFRESH)
+			task.wait(_r.LIST_REFRESH)
 		end
 	end)
 
 	local function isCreatureAlive(model)
 		if not model or not model.Parent then return false end
-		local _ah = model:FindFirstChildOfClass(_d449q3({127,59,4,80,87,88,39,13},{55,78,105,49,57}))
-		if _ah and _ah.Health <= 0 then return false end
+		local _zy = model:FindFirstChildOfClass(_d4hg8s({41,39,15,29,15,61,11,24},{97,82,98,124}))
+		if _zy and _zy.Health <= 0 then return false end
 		return true
 	end
 
 	local function getAimPoint(model)
-		for _cx, partName in ipairs(_k.AIM_PART_PRIORITY) do
-			local _sg = model:FindFirstChild(partName)
-			if _sg and _sg:IsA(_d449q3({113,57,87,54,99,57,86,39},{51,88,36,83})) then
-				return _sg.Position
+		for _tp, partName in ipairs(_r.AIM_PART_PRIORITY) do
+			local _nb = model:FindFirstChild(partName)
+			if _nb and _nb:IsA(_d4hg8s({31,57,84,72,13,57,85,89},{93,88,39,45})) then
+				return _nb.Position
 			end
 		end
 		return model:GetPivot().Position
 	end
 
 	
-	local function getFoldersFor(_we)
-		local _ov = {}
-		for folder in pairs(_ti[_we] or {}) do
-			if folder.Parent then table.insert(_ov, { folder = folder, anyModel = false }) end
+	local function getFoldersFor(_gg)
+		local _aq = {}
+		for folder in pairs(_vg[_gg] or {}) do
+			if folder.Parent then table.insert(_aq, { folder = folder, anyModel = false }) end
 		end
-		if _we == _k.CRONENBURG_NAME then
-			local _ix = workspace:FindFirstChild(_k.CRONENBURG_FOLDER)
+		if _gg == _r.CRONENBURG_NAME then
+			local _jg = workspace:FindFirstChild(_r.CRONENBURG_FOLDER)
 			
-			if _ix then table.insert(_ov, { folder = _ix, anyModel = true }) end
+			if _jg then table.insert(_aq, { folder = _jg, anyModel = true }) end
 		end
-		return _ov
+		return _aq
 	end
 
 	
 	
 	local function hasGroundNear(model)
-		local _tc = RaycastParams.new()
-		_tc.FilterType = Enum.RaycastFilterType.Exclude
-		_tc.FilterDescendantsInstances = { model, _c.Character }
-		local _vb = getAimPoint(model) + Vector3.new(0, 5, 0)
-		return workspace:Raycast(_vb, Vector3.new(0, -300, 0), _tc) ~= nil
+		local _oz = RaycastParams.new()
+		_oz.FilterType = Enum.RaycastFilterType.Exclude
+		_oz.FilterDescendantsInstances = { model, _d.Character }
+		local _mo = getAimPoint(model) + Vector3.new(0, 5, 0)
+		return workspace:Raycast(_mo, Vector3.new(0, -300, 0), _oz) ~= nil
 	end
 
 	
-	local function getNearestCreature(_qd)
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({31,26,37,50,93,46,62,11,26,60,92,53,7,14,58,39},{87,111,72,83,51,65}))
-		if not _aj then return nil end
+	local function getNearestCreature(_jk)
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({124,76,46,93,75,91,80,39,110,74,91,77,19,93,87,64},{52,57,67,60,37}))
+		if not _ix then return nil end
 
-		local _uz, bestDist, bestDim
-		for _cx, _we in ipairs(npcList.order) do
-			for _cx, _mk in ipairs(getFoldersFor(_we)) do
-				for _cx, model in ipairs(_mk.folder:GetChildren()) do
-					local _bo = _mk.anyModel
-						and model:IsA(_d449q3({102,69,92,53,93},{43,42,56,80,49})) and _i:GetPlayerFromCharacter(model) == nil
+		local _qo, bestDist, bestDim
+		for _tp, _gg in ipairs(npcList.order) do
+			for _tp, _uk in ipairs(getFoldersFor(_gg)) do
+				for _tp, model in ipairs(_uk.folder:GetChildren()) do
+					local _zk = _uk.anyModel
+						and model:IsA(_d4hg8s({63,68,73,32,30},{114,43,45,69})) and _e:GetPlayerFromCharacter(model) == nil
 						or isNPCModel(model)
-					if _bo and isCreatureAlive(model) and (not _qd or hasGroundNear(model)) then
-						local _ac = (getAimPoint(model) - _aj.Position).Magnitude
-						if not bestDist or _ac < bestDist then
-							_uz, bestDist, bestDim = model, _ac, _we
+					if _zk and isCreatureAlive(model) and (not _jk or hasGroundNear(model)) then
+						local _ks = (getAimPoint(model) - _ix.Position).Magnitude
+						if not bestDist or _ks < bestDist then
+							_qo, bestDist, bestDim = model, _ks, _gg
 						end
 					end
 				end
 			end
 		end
-		return _uz, bestDim
+		return _qo, bestDim
 	end
 
 	
 	
 	
-	local _vp = {}
+	local _ct = {}
 
-	local function entryMatchesDim(_mk, _we)
-		if string.find(string.lower(_mk), string.lower(_k.CRONENBURG_NAME), 1, true) then
-			return string.find(string.lower(_we), string.lower(_k.CRONENBURG_NAME), 1, true) ~= nil
+	local function entryMatchesDim(_uk, _gg)
+		if string.find(string.lower(_uk), string.lower(_r.CRONENBURG_NAME), 1, true) then
+			return string.find(string.lower(_gg), string.lower(_r.CRONENBURG_NAME), 1, true) ~= nil
 		end
-		return _mk == _we
+		return _uk == _gg
 	end
 
 	
 	
 	
-	local function getHopPoint(_dm)
+	local function getHopPoint(_xl)
 		
-		for _cx, _er in ipairs({ _d449q3({111,54,41,57,57},{33,89,77,92,74,63}), _d449q3({98,44,58,19},{45,94,95,96,80,72,93}) }) do
-			local folder = _dm:FindFirstChild(_er)
-			if folder and folder:IsA(_d449q3({47,6,27,34,60,64},{105,105,119,70,89,50,68})) then
-				for _cx, model in ipairs(folder:GetChildren()) do
-					if model:IsA(_d449q3({33,75,0,49,62},{108,36,100,84,82,45,93,39})) then
-						return model:GetPivot() + _k.HEIGHT_OFFSET
+		for _tp, _bg in ipairs({ _d4hg8s({27,35,10,11,65},{85,76,110,110,50,121}), _d4hg8s({51,23,43,22},{124,101,78,101,52}) }) do
+			local folder = _xl:FindFirstChild(_bg)
+			if folder and folder:IsA(_d4hg8s({10,82,49,49,93,42},{76,61,93,85,56,88,59})) then
+				for _tp, model in ipairs(folder:GetChildren()) do
+					if model:IsA(_d4hg8s({49,48,63,83,68},{124,95,91,54,40})) then
+						return model:GetPivot() + _r.HEIGHT_OFFSET
 					end
 				end
 			end
 		end
 
-		local _vs = _b.getScanPoint(_dm, _vp)
-		if _vs then return _vs end
+		local _he = _l.getScanPoint(_xl, _ct)
+		if _he then return _he end
 
-		if _dm:IsA(_d449q3({38,47,48,46,26},{107,64,84,75,118})) then
-			return _dm:GetPivot() + Vector3.new(0, 10, 0)
+		if _xl:IsA(_d4hg8s({38,7,81,18,86},{107,104,53,119,58})) then
+			return _xl:GetPivot() + Vector3.new(0, 10, 0)
 		end
-		local _sg = _dm:FindFirstChildWhichIsA(_d449q3({59,49,2,48,38,67,95,9},{121,80,113,85,118,34,45,125}), true)
-		if _sg then
-			return CFrame.new(_sg.Position) + Vector3.new(0, 10, 0)
+		local _nb = _xl:FindFirstChildWhichIsA(_d4hg8s({125,22,58,83,101,55,77,3},{63,119,73,54,53,86}), true)
+		if _nb then
+			return CFrame.new(_nb.Position) + Vector3.new(0, 10, 0)
 		end
 		return nil
 	end
 
-	local function searchForNPCs(_cn)
-		table.clear(_vp) 
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({26,91,12,86,48,65,59,74,51,88,49,90,2,79,19,67},{82,46,97,55,94,46}))
-		if not _aj then return false end
+	local function searchForNPCs(_tx)
+		table.clear(_ct) 
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({3,29,42,6,37,7,46,3,25,7,40,19,27,9,53,19},{75,104,71,103}))
+		if not _ix then return false end
 
-		local _st = workspace:FindFirstChild(_d449q3({104,66,6,62,55,18,69,68,5,40},{44,43,107,91,89,97}))
-		if not _st then return false end
+		local _js = workspace:FindFirstChild(_d4hg8s({96,75,42,72,74,81,46,66,74,81},{36,34,71,45}))
+		if not _js then return false end
 
-		local _zv, others = {}, {}
-		for _cx, _dm in ipairs(_st:GetChildren()) do
-			if not isDimO(_dm.Name) then
-				local _dj = false
-				for _cx, _mk in ipairs(npcList.order) do
-					if entryMatchesDim(_mk, _dm.Name) then _dj = true break end
+		local _yg, others = {}, {}
+		for _tp, _xl in ipairs(_js:GetChildren()) do
+			if not isDimO(_xl.Name) then
+				local _kp = false
+				for _tp, _uk in ipairs(npcList.order) do
+					if entryMatchesDim(_uk, _xl.Name) then _kp = true break end
 				end
-				table.insert(_dj and _zv or others, _dm)
+				table.insert(_kp and _yg or others, _xl)
 			end
 		end
-		table.sort(_zv, function(_ab, _zt) return _ab.Name < _zt.Name end)
-		table.sort(others, function(_ab, _zt) return _ab.Name < _zt.Name end)
-		local _jx = table.move(others, 1, #others, #_zv + 1, _zv)
+		table.sort(_yg, function(_gf, _bv) return _gf.Name < _bv.Name end)
+		table.sort(others, function(_gf, _bv) return _gf.Name < _bv.Name end)
+		local _ad = table.move(others, 1, #others, #_yg + 1, _yg)
 
 		clearHiddenHold() 
 
 		
 		
 		
-		local _cv = getNearestCreature(false)
-		if _cv then
-			local _vs = _cv:GetPivot() + _k.HEIGHT_OFFSET
-			if _d == _d449q3({23,7,80,22,46,38},{116,104,61,116,79,82,91}) then
-				_ck.Text = _d449q3({49,2,61,10,64,98,88,25,77},{118,109,84,100,39,66,44}) .. _cv.Name .. _d449q3({115,3,23},{93,45,57,115,107})
+		local _jf = getNearestCreature(false)
+		if _jf then
+			local _he = _jf:GetPivot() + _r.HEIGHT_OFFSET
+			if _n == _d4hg8s({24,87,57,81,93,15},{123,56,84,51,60}) then
+				_dp.Text = _d4hg8s({44,32,43,31,69,88,31,32,98},{107,79,66,113,34,120}) .. _jf.Name .. _d4hg8s({90,80,91},{116,126,117,42,95})
 			end
-			_aj.CFrame = _vs
-			holdHiddenPosition(_vs)
+			_ix.CFrame = _he
+			holdHiddenPosition(_he)
 
-			local _nk = os.clock() + _k.NPC_SCAN_WAIT * 2
-			while os.clock() < _nk and _z == _cn do
+			local _tl = os.clock() + _r.NPC_SCAN_WAIT * 2
+			while os.clock() < _tl and _i == _tx do
 				if getNearestCreature(true) then
 					clearHiddenHold()
 					return true
@@ -1697,27 +1806,27 @@ do
 				task.wait(0.1)
 			end
 			clearHiddenHold()
-			if _z ~= _cn then return false end
+			if _i ~= _tx then return false end
 		end
 
-		for _cx = 1, _k.SCAN_MAX_CYCLES do
-			for _wq, _dm in ipairs(_jx) do
-				if _z ~= _cn or _c.Character ~= character or not _aj.Parent then
+		for _tp = 1, _r.SCAN_MAX_CYCLES do
+			for _bc, _xl in ipairs(_ad) do
+				if _i ~= _tx or _d.Character ~= character or not _ix.Parent then
 					clearHiddenHold()
 					return false
 				end
 
-				local _vs = getHopPoint(_dm)
-				if _d == _d449q3({19,41,76,24,24,4},{112,70,33,122,121}) then
-					_ck.Text = _d449q3({100,85,2,5,84,88,10,25,80,16},{55,48,99,119}) .. _wq .. "/" .. #_jx .. "  " .. _dm.Name
-						.. (_vs and "" or _d449q3({31,69,119,6,35,91,2,32,80,17,118},{63,101,95,104,76,123,113,80}))
+				local _he = getHopPoint(_xl)
+				if _n == _d4hg8s({93,64,94,7,59,62},{62,47,51,101,90,74,90,61}) then
+					_dp.Text = _d4hg8s({22,81,62,23,38,92,54,11,34,20},{69,52,95,101}) .. _bc .. "/" .. #_ad .. "  " .. _xl.Name
+						.. (_he and "" or _d4hg8s({104,113,67,77,53,96,16,56,62,31,10},{72,81,107,35,90,64,99}))
 				end
-				if _vs then
-					_aj.CFrame = _vs
-					holdHiddenPosition(_vs) 
+				if _he then
+					_ix.CFrame = _he
+					holdHiddenPosition(_he) 
 
-					local _nk = os.clock() + _k.NPC_SCAN_WAIT
-					while os.clock() < _nk and _z == _cn do
+					local _tl = os.clock() + _r.NPC_SCAN_WAIT
+					while os.clock() < _tl and _i == _tx do
 						if getNearestCreature(true) then
 							clearHiddenHold()
 							return true
@@ -1731,152 +1840,179 @@ do
 		return false
 	end
 
-	function _b.equipLaserPistol()
-		return equipTool(_d449q3({41,55,9,88,46,123,8,75,22,34,21,81},{101,86,122,61,92,91,88,34}))
+	function _l.equipLaserPistol()
+		return equipTool(_d4hg8s({29,82,75,15,35,19,104,3,34,71,87,6},{81,51,56,106}))
 	end
 
 	
 	local function getMuzzlePosition()
-		local character = _c.Character
-		local _ex = character and character:FindFirstChild(_d449q3({124,17,7,48,26,16,32,29,38,28,95,28},{48,112,116,85,104}))
-		local _ns = _ex and _ex:FindFirstChild(_d449q3({36,44,24,30,15,9},{108,77,118,122,99}))
-		local _wv = _ns and _ns:FindFirstChild(_d449q3({10,62,25,86,70,34},{71,75,99,44,42}))
-		if _wv and _wv:IsA(_d449q3({114,92,89,58,95,38,9,70,93,92},{51,40,45,91,60,78,100,35})) then
-			return _wv.WorldPosition
+		local character = _d.Character
+		local _hu = character and character:FindFirstChild(_d4hg8s({6,1,22,27,89,78,96,35,19,17,17,71},{74,96,101,126,43,110,48}))
+		local _tq = _hu and _hu:FindFirstChild(_d4hg8s({112,55,48,48,85,22},{56,86,94,84,57,115}))
+		local _iw = _tq and _tq:FindFirstChild(_d4hg8s({114,39,79,45,83,55},{63,82,53,87}))
+		if _iw and _iw:IsA(_d4hg8s({4,94,65,17,8,48,87,77,43,94},{69,42,53,112,107,88,58,40})) then
+			return _iw.WorldPosition
 		end
 		return nil
 	end
 
 	
-	local function hasLineOfSight(_xw, _ea, _tb)
-		local _tc = RaycastParams.new()
-		_tc.FilterType = Enum.RaycastFilterType.Exclude
-		_tc.FilterDescendantsInstances = _tb
-		local _jg = workspace:Raycast(_xw, _ea - _xw, _tc)
-		if not _jg then return true end
-		return (_jg.Position - _ea).Magnitude < 2
+	local function hasLineOfSight(_vj, _yh, _yr)
+		local _oz = RaycastParams.new()
+		_oz.FilterType = Enum.RaycastFilterType.Exclude
+		_oz.FilterDescendantsInstances = _yr
+		local _wc = workspace:Raycast(_vj, _yh - _vj, _oz)
+		if not _wc then return true end
+		return (_wc.Position - _yh).Magnitude < 2
 	end
 
 	
-	local function ensureLineOfSight(_if)
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({45,74,59,63,11,80,63,58,55,80,57,42,53,94,36,42},{101,63,86,94}))
-		if not _aj then return end
+	local function ensureLineOfSight(_vu, safeDistance)
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({23,94,8,1,58,58,87,59,121,10,15,32,5,95,45,95},{95,43,101,96,84,85,62}))
+		if not _ix then return end
 
-		local _sz = getAimPoint(_if)
-		local _dz = getMuzzlePosition() or _aj.Position
+		local _av = getAimPoint(_vu)
+		local _lp = getMuzzlePosition() or _ix.Position
 
-		local _zc = (_sz - _aj.Position).Magnitude <= _k.COMBAT_ENGAGE_DISTANCE
-		if _zc and hasLineOfSight(_dz, _sz, { character, _if }) then
+		local _qd = (_av - _ix.Position).Magnitude <= _r.COMBAT_ENGAGE_DISTANCE
+		if _qd and hasLineOfSight(_lp, _av, { character, _vu }) then
 			return
 		end
 
-		local _gx = _aj.Position - _sz
-		if _gx.Magnitude == 0 then
-			_gx = Vector3.new(0, 0, 1)
+		local _aa = _ix.Position - _av
+		if _aa.Magnitude == 0 then
+			_aa = Vector3.new(0, 0, 1)
 		end
-		local _gm = _sz + _gx.Unit * _k.COMBAT_SAFE_DISTANCE + Vector3.new(0, 3, 0)
+		local _xd = _av + _aa.Unit * (safeDistance or _r.COMBAT_SAFE_DISTANCE) + Vector3.new(0, 3, 0)
 
 		
-		local _uw = RaycastParams.new()
-		_uw.FilterType = Enum.RaycastFilterType.Exclude
-		_uw.FilterDescendantsInstances = { character, _if }
-		if not workspace:Raycast(_gm + Vector3.new(0, 30, 0), Vector3.new(0, -300, 0), _uw) then
+		local _oq = RaycastParams.new()
+		_oq.FilterType = Enum.RaycastFilterType.Exclude
+		_oq.FilterDescendantsInstances = { character, _vu }
+		if not workspace:Raycast(_xd + Vector3.new(0, 30, 0), Vector3.new(0, -300, 0), _oq) then
 			return
 		end
-		_aj.CFrame = CFrame.new(_gm, _sz)
+		_ix.CFrame = CFrame.new(_xd, _av)
 		task.wait(0.2) 
 	end
 
 	
 	
 	
-	local function predictAim(_if, _rt)
-		local _kq = getAimPoint(_if)
-		local _vb = getMuzzlePosition()
-		if not _vb then return _kq end
+	local function predictAim(_vu, _md, _kc)
+		local _qf = getAimPoint(_vu)
+		local _mo = getMuzzlePosition()
+		if not _mo then return _qf end
 
-		local _fi, ping = pcall(function() return _c:GetNetworkPing() end)
-		local _mu = (_fi and ping or 0) * _k.LEAD_PING_FACTOR
+		local _sn, ping = pcall(function() return _d:GetNetworkPing() end)
+		local _jh = (_sn and ping or 0) * _r.LEAD_PING_FACTOR
 
-		local _fg = _kq
-		for _cx = 1, 3 do
-			local _mb = (_fg - _vb).Magnitude / _k.LASER_SPEED + _mu
-			_mb = math.min(_mb, _k.LEAD_MAX_TIME)
-			_fg = _kq + _rt * _mb
+		local _ue = _qf
+		for _tp = 1, 3 do
+			local _qw = (_ue - _mo).Magnitude / (_kc or _r.LASER_SPEED) + _jh
+			_qw = math.min(_qw, _r.LEAD_MAX_TIME)
+			_ue = _qf + _md * _qw
 		end
-		return _fg
+		return _ue
 	end
 
 	
-	local function fireLaserAt(_ic)
-		local _vb = getMuzzlePosition()
-		if not _vb then
-			warn(_d449q3({122,42,53,33,5,64,29,7,108,43,64,26,63,62,71,113,0,41,56,8,77,78,41,108,42,84,19,32,32,2,1,8,46,56,6,66,1,55,41,9,85,73,52,35,19,1,15,53,57,9,69},{33,105,90,76,103}))
+	local function fireLaserAt(_sz)
+		local _mo = getMuzzlePosition()
+		if not _mo then
+			warn(_d4hg8s({113,123,8,16,11,29,24,119,24,43,28,26,25,30,10,104,14,14,29,19,0,13,75,71,48,28,6,22,70,93,71,28,29,8,13,73,80,10,24,7,8,76,68,87,19,93,15,19,25,68,92},{42,56,103,125,105,124,108}))
 			return
 		end
 
-		local _xh = _ic - _vb
-		if _xh.Magnitude == 0 then return end
-		_xh = _xh.Unit
+		local _wk = _sz - _mo
+		if _wk.Magnitude == 0 then return end
+		_wk = _wk.Unit
 
-		_n:WaitForChild(_d449q3({105,31,36,9,74,96,8,50,2,76},{37,126,87,108,56})):FireServer(
-			_d449q3({41,86,49,55},{79,63,67,82}),
-			vector.create(_vb.X, _vb.Y, _vb.Z),
-			vector.create(_xh.X, _xh.Y, _xh.Z)
+		_m:WaitForChild(_d4hg8s({63,12,86,21,31,24,64,19,29,25},{115,109,37,112,109,93,54,118})):FireServer(
+			_d4hg8s({7,24,27,32},{97,113,105,69,48}),
+			vector.create(_mo.X, _mo.Y, _mo.Z),
+			vector.create(_wk.X, _wk.Y, _wk.Z)
 		)
 	end
 
 	
-	function _b.runAutoShoot(_cn)
-		while _z == _cn do
-			local _if, _we = getNearestCreature(true)
-			if not _if then
-				if _d == _d449q3({51,26,88,49,36,36},{80,117,53,83,69}) and _z == _cn then
-					_ck.Text = _d449q3({98,14,25,42,38,89,73,65,16,46,61,23,96,49,53,50,97,25,0},{46,97,118,65,79,55})
+	
+	
+	local function engageTarget(_vu, _tx, _ag)
+		local function stillValid()
+			if _ag.isValid then return _ag.isValid(_vu) end
+			return isCreatureAlive(_vu)
+		end
+
+		
+		local _md = Vector3.zero
+		local _vm, lastTime = getAimPoint(_vu), os.clock()
+
+		local function sampleFor(_aw)
+			local _cx = os.clock() + _aw
+			repeat
+				_p.Heartbeat:Wait()
+				local _mu = os.clock()
+				local _sk = getAimPoint(_vu)
+				local _zm = _mu - lastTime
+				if _zm > 0 then
+					_md = _md:Lerp((_sk - _vm) / _zm, _r.LEAD_SMOOTHING)
+					_vm, lastTime = _sk, _mu
 				end
-				if searchForNPCs(_cn) then
-					_if, _we = getNearestCreature(true)
+			until os.clock() >= _cx or _i ~= _tx or not stillValid()
+		end
+
+		sampleFor(_r.LEAD_WARMUP)
+
+		while _i == _tx and stillValid() do
+			if _ag.setStatus and _ag.statusText then _ag.setStatus(_ag.statusText) end
+
+			if not _l.equipLaserPistol() then
+				if _ag.onMissingWeapon then _ag.onMissingWeapon() end
+				return
+			end
+
+			ensureLineOfSight(_vu, _ag.safeDistance)
+			if _i ~= _tx then return end
+
+			fireLaserAt(predictAim(_vu, _md, _ag.getLaserSpeed and _ag.getLaserSpeed() or nil))
+			sampleFor(_r.FIRE_INTERVAL)
+		end
+	end
+
+	_l.engageTarget = engageTarget
+	_l.isCreatureAlive = isCreatureAlive
+
+	
+	function _l.runAutoShoot(_tx, onMissingWeapon)
+		while _i == _tx do
+			local _vu, _gg = getNearestCreature(true)
+			if not _vu then
+				if _n == _d4hg8s({64,54,95,2,29,87},{35,89,50,96,124}) and _i == _tx then
+					_dp.Text = _d4hg8s({30,82,24,67,2,5,50,114,91,24,90,75,37,5,17,78,89,6,69},{82,61,119,40,107,107,85})
+				end
+				if searchForNPCs(_tx) then
+					_vu, _gg = getNearestCreature(true)
 				end
 			end
-			if _z ~= _cn then return end
+			if _i ~= _tx then return end
 
-			if not _if then
-				if _d == _d449q3({23,90,78,70,58,3},{116,53,35,36,91,119,56}) and _z == _cn then
-					_ck.Text = _d449q3({42,73,88,0,88,35,63,75,0,6,54,32,114,51,116,72,11,83,22,20,17,41,58,14,5,72,1,80,85,41,57,75,10,85,17,31,95},{100,38,120,112,49,64,84,46})
+			if not _vu then
+				if _n == _d4hg8s({78,32,70,91,76,59},{45,79,43,57}) and _i == _tx then
+					_dp.Text = _d4hg8s({33,53,16,9,66,12,4,63,84,89,101,63,44,41,16,31,68,26,1,62,16,16,69,79,14,52,73,89,79,6,2,63,94,10,66,0,1},{111,90,48,121,43,111})
 				end
-				interruptibleWait(2, _cn)
+				interruptibleWait(2, _tx)
 			else
-				
-				local _rt = Vector3.zero
-				local _dv, lastTime = getAimPoint(_if), os.clock()
-
-				local function sampleFor(_yo)
-					local _uu = os.clock() + _yo
-					repeat
-						_o.Heartbeat:Wait()
-						local _xb = os.clock()
-						local _vk = getAimPoint(_if)
-						local _uh = _xb - lastTime
-						if _uh > 0 then
-							_rt = _rt:Lerp((_vk - _dv) / _uh, _k.LEAD_SMOOTHING)
-							_dv, lastTime = _vk, _xb
+				engageTarget(_vu, _tx, {
+					statusText = _d4hg8s({3,84,41,78,30,41,62,91,60,9},{87,53,91,41,123,93}) .. _vu.Name .. " (" .. _gg .. ")",
+					setStatus = function(text)
+						if _n == _d4hg8s({48,50,60,20,50,41},{83,93,81,118}) and _i == _tx then
+							_dp.Text = text
 						end
-					until os.clock() >= _uu or _z ~= _cn or not isCreatureAlive(_if)
-				end
-
-				sampleFor(_k.LEAD_WARMUP)
-
-				while _z == _cn and isCreatureAlive(_if) do
-					if _d == _d449q3({75,94,30,32,73,69},{40,49,115,66}) and _z == _cn then
-						_ck.Text = _d449q3({118,28,24,77,89,1,8,76,26,74},{34,125,106,42,60,117,97}) .. _if.Name .. " (" .. _we .. ")"
-					end
-					_b.equipLaserPistol()
-					ensureLineOfSight(_if)
-					if _z ~= _cn then return end
-					fireLaserAt(predictAim(_if, _rt))
-					sampleFor(_k.FIRE_INTERVAL)
-				end
+					end,
+					onMissingWeapon = onMissingWeapon,
+				})
 			end
 		end
 	end
@@ -1886,82 +2022,97 @@ end
 
 
 do
-	local screenGui = _e.screenGui
-	local _ep = {} 
+	_v.parent = _v.eventPage
+	_v.leafPileButton = _v.createToggleButton(1)
+	_v.leafFallingButton = _v.createToggleButton(2)
+	_v.leafStatus = _v.createLabel(_d4hg8s({0,81,36,95,75,36,95,34,90,24,98,91,33,66,2,50,30,49,23,39,39,95,54,23,57,35,85,53,23,10,44,90,112,81,2,48,91,112,67,3,39,30,34,86,0,39,30,34,82,6,45,74,53},{66,62,80,55,107}), 3)
 
-	local function containsAny(_nc, _oq)
-		_nc = string.lower(_nc)
-		for _cx, kw in ipairs(_oq) do
-			if string.find(_nc, kw, 1, true) then
+	_v.turkeyButton = _v.createToggleButton(4)
+	_v.turkeyStatus = _v.createLabel(_d4hg8s({6,4,64,25,21,111,33,11,4,0,86,24,20,111,16,66,59,21,74,17},{72,97,37,125,102,79,64,43}), 5)
+	_v.turkeySpeed = _v.createSlider(6, _d4hg8s({17,19,30,39,12,107,20,36,56,23,9,98,86,59,21,49,57,27,14,54,23,36,9,125},{93,114,109,66,126,75,103,84}),
+		_r.LASER_SPEED_MIN, _r.LASER_SPEED_MAX, _r.LASER_SPEED)
+end
+
+
+
+
+do
+	local screenGui = _v.screenGui
+	local _fx = {} 
+
+	local function containsAny(_hf, _tf)
+		_hf = string.lower(_hf)
+		for _tp, kw in ipairs(_tf) do
+			if string.find(_hf, kw, 1, true) then
 				return true
 			end
 		end
 		return false
 	end
 
-	local function nameMatches(_jh)
-		for _cx, exact in ipairs(_k.LOADING_GUI_NAMES) do
-			if _jh.Name == exact then
+	local function nameMatches(_fe)
+		for _tp, exact in ipairs(_r.LOADING_GUI_NAMES) do
+			if _fe.Name == exact then
 				return true
 			end
 		end
-		return containsAny(_jh.Name, _k.LOADING_NAME_KEYWORDS)
+		return containsAny(_fe.Name, _r.LOADING_NAME_KEYWORDS)
 	end
 
 	
-	local function isShowing(_jh, _ky)
-		local _oo = _jh
-		while _oo and _oo ~= _ky do
-			if _oo:IsA(_d449q3({124,20,33,38,89,11,45,10,79},{59,97,72,105})) and not _oo.Visible then
+	local function isShowing(_fe, _cr)
+		local _ec = _fe
+		while _ec and _ec ~= _cr do
+			if _ec:IsA(_d4hg8s({29,8,85,108,56,23,89,64,46},{90,125,60,35})) and not _ec.Visible then
 				return false
 			end
-			_oo = _oo.Parent
+			_ec = _ec.Parent
 		end
-		return _ky.Enabled
+		return _cr.Enabled
 	end
 
-	local function hideInstance(_jh)
-		local _vw
-		if _jh:IsA(_d449q3({102,25,17,3,76,91,61,22,15},{53,122,99,102,41})) then
-			_vw = _d449q3({108,40,82,67,93,76,34},{41,70,51,33,49})
-		elseif _jh:IsA(_d449q3({99,1,20,109,26,4,71,41,80},{36,116,125,34,120,110,34,74})) then
-			_vw = _d449q3({124,42,11,90,19,30,48},{42,67,120,51,113,114,85,121})
+	local function hideInstance(_fe)
+		local _rt
+		if _fe:IsA(_d4hg8s({58,30,85,31,77,7,58,82,19},{105,125,39,122,40})) then
+			_rt = _d4hg8s({116,92,92,7,93,87,89},{49,50,61,101})
+		elseif _fe:IsA(_d4hg8s({106,0,75,1,95,0,23,78,1},{45,117,34,78,61,106,114})) then
+			_rt = _d4hg8s({57,17,75,89,64,3,29},{111,120,56,48,34})
 		else
 			return
 		end
 
-		if _jh[_vw] then
-			_jh[_vw] = false
+		if _fe[_rt] then
+			_fe[_rt] = false
 		end
 
-		if not _ep[_jh] then
-			_ep[_jh] = true
-			print(_d449q3({61,126,51,68,44,15,92,59,120,104,14,91,56},{102,50,92,37,72}), _jh:GetFullName())
+		if not _fx[_fe] then
+			_fx[_fe] = true
+			print(_d4hg8s({39,54,80,77,28,59,33,37,33,90,87,69,28},{124,122,63,44,120,82,79,66}), _fe:GetFullName())
 			
-			_jh:GetPropertyChangedSignal(_vw):Connect(function()
-				if _x and _jh[_vw] then
-					_jh[_vw] = false
+			_fe:GetPropertyChangedSignal(_rt):Connect(function()
+				if _j and _fe[_rt] then
+					_fe[_rt] = false
 				end
 			end)
 		end
 	end
 
-	local function checkLoadingGui(_ky)
-		if _ky == screenGui or not _ky:IsA(_d449q3({123,44,41,90,14,84,33,93,38},{40,79,91,63,107,58,102})) then return end
+	local function checkLoadingGui(_cr)
+		if _cr == screenGui or not _cr:IsA(_d4hg8s({51,68,66,37,64,14,96,69,41},{96,39,48,64,37})) then return end
 
-		if nameMatches(_ky) then
-			hideInstance(_ky)
+		if nameMatches(_cr) then
+			hideInstance(_cr)
 			return
 		end
 
-		for _cx, d in ipairs(_ky:GetDescendants()) do
-			if d:IsA(_d449q3({127,68,72,106,89,29,42,91,69},{56,49,33,37,59,119,79})) then
-				if nameMatches(d) and isShowing(d, _ky) then
+		for _tp, d in ipairs(_cr:GetDescendants()) do
+			if d:IsA(_d4hg8s({54,59,61,117,19,36,49,89,5},{113,78,84,58})) then
+				if nameMatches(d) and isShowing(d, _cr) then
 					hideInstance(d)
-				elseif (d:IsA(_d449q3({104,22,43,74,43,53,10,89,31},{60,115,83,62,103,84,104})) or d:IsA(_d449q3({108,76,19,43,29,69,76,93,4,49},{56,41,107,95,95,48})))
-					and containsAny(d.Text, _k.LOADING_TEXT_KEYWORDS)
-					and isShowing(d, _ky) then
-					hideInstance(_ky) 
+				elseif (d:IsA(_d4hg8s({106,88,42,92,8,31,18,91,81},{62,61,82,40,68,126,112})) or d:IsA(_d4hg8s({111,18,49,23,60,45,12,79,24,39},{59,119,73,99,126,88,120})))
+					and containsAny(d.Text, _r.LOADING_TEXT_KEYWORDS)
+					and isShowing(d, _cr) then
+					hideInstance(_cr) 
 					return
 				end
 			end
@@ -1969,17 +2120,17 @@ do
 	end
 
 	
-	table.insert(_p, _q.ChildAdded:Connect(function(_dd)
-		if _x and _dd:IsA(_d449q3({55,83,68,15,1,94,113,31,13},{100,48,54,106})) then
-			task.defer(checkLoadingGui, _dd)
+	table.insert(_q, _s.ChildAdded:Connect(function(_xj)
+		if _j and _xj:IsA(_d4hg8s({32,12,22,45,22,1,35,61,26},{115,111,100,72})) then
+			task.defer(checkLoadingGui, _xj)
 		end
 	end))
 
 	task.spawn(function()
 		while screenGui.Parent do
-			if _x then
-				for _cx, _ky in ipairs(_q:GetChildren()) do
-					checkLoadingGui(_ky)
+			if _j then
+				for _tp, _cr in ipairs(_s:GetChildren()) do
+					checkLoadingGui(_cr)
 				end
 			end
 			task.wait(0.2)
@@ -1991,165 +2142,165 @@ end
 
 
 do
-	local screenGui = _e.screenGui
-	local nodeList, dimOList, oreList = _e.nodeList, _e.dimOList, _e.oreList
-	local getNodeAmount, getOreAmount = _e.getNodeAmount, _e.getOreAmount
-	local updateAmountVisibility, updateOreAmountVisibility = _e.updateAmountVisibility, _e.updateOreAmountVisibility
+	local screenGui = _v.screenGui
+	local nodeList, dimOList, oreList = _v.nodeList, _v.dimOList, _v.oreList
+	local getNodeAmount, getOreAmount = _v.getNodeAmount, _v.getOreAmount
+	local updateAmountVisibility, updateOreAmountVisibility = _v.updateAmountVisibility, _v.updateOreAmountVisibility
 	local craftItem, getItemKey, goToWorkbench, returnFromWorkbench =
-		_b.craftItem, _b.getItemKey, _b.goToWorkbench, _b.returnFromWorkbench
+		_l.craftItem, _l.getItemKey, _l.goToWorkbench, _l.returnFromWorkbench
 
 	
-	local function getDimension(_we)
-		local _oa = workspace:FindFirstChild(_d449q3({96,44,86,40,41,91,77,42,85,62},{36,69,59,77,71,40}))
-		return _oa and _oa:FindFirstChild(_we)
+	local function getDimension(_gg)
+		local _mm = workspace:FindFirstChild(_d4hg8s({5,38,78,25,47,60,74,19,47,60},{65,79,35,124}))
+		return _mm and _mm:FindFirstChild(_gg)
 	end
 
 	
-	local function getFolderIn(_we, _er)
-		local _dm = getDimension(_we)
-		local folder = _dm and _dm:FindFirstChild(_er)
-		if folder and folder:IsA(_d449q3({44,15,16,49,51,18},{106,96,124,85,86,96,33})) then
+	local function getFolderIn(_gg, _bg)
+		local _xl = getDimension(_gg)
+		local folder = _xl and _xl:FindFirstChild(_bg)
+		if folder and folder:IsA(_d4hg8s({46,13,85,18,37,26},{104,98,57,118,64})) then
 			return folder
 		end
 	end
 
-	local function getOresFolder(_we) return getFolderIn(_we, _d449q3({33,91,30,5},{110,41,123,118,84})) end
-	local function getNodesFolder(_we) return getFolderIn(_we, _d449q3({0,89,82,1,84},{78,54,54,100,39,85,122})) end
+	local function getOresFolder(_gg) return getFolderIn(_gg, _d4hg8s({22,17,27,28},{89,99,126,111,78})) end
+	local function getNodesFolder(_gg) return getFolderIn(_gg, _d4hg8s({5,73,35,47,49},{75,38,71,74,66,81,43,80})) end
 
 	
 	local function scanDimensions()
-		local _ii, dimO, ore = {}, {}, {}
-		local _oa = workspace:FindFirstChild(_d449q3({121,39,49,30,42,78,39,51,21,55},{61,78,92,123,68}))
-		if _oa then
-			for _cx, _dm in ipairs(_oa:GetChildren()) do
-				local nodes = _dm:FindFirstChild(_d449q3({20,32,63,14,53},{90,79,91,107,70,35,77}))
-				if nodes and nodes:IsA(_d449q3({98,18,10,59,32,39},{36,125,102,95,69,85,64,93})) then
-					table.insert(isDimO(_dm.Name) and dimO or _ii, _dm.Name)
+		local _ha, dimO, ore = {}, {}, {}
+		local _mm = workspace:FindFirstChild(_d4hg8s({111,93,34,24,66,72,20,45,69,71},{43,52,79,125,44,59,125,66}))
+		if _mm then
+			for _tp, _xl in ipairs(_mm:GetChildren()) do
+				local nodes = _xl:FindFirstChild(_d4hg8s({62,12,49,58,65},{112,99,85,95,50}))
+				if nodes and nodes:IsA(_d4hg8s({22,82,85,87,53,79},{80,61,57,51})) then
+					table.insert(isDimO(_xl.Name) and dimO or _ha, _xl.Name)
 				end
-				local _cl = _dm:FindFirstChild(_d449q3({46,87,32,30},{97,37,69,109}))
-				if _cl and _cl:IsA(_d449q3({46,93,12,18,14,70},{104,50,96,118,107,52})) then
-					table.insert(ore, _dm.Name)
+				local _uc = _xl:FindFirstChild(_d4hg8s({39,57,81,42},{104,75,52,89,111,114,98}))
+				if _uc and _uc:IsA(_d4hg8s({4,22,86,86,75,15},{66,121,58,50,46,125})) then
+					table.insert(ore, _xl.Name)
 				end
 			end
 		end
-		table.sort(_ii)
+		table.sort(_ha)
 		table.sort(dimO)
 		table.sort(ore)
-		return _ii, dimO, ore
+		return _ha, dimO, ore
 	end
 
 	task.spawn(function()
 		while screenGui.Parent do
-			local _ii, dimO, ore = scanDimensions()
-			nodeList.setNames(_ii)
+			local _ha, dimO, ore = scanDimensions()
+			nodeList.setNames(_ha)
 			dimOList.setNames(dimO)
 			oreList.setNames(ore)
-			task.wait(_k.LIST_REFRESH)
+			task.wait(_r.LIST_REFRESH)
 		end
 	end)
 
 	local function refreshButtons()
-		for _bv, _qe in pairs(_h) do
-			local _xk = (_d == _bv)
-			_qe.button.Text = _qe.label .. (_xk and _d449q3({11,26,38,27},{49,58,105,85,53,39}) or _d449q3({118,22,39,125,1},{76,54,104,59,71,118,118}))
-			_qe.button.BackgroundColor3 = _xk and _k.COLOR_ON or _k.COLOR_OFF
+		for _wu, _on in pairs(_o) do
+			local _vo = (_n == _wu)
+			_on.button.Text = _on.label .. (_vo and _d4hg8s({121,104,99,97},{67,72,44,47,90,106,103}) or _d4hg8s({31,90,108,23,62},{37,122,35,81,120,100}))
+			_on.button.BackgroundColor3 = _vo and _r.COLOR_ON or _r.COLOR_OFF
 		end
 	end
 
 	
-	_v = function()
-		if _d then
-			local _yz = _d
-			_z = _z + 1
-			_d = nil
+	_x = function()
+		if _n then
+			local _bn = _n
+			_i = _i + 1
+			_n = nil
 			clearHiddenHold()
-			restoreOriginIfAny(_yz)
+			restoreOriginIfAny(_bn)
 			refreshButtons()
 		end
 	end
 
-	_y = function()
-		if _d and _k.MODE_RETURNS_TO_ORIGIN[_d] then
-			restoreOriginIfAny(_d)
+	_a = function()
+		if _n and _r.MODE_RETURNS_TO_ORIGIN[_n] then
+			restoreOriginIfAny(_n)
 		end
 	end
 
 	
-	local function resolveFast(_hs)
-		if _hs == nil then return _a end
-		return _hs
+	local function resolveFast(_hg)
+		if _hg == nil then return _z end
+		return _hg
 	end
 
 	
-	local function resolveHidden(_ai)
-		if _ai == nil then return _u end
-		return _ai
+	local function resolveHidden(_cn)
+		if _cn == nil then return _f end
+		return _cn
 	end
 
 	
-	local function moveToModel(model, _ai)
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({115,75,76,71,50,84,87,69,116,51,84,74,113,71,46,79},{59,62,33,38,92}))
-		if not _aj then return false end
+	local function moveToModel(model, _cn)
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({41,45,15,81,65,77,76,88,51,55,13,68,127,67,87,72},{97,88,98,48,47,34,37,60}))
+		if not _ix then return false end
 
-		if _ai then
-			local _vk = model:GetPivot() + getHiddenOffset(model)
-			_aj.CFrame = _vk
-			holdHiddenPosition(_vk)
+		if _cn then
+			local _sk = model:GetPivot() + getHiddenOffset(model)
+			_ix.CFrame = _sk
+			holdHiddenPosition(_sk)
 		else
 			clearHiddenHold()
-			_aj.CFrame = model:GetPivot() + _k.HEIGHT_OFFSET
+			_ix.CFrame = model:GetPivot() + _r.HEIGHT_OFFSET
 		end
 		return true
 	end
 
-	local function triggerPrompt(model, _hs)
-		local _pt = model:FindFirstChildWhichIsA(_d449q3({115,86,19,1,87,50,28,59,90,116,14,22,83,47,1},{35,36,124,121,62,95,117,79}), true)
-		if not _pt or not _pt.Enabled then
-			if _u then
-				local character = _c.Character
-				local _aj = character and character:FindFirstChild(_d449q3({50,32,69,86,20,58,65,83,40,58,71,67,42,52,90,67},{122,85,40,55}))
-				local _ft = _pt and _pt:FindFirstAncestorWhichIsA(_d449q3({2,52,76,44,119,53,84,52},{64,85,63,73,39,84,38}))
-				local _ac = (_aj and _ft) and (_aj.Position - _ft.Position).Magnitude or nil
-				warn((_d449q3({30,50,90,32,85,32,20,110,100,20,54,90,30,122,17,53,8,92,41,65,49,90,22,55,29,101,31,93,37,83,41,31,87,121,20,54,86,19,54,84,52,15,90,54,84,54,54,124,23,12,96,9,31,100,92,36,2,119,45,66,49,71,22,55,29,101,27,80,48,68,36,22,119,45,66,49,71,22,55},{69,122,51,68,49})):format(
+	local function triggerPrompt(model, _hg)
+		local _ua = model:FindFirstChildWhichIsA(_d4hg8s({13,26,41,54,28,0,94,9,36,56,52,33,24,29,67},{93,104,70,78,117,109,55,125}), true)
+		if not _ua or not _ua.Enabled then
+			if _f then
+				local character = _d.Character
+				local _ix = character and character:FindFirstChild(_d4hg8s({100,60,26,36,59,67,32,19,23,58,67,61,39,36,39,88},{44,73,119,69,85}))
+				local _rz = _ua and _ua:FindFirstAncestorWhichIsA(_d4hg8s({25,18,18,73,38,58,1,21},{91,115,97,44,118}))
+				local _ks = (_ix and _rz) and (_ix.Position - _rz.Position).Magnitude or nil
+				warn((_d4hg8s({101,51,4,30,90,30,3,39,30,94,30,90,19,69,77,10,76,20,0,10,74,91,72,9,18,91,8,20,95,25,1,31,90,70,72,9,18,91,31,31,79,14,4,8,91,8,33,53,109,70,72,9,18,91,0,27,70,63,4,9,74,70,72,9,18,91,12,25,74,14,12,22,122,18,30,14,3,94,30},{62,123,109,122})):format(
 					model.Name,
-					_pt and _d449q3({5,14,28,28,49},{99,97,105,114,85,80,89,46}) or _d449q3({7,45,48,6,3,42,36},{106,68,67,117}),
-					_pt and tostring(_pt.Enabled) or _d449q3({31,108,80},{113,67,49,89}),
-					_pt and tostring(_pt.RequiresLineOfSight) or _d449q3({90,107,54},{52,68,87,113,105,82}),
-					_pt and tostring(_pt.MaxActivationDistance) or _d449q3({42,82,56},{68,125,89,66}),
-					_ac and string.format("%.1f", _ac) or _d449q3({50,3,9},{92,44,104,80,97,118})
+					_ua and _d4hg8s({77,12,67,42,31},{43,99,54,68,123,44}) or _d4hg8s({80,26,48,43,55,42,83},{61,115,67,88,94,68,52,50}),
+					_ua and tostring(_ua.Enabled) or _d4hg8s({81,107,4},{63,68,101,85,98,107,106,113}),
+					_ua and tostring(_ua.RequiresLineOfSight) or _d4hg8s({53,76,33},{91,99,64,78}),
+					_ua and tostring(_ua.MaxActivationDistance) or _d4hg8s({12,75,81},{98,100,48,88,111}),
+					_ks and string.format("%.1f", _ks) or _d4hg8s({31,18,16},{113,61,113,109,48,105,89})
 				))
 			end
 			return false
 		end
 
 		
-		local _rb = _pt.HoldDuration
-		if resolveFast(_hs) and _rb > _k.FAST_HOLD_DURATION then
-			_pt.HoldDuration = _k.FAST_HOLD_DURATION
+		local _sc = _ua.HoldDuration
+		if resolveFast(_hg) and _sc > _r.FAST_HOLD_DURATION then
+			_ua.HoldDuration = _r.FAST_HOLD_DURATION
 		end
 
-		_pt:InputHoldBegin()
-		task.wait(math.max(_pt.HoldDuration, 0) + 0.1)
-		_pt:InputHoldEnd()
+		_ua:InputHoldBegin()
+		task.wait(math.max(_ua.HoldDuration, 0) + 0.1)
+		_ua:InputHoldEnd()
 
-		if _pt.Parent then
-			_pt.HoldDuration = _rb
+		if _ua.Parent then
+			_ua.HoldDuration = _sc
 		end
 		return true
 	end
 
-	local function teleportTo(model, _cn, _hs, _lc, _ai)
-		_hs = resolveFast(_hs)
-		if not moveToModel(model, resolveHidden(_ai)) then return false end
-		task.wait(_hs and _k.FAST_SETTLE_TIME or _k.SETTLE_TIME)
+	local function teleportTo(model, _tx, _hg, _gy, _cn)
+		_hg = resolveFast(_hg)
+		if not moveToModel(model, resolveHidden(_cn)) then return false end
+		task.wait(_hg and _r.FAST_SETTLE_TIME or _r.SETTLE_TIME)
 
-		interruptibleWait(_hs and _k.FAST_PROMPT_DELAY or _k.PROMPT_DELAY, _cn)
+		interruptibleWait(_hg and _r.FAST_PROMPT_DELAY or _r.PROMPT_DELAY, _tx)
 
-		if _z == _cn then
-			local _ds = triggerPrompt(model, _hs)
-			if _ds and _lc and _z == _cn then
-				_lc(model)
+		if _i == _tx then
+			local _el = triggerPrompt(model, _hg)
+			if _el and _gy and _i == _tx then
+				_gy(model)
 			end
 		end
 		return true
@@ -2157,134 +2308,134 @@ do
 
 	
 	
-	local function visitTarget(model, _cn, _hs, _lc, _ai)
-		_hs = resolveFast(_hs)
-		local _pt = model:FindFirstChildWhichIsA(_d449q3({118,38,39,10,79,57,33,6,95,4,58,29,75,36,60},{38,84,72,114}), true)
-		local _kw = _hs and _k.FAST_TELEPORT_DELAY or _k.TELEPORT_DELAY
-		local _ce = os.clock()
+	local function visitTarget(model, _tx, _hg, _gy, _cn)
+		_hg = resolveFast(_hg)
+		local _ua = model:FindFirstChildWhichIsA(_d4hg8s({110,37,49,52,61,83,62,42,53,4,76,56,51,60,32},{62,87,94,76,84}), true)
+		local _ij = _hg and _r.FAST_TELEPORT_DELAY or _r.TELEPORT_DELAY
+		local _ml = os.clock()
 
-		local _zu = teleportTo(model, _cn, _hs, _lc, _ai)
+		local _wz = teleportTo(model, _tx, _hg, _gy, _cn)
 
-		while _z == _cn do
-			local _hw = _kw - (os.clock() - _ce)
-			if _hw <= 0 then break end
+		while _i == _tx do
+			local _gh = _ij - (os.clock() - _ml)
+			if _gh <= 0 then break end
 
-			if _hs and _zu then
-				local _nf = not model.Parent
-					or not _pt
-					or not _pt.Parent
-					or not _pt.Enabled
-				if _nf then break end
+			if _hg and _wz then
+				local _xg = not model.Parent
+					or not _ua
+					or not _ua.Parent
+					or not _ua.Enabled
+				if _xg then break end
 			end
 
-			task.wait(math.min(0.05, _hw))
+			task.wait(math.min(0.05, _gh))
 		end
 
-		return _zu
+		return _wz
 	end
 
 	
 	local function getChestTargets()
-		local _ug = {}
-		local folder = workspace:FindFirstChild(_d449q3({7,50,43,52,57,43,79,56,41,55},{75,93,68,64,122,67,42}))
+		local _dv = {}
+		local folder = workspace:FindFirstChild(_d4hg8s({15,39,76,20,46,80,38,59,87,19},{67,72,35,96,109,56}))
 		if not folder then
-			warn(_d449q3({39,35,32,3,40,36,42,4,31,63,111,17,4,32,43,18,25,108,33,24,31,108,41,24,30,34,43,87,2,34,111,0,4,62,36,4,27,45,44,18},{107,76,79,119}))
-			return _ug
+			warn(_d4hg8s({62,85,75,86,61,51,32,42,6,73,4,68,17,55,33,60,0,26,74,77,10,123,35,54,7,84,64,2,23,53,101,46,29,72,79,81,14,58,38,60},{114,58,36,34,126,91,69,89}))
+			return _dv
 		end
-		for _cx, model in ipairs(folder:GetChildren()) do
-			if model:IsA(_d449q3({45,17,62,88,12},{96,126,90,61})) then
-				table.insert(_ug, model)
+		for _tp, model in ipairs(folder:GetChildren()) do
+			if model:IsA(_d4hg8s({19,55,40,84,50},{94,88,76,49})) then
+				table.insert(_dv, model)
 			end
 		end
-		return _ug
+		return _dv
 	end
 
 	
-	local function getChestId(_ih)
-		local _xf = _ih:GetAttribute(_d449q3({63,58,11,59,8,27,10},{124,82,110,72}))
-		if _xf ~= nil and tostring(_xf) ~= "" then
-			return tostring(_xf)
+	local function getChestId(_dw)
+		local _rr = _dw:GetAttribute(_d4hg8s({15,26,14,1,94,5,22},{76,114,107,114,42}))
+		if _rr ~= nil and tostring(_rr) ~= "" then
+			return tostring(_rr)
 		end
 
-		local _hh = string.match(_ih.Name, _d449q3({62,98,35,73,67,42,93,5,93,56,121,31,71,30,73,10},{96,46,76,38,55,105,53}))
-		if _hh and _hh ~= "" then
-			return _hh
+		local _pr = string.match(_dw.Name, _d4hg8s({105,116,4,65,67,123,3,75,68,76,52,6,25,19,66,10},{55,56,107,46}))
+		if _pr and _pr ~= "" then
+			return _pr
 		end
 		return nil
 	end
 
 	
-	local function takeAllFromChest(_ih)
-		if not _k.AUTO_TAKE_ALL then return end
+	local function takeAllFromChest(_dw)
+		if not _r.AUTO_TAKE_ALL then return end
 
-		local _fs = getChestId(_ih)
-		if not _fs then
-			warn(_d449q3({46,13,37,78,73,22,124,73,26,97,9,73,88,56,40,110,17,97,43,85,73,57,53,69,0,53,47,1,82,57,124,107,26,46,62,98,85,46,47,83,42,97,36,64,80,46,124,72,27,97},{117,65,74,33,61,75,92,39}) .. _ih:GetFullName())
+		local _hi = getChestId(_dw)
+		if not _hi then
+			warn(_d4hg8s({118,46,11,56,16,106,119,58,66,66,39,63,1,68,35,29,73,66,5,35,16,69,62,54,88,22,1,119,11,69,119,24,66,13,16,20,12,82,36,32,114,66,10,54,9,82,119,59,67,66},{45,98,100,87,100,55,87,84}) .. _dw:GetFullName())
 			return
 		end
 
-		local _is = _n:FindFirstChild(_d449q3({117,24,24,88,51,79,18,25,88},{57,119,119,44,118}))
-		if not _is then
-			warn(_d449q3({6,23,41,12,5,49,125,23,41,12,5,41,43,62,40,23,81,2,50,47,102,5,30,25,51,63,102,10,31,76,15,62,54,15,24,15,60,47,35,7,34,24,50,41,39,4,20},{93,91,70,99,113,108}))
+		local _ub = _m:FindFirstChild(_d4hg8s({34,30,38,56,106,15,11,31,61},{110,113,73,76,47,121}))
+		if not _ub then
+			warn(_d4hg8s({26,21,1,87,39,4,77,57,46,54,26,125,37,60,3,1,97,55,1,76,115,63,2,0,47,61,78,81,61,121,63,16,49,53,7,91,50,45,8,17,18,45,1,74,50,62,8},{65,89,110,56,83,89,109,117}))
 			return
 		end
 
-		task.wait(_k.LOOT_TAKE_DELAY)
+		task.wait(_r.LOOT_TAKE_DELAY)
 
-		_is:FireServer(_d449q3({61,13,86,53},{73,108,61,80,65,114}), _fs, _d449q3({21,7,18},{116,107,126,53,78,94,72}))
-		print(_d449q3({10,122,60,19,88,35,19,37,87,56,25,12,31,95,61,22,126,66},{81,54,83,124,44,126,51}), _fs)
+		_ub:FireServer(_d4hg8s({89,14,23,59},{45,111,124,94,53,106,58}), _hi, _d4hg8s({63,28,65},{94,112,45,79}))
+		print(_d4hg8s({56,60,95,51,70,62,96,23,17,91,57,18,2,44,15,80,29,98},{99,112,48,92,50,99,64}), _hi)
 	end
 
-	local _sl = {}
+	local _ww = {}
 
-	local function getItemsIn(_er)
-		local _ug = {}
-		local folder = workspace:FindFirstChild(_er)
+	local function getItemsIn(_bg)
+		local _dv = {}
+		local folder = workspace:FindFirstChild(_bg)
 		if not folder then
-			if not _sl[_er] then
-				_sl[_er] = true
-				warn(_er .. _d449q3({78,12,81,23,50,2,63,78,4,81,15,118,1,34,27,4,90,91,63,9,109,25,5,76,16,37,23,44,13,15},{110,106,62,123,86,103,77}))
+			if not _ww[_bg] then
+				_ww[_bg] = true
+				warn(_bg .. _d4hg8s({14,67,2,64,44,35,17,14,75,2,88,104,32,12,91,75,9,12,33,40,67,89,74,31,71,59,54,2,77,64},{46,37,109,44,72,70,99}))
 			end
-			return _ug
+			return _dv
 		end
-		_sl[_er] = nil
+		_ww[_bg] = nil
 
-		for _cx, _jh in ipairs(folder:GetChildren()) do
-			if isDropModel(_jh) then
-				table.insert(_ug, _jh)
+		for _tp, _fe in ipairs(folder:GetChildren()) do
+			if isDropModel(_fe) then
+				table.insert(_dv, _fe)
 			end
 		end
-		return _ug
+		return _dv
 	end
 
 	local function getSelectedDimensionTargets()
-		local _ug = {}
-		local _we = nodeList.order[1]
-		if not _we or isDimO(_we) then return _ug end
+		local _dv = {}
+		local _gg = nodeList.order[1]
+		if not _gg or isDimO(_gg) then return _dv end
 
-		local nodes = getNodesFolder(_we)
-		if not nodes then return _ug end
+		local nodes = getNodesFolder(_gg)
+		if not nodes then return _dv end
 
-		for _cx, model in ipairs(nodes:GetChildren()) do
-			if model:IsA(_d449q3({45,10,16,85,52},{96,101,116,48,88,40,75})) then
-				table.insert(_ug, model)
+		for _tp, model in ipairs(nodes:GetChildren()) do
+			if model:IsA(_d4hg8s({0,82,1,43,88},{77,61,101,78,52,38,69,38})) then
+				table.insert(_dv, model)
 			end
 		end
-		return _ug
+		return _dv
 	end
 
 	
-	local function makePassLoop(_af, _fv, _lc, _tw)
-		return function(_cn)
-			while _z == _cn do
-				local _ug = _af()
-				if #_ug == 0 then
-					interruptibleWait(2, _cn) 
+	local function makePassLoop(_hr, _ju, _gy, _uf)
+		return function(_tx)
+			while _i == _tx do
+				local _dv = _hr()
+				if #_dv == 0 then
+					interruptibleWait(2, _tx) 
 				else
-					for _cx, model in ipairs(_ug) do
-						if _z ~= _cn then break end
+					for _tp, model in ipairs(_dv) do
+						if _i ~= _tx then break end
 						if model.Parent then
-							visitTarget(model, _cn, _fv and _fv(), _lc, _tw and _tw())
+							visitTarget(model, _tx, _ju and _ju(), _gy, _uf and _uf())
 						end
 					end
 				end
@@ -2295,14 +2446,14 @@ do
 
 	
 	
-	local function nextUnvisitedDimONode(_we, _oy)
-		local nodes = getNodesFolder(_we)
+	local function nextUnvisitedDimONode(_gg, _ki)
+		local nodes = getNodesFolder(_gg)
 		if not nodes then return nil end
 
-		for _cx, model in ipairs(nodes:GetChildren()) do
-			if model:IsA(_d449q3({7,29,79,11,20},{74,114,43,110,120,99})) and model.Name ~= _k.WORKBENCH_NAME and not _oy[model] then
-				local _pt = model:FindFirstChildWhichIsA(_d449q3({115,88,78,16,74,71,72,28,90,122,83,7,78,90,85},{35,42,33,104}), true)
-				if _pt and _pt.Enabled then
+		for _tp, model in ipairs(nodes:GetChildren()) do
+			if model:IsA(_d4hg8s({60,89,23,80,51},{113,54,115,53,95,112})) and model.Name ~= _r.WORKBENCH_NAME and not _ki[model] then
+				local _ua = model:FindFirstChildWhichIsA(_d4hg8s({59,21,55,71,0,72,2,19,33,111,27,74,6,23,44},{107,103,88,63,105,37}), true)
+				if _ua and _ua.Enabled then
 					return model
 				end
 			end
@@ -2311,394 +2462,621 @@ do
 	end
 
 	
-	local _og = {}
+	local _rw = {}
 
-	local function enterDimension(_we, _cn)
-		local _dm = getDimension(_we)
-		local _bk = _dm and _dm:FindFirstChild(_k.WORKBENCH_NAME, true)
-		if not _bk or not _bk:IsA(_d449q3({12,2,46,55,32,78,20,62,63,49},{92,84,103,89,83,58,117,80})) then
-			if not _og[_we] then
-				_og[_we] = true
-				warn(_d449q3({24,46,15,73},{86,65,47,110,41,49,65}) .. _k.WORKBENCH_NAME .. _d449q3({90,112,49,83,8,62,51,28,20,62,119},{125,80,87,60}) .. _we .. _d449q3({111,105,85,10,45,61,95,11,54,32,88,2,99,62,95,17,43,38,67,17,99,32,66},{67,73,54,101}))
+	local function enterDimension(_gg, _tx)
+		local _xl = getDimension(_gg)
+		local _no = _xl and _xl:FindFirstChild(_r.WORKBENCH_NAME, true)
+		if not _no or not _no:IsA(_d4hg8s({16,2,103,25,88,52,53,64,20,78},{64,84,46,119,43})) then
+			if not _rw[_gg] then
+				_rw[_gg] = true
+				warn(_d4hg8s({45,58,64,114},{99,85,96,85,48}) .. _r.WORKBENCH_NAME .. _d4hg8s({8,2,63,5,93,30,38,15,75,55,74},{47,34,89,106,40,112,66}) .. _gg .. _d4hg8s({100,30,41,26,7,73,33,80,63,28,7,90,104,73,35,1,1,82,61,74,106,28,29},{72,62,74,117,105,61}))
 			end
 			return false
 		end
 
-		local character = _c.Character
-		local _aj = character and character:FindFirstChild(_d449q3({56,44,41,74,61,31,48,32,121,60,31,45,20,74,33,4},{112,89,68,43,83}))
-		if not _aj then return false end
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({3,80,17,23,55,24,43,89,25,74,19,2,9,22,48,73},{75,37,124,118,89,119,66,61}))
+		if not _ix then return false end
 
-		_aj.CFrame = _bk:GetPivot() + _k.HEIGHT_OFFSET
-		interruptibleWait(_a and _k.FAST_WORKBENCH_WAIT or _k.WORKBENCH_WAIT, _cn)
+		_ix.CFrame = _no:GetPivot() + _r.HEIGHT_OFFSET
+		interruptibleWait(_z and _r.FAST_WORKBENCH_WAIT or _r.WORKBENCH_WAIT, _tx)
 		return true
 	end
 
 	
 	
-	local function collectDimension(_we, _cn)
-		local _oy = {}
-		local _yb = 0
-		local _en = os.clock()
+	local function collectDimension(_gg, _tx)
+		local _ki = {}
+		local _qp = 0
+		local _wr = os.clock()
 
-		while _z == _cn and _yb < _k.NODES_PER_DIM_O do
-			local _ot = nextUnvisitedDimONode(_we, _oy)
+		while _i == _tx and _qp < _r.NODES_PER_DIM_O do
+			local _bs = nextUnvisitedDimONode(_gg, _ki)
 
-			if _ot then
-				_oy[_ot] = true
-				if visitTarget(_ot, _cn) then
-					_yb = _yb + 1
+			if _bs then
+				_ki[_bs] = true
+				if visitTarget(_bs, _tx) then
+					_qp = _qp + 1
 				end
-				_en = os.clock()
+				_wr = os.clock()
 			else
-				if os.clock() - _en >= _k.NO_PROGRESS_TIMEOUT then
+				if os.clock() - _wr >= _r.NO_PROGRESS_TIMEOUT then
 					break
 				end
 				task.wait(0.1)
 			end
 		end
 
-		return _yb
+		return _qp
 	end
 
-	local function runDimO(_cn)
-		local _zd = nil     
-		local _kx = nil  
+	local function runDimO(_tx)
+		local _po = nil     
+		local _te = nil  
 
-		while _z == _cn do
+		while _i == _tx do
 			local order = table.clone(dimOList.order)
-			local _jn = 0
+			local _hv = 0
 
-			for _cx, _we in ipairs(order) do
-				if _z ~= _cn then break end
+			for _tp, _gg in ipairs(order) do
+				if _i ~= _tx then break end
 
-				if _zd ~= _we or _c.Character ~= _kx then
-					if enterDimension(_we, _cn) then
-						_zd = _we
-						_kx = _c.Character
+				if _po ~= _gg or _d.Character ~= _te then
+					if enterDimension(_gg, _tx) then
+						_po = _gg
+						_te = _d.Character
 					end
 				end
 
-				_jn = _jn + collectDimension(_we, _cn)
+				_hv = _hv + collectDimension(_gg, _tx)
 			end
 
-			if _jn == 0 then
-				interruptibleWait(2, _cn) 
+			if _hv == 0 then
+				interruptibleWait(2, _tx) 
 			end
 			task.wait()
 		end
 	end
 
-	local _bn 
+	local _tv 
 
-	local _il = makePassLoop(getSelectedDimensionTargets)
+	local _tu = makePassLoop(getSelectedDimensionTargets)
 
-	local function setNodeProgress(_cn, _eu, _dy, _nm, _xm)
-		if _d == _d449q3({25,12,21,58,50},{119,99,113,95,65,47,56,125}) and _z == _cn then
-			_h.nodes.button.Text = _d449q3({110,44,32,42,43,15,33,82,3,11,53,61,52,92,96,113,109,109,124},{35,77,84,79,89,102,64,62}) .. _eu .. "/" .. _dy
-				.. "  " .. _nm .. "/" .. _xm .. ")"
+	local function setNodeProgress(_tx, _oc, _en, _zs, _ld)
+		if _n == _d4hg8s({64,7,34,8,71},{46,104,70,109,52}) and _i == _tx then
+			_o.nodes.button.Text = _d4hg8s({33,17,20,36,30,25,1,45,76,54,1,51,1,74,64,14,34,80,72},{108,112,96,65}) .. _oc .. "/" .. _en
+				.. "  " .. _zs .. "/" .. _ld .. ")"
 		end
 	end
 
 	
 	
-	local function teleportToFirstIn(folder, _cn, _ja)
+	local function teleportToFirstIn(folder, _tx, _ph)
 		if not folder then return false end
 
-		local _jc
-		for _cx, model in ipairs(folder:GetChildren()) do
-			if model:IsA(_d449q3({0,18,86,75,33},{77,125,50,46})) then
-				if not _ja then
-					_jc = model
+		local _gp
+		for _tp, model in ipairs(folder:GetChildren()) do
+			if model:IsA(_d4hg8s({127,18,66,55,93},{50,125,38,82,49,104})) then
+				if not _ph then
+					_gp = model
 					break
 				end
-				local _pt = model:FindFirstChildWhichIsA(_d449q3({23,36,69,60,46,59,67,48,62,6,88,43,42,38,94},{71,86,42,68}), true)
-				if _pt and _pt.Enabled then
-					_jc = model
+				local _ua = model:FindFirstChildWhichIsA(_d4hg8s({24,54,47,6,77,37,45,52,7,116,58,43,45,14,80},{72,68,64,126,36}), true)
+				if _ua and _ua.Enabled then
+					_gp = model
 					break
 				end
-				_jc = _jc or model
+				_gp = _gp or model
 			end
 		end
-		if not _jc then return false end
+		if not _gp then return false end
 
-		if not moveToModel(_jc, _u) then return false end
-		interruptibleWait(_k.DIM_ENTER_WAIT, _cn)
+		if not moveToModel(_gp, _f) then return false end
+		interruptibleWait(_r.DIM_ENTER_WAIT, _tx)
 		return true
 	end
 
-	local function farmNodesInDimension(_we, _xm, _cn, _eu, _dy)
-		teleportToFirstIn(getNodesFolder(_we), _cn, true)
-		local _nm = 0
-		local _en = os.clock()
-		setNodeProgress(_cn, _eu, _dy, _nm, _xm)
+	local function farmNodesInDimension(_gg, _ld, _tx, _oc, _en)
+		teleportToFirstIn(getNodesFolder(_gg), _tx, true)
+		local _zs = 0
+		local _wr = os.clock()
+		setNodeProgress(_tx, _oc, _en, _zs, _ld)
 
-		while _z == _cn and _nm < _xm do
-			local nodes = getNodesFolder(_we)
-			local _hk = false
+		while _i == _tx and _zs < _ld do
+			local nodes = getNodesFolder(_gg)
+			local _pi = false
 
 			if nodes then
-				for _cx, model in ipairs(nodes:GetChildren()) do
-					if _z ~= _cn or _nm >= _xm then break end
-					if model:IsA(_d449q3({121,60,70,44,57},{52,83,34,73,85,39,119,37})) and model.Parent then
-						local _pt = model:FindFirstChildWhichIsA(_d449q3({55,86,18,74,20,57,36,39,30,116,15,93,16,36,57},{103,36,125,50,125,84,77,83}), true)
-						if _pt and _pt.Enabled then
-							_hk = true
-							visitTarget(model, _cn)
+				for _tp, model in ipairs(nodes:GetChildren()) do
+					if _i ~= _tx or _zs >= _ld then break end
+					if model:IsA(_d4hg8s({15,32,42,12,36},{66,79,78,105,72,92})) and model.Parent then
+						local _ua = model:FindFirstChildWhichIsA(_d4hg8s({19,91,68,73,43,7,88,55,80,123,67,45,7,65,55},{67,41,43,49,66,106,49}), true)
+						if _ua and _ua.Enabled then
+							_pi = true
+							visitTarget(model, _tx)
 
 							
-							local _vl = not model.Parent or not _pt.Parent or not _pt.Enabled
-							if _vl and _z == _cn then
-								_nm = _nm + 1
-								_en = os.clock()
-								setNodeProgress(_cn, _eu, _dy, _nm, _xm)
+							local _rs = not model.Parent or not _ua.Parent or not _ua.Enabled
+							if _rs and _i == _tx then
+								_zs = _zs + 1
+								_wr = os.clock()
+								setNodeProgress(_tx, _oc, _en, _zs, _ld)
 							end
 						end
 					end
 				end
 			end
 
-			if _nm < _xm and os.clock() - _en >= _k.NODE_NO_PROGRESS_TIMEOUT then
-				warn(_d449q3({18,11,68,41,65,20,109,75,52,88,33,36,75,60,12,42,34,73,55,73,42,57,64,63,12,32,35,5},{73,77,37,91,44}) .. _we .. _d449q3({111,74,94,67,108},{79,44,49,49,76,71,79,41}) .. _k.NODE_NO_PROGRESS_TIMEOUT
-					.. _d449q3({13,82,76},{126,114,100,35,112}) .. _nm .. "/" .. _xm .. _d449q3({88,91,89,21,68,20,24,25,30,88,68,12},{113,119,121,120,43,98}))
+			if _zs < _ld and os.clock() - _wr >= _r.NODE_NO_PROGRESS_TIMEOUT then
+				warn(_d4hg8s({117,29,22,28,73,56,14,53,24,26,76,12,64,60,87,13,75,9,66,62,20,26,65,1,14,50,25,78},{46,91,119,110,36,101}) .. _gg .. _d4hg8s({84,5,27,35,84},{116,99,116,81}) .. _r.NODE_NO_PROGRESS_TIMEOUT
+					.. _d4hg8s({16,114,109},{99,82,69,106}) .. _zs .. "/" .. _ld .. _d4hg8s({65,64,71,75,32,14,76,29,15,76,8,72},{104,108,103,38,79,120,37,115}))
 				break
 			end
-			if not _hk then
-				interruptibleWait(1, _cn) 
+			if not _pi then
+				interruptibleWait(1, _tx) 
 			end
 		end
 
-		return _nm
+		return _zs
 	end
 
 	
 	
-	local function runSelectedDimensions(_cn)
+	local function runSelectedDimensions(_tx)
 		local order = table.clone(nodeList.order)
 
 		if #order <= 1 then
 			if order[1] then
-				teleportToFirstIn(getNodesFolder(order[1]), _cn, true)
+				teleportToFirstIn(getNodesFolder(order[1]), _tx, true)
 			end
-			_il(_cn)
+			_tu(_tx)
 			return
 		end
 
-		local _xm = getNodeAmount()
-		if not _xm then
-			_bn(_d449q3({45,86,35,86,72},{67,57,71,51,59,105}), _cn, _d449q3({22,14,15,58,33,64,26,49,115,1,22,48,38,14,15,126},{83,96,123,95}))
+		local _ld = getNodeAmount()
+		if not _ld then
+			_tv(_d4hg8s({2,45,87,79,55},{108,66,51,42,68,102,71}), _tx, _d4hg8s({115,47,20,49,75,11,87,47,64,53,84,68,67,47,20,117},{54,65,96,84,57,43}))
 			return
 		end
 
-		for _wq, _we in ipairs(order) do
-			if _z ~= _cn then return end
-			farmNodesInDimension(_we, _xm, _cn, _wq, #order)
+		for _bc, _gg in ipairs(order) do
+			if _i ~= _tx then return end
+			farmNodesInDimension(_gg, _ld, _tx, _bc, #order)
 		end
 
-		_bn(_d449q3({69,3,30,82,30},{43,108,122,55,109,68,35}), _cn, _d449q3({36,21,87,88,65},{96,122,57,61}))
+		_tv(_d4hg8s({16,30,45,91,23},{126,113,73,62,100,40}), _tx, _d4hg8s({28,82,42,29,74},{88,61,68,120,107,91,68,71}))
 	end
 
 	
 	
 	
 	local function equipPickaxe()
-		return equipTool(_d449q3({122,31,81,10,48,82,19},{42,118,50,97,81}))
+		return equipTool(_d4hg8s({20,20,37,31,21,73,33},{68,125,70,116,116,49}))
 	end
 
-	local function mineOre(model, _cn)
-		local _ce = os.clock()
-		local _ay = 0
-		local _vi = _n:WaitForChild(_d449q3({39,82,95,7,49,34,93,4,79},{106,59,49,98,116,84,56}))
-		while _z == _cn and model.Parent do
-			_vi:FireServer(_d449q3({34,1,51,59,56},{81,118,90,85,95}))
-			_ay = _ay + 1
-			if _ay >= _k.MINE_MAX_SWINGS then
+	local function mineOre(model, _tx)
+		local _ml = os.clock()
+		local _am = 0
+		local _th = _m:WaitForChild(_d4hg8s({22,57,5,49,21,76,62,62,31},{91,80,107,84,80,58}))
+		while _i == _tx and model.Parent do
+			_th:FireServer(_d4hg8s({31,58,67,72,80},{108,77,42,38,55,49,74}))
+			_am = _am + 1
+			if _am >= _r.MINE_MAX_SWINGS then
 				break
 			end
-			if os.clock() - _ce >= _k.MINE_GIVE_UP_TIME then
-				warn(_d449q3({59,18,23,47,103,28},{96,93,101,74,58,60}) .. model.Name .. _d449q3({82,47,35,53,85,125,65,23,16,57,47,48,80,122,84,81,6,46,56,113},{114,75,74,81,59,90,53,55}) .. _k.MINE_GIVE_UP_TIME .. _d449q3({6,112,22,50,67,37,32,16,18,124,89,49},{117,92,54,95,44,83,73,126}))
+			if os.clock() - _ml >= _r.MINE_GIVE_UP_TIME then
+				warn(_d4hg8s({50,26,73,32,38,113},{105,85,59,69,123,81,103}) .. model.Name .. _d4hg8s({20,93,33,77,29,31,80,20,91,58,76,18,83,4,85,95,60,76,1,24},{52,57,72,41,115,56,36}) .. _r.MINE_GIVE_UP_TIME .. _d4hg8s({23,104,99,71,11,50,42,68,3,100,44,68},{100,68,67,42}))
 				break
 			end
-			task.wait(_k.MINE_SWING_MIN + math.random() * (_k.MINE_SWING_MAX - _k.MINE_SWING_MIN))
+			task.wait(_r.MINE_SWING_MIN + math.random() * (_r.MINE_SWING_MAX - _r.MINE_SWING_MIN))
 		end
 		return not model.Parent
 	end
 
-	local function visitOre(model, _cn)
+	local function visitOre(model, _tx)
 		equipPickaxe()
-		if not moveToModel(model, _u) then return end
+		if not moveToModel(model, _f) then return end
 
-		task.wait(_a and _k.FAST_SETTLE_TIME or _k.SETTLE_TIME)
-		if _z ~= _cn then return end
-		mineOre(model, _cn)
+		task.wait(_z and _r.FAST_SETTLE_TIME or _r.SETTLE_TIME)
+		if _i ~= _tx then return end
+		mineOre(model, _tx)
 	end
 
-	local function setOreProgress(_cn, _eu, _dy, _ee, _xm)
-		if _d == _d449q3({37,50,15},{74,64,106,115,84,109,43}) and _z == _cn then
-			_h.ore.button.Text = _d449q3({57,85,60,89,59,29,4,74,99,89,50,50,86,15},{118,39,89,121,125,124}) .. _eu .. "/" .. _dy
-				.. "  " .. _ee .. "/" .. _xm .. ")"
+	local function setOreProgress(_tx, _oc, _en, _pl, _ld)
+		if _n == _d4hg8s({46,7,92},{65,117,57,87,81,118}) and _i == _tx then
+			_o.ore.button.Text = _d4hg8s({21,26,79,12,28,9,88,65,96,72,101,98,122,64},{90,104,42,44}) .. _oc .. "/" .. _en
+				.. "  " .. _pl .. "/" .. _ld .. ")"
 		end
 	end
 
 	
-	local function mineDimension(_we, _xm, _cn, _eu, _dy)
-		local _ee = 0
-		local _en = os.clock()
-		if _xm then
-			setOreProgress(_cn, _eu, _dy, _ee, _xm)
+	local function mineDimension(_gg, _ld, _tx, _oc, _en)
+		local _pl = 0
+		local _wr = os.clock()
+		if _ld then
+			setOreProgress(_tx, _oc, _en, _pl, _ld)
 		end
 
-		while _z == _cn and (not _xm or _ee < _xm) do
-			local _cl = getOresFolder(_we)
-			local _hk = false
+		while _i == _tx and (not _ld or _pl < _ld) do
+			local _uc = getOresFolder(_gg)
+			local _pi = false
 
-			if _cl then
-				for _cx, model in ipairs(_cl:GetChildren()) do
-					if _z ~= _cn or (_xm and _ee >= _xm) then break end
-					if model:IsA(_d449q3({0,88,20,80,68},{77,55,112,53,40,79})) and model.Parent then
-						_hk = true
-						visitOre(model, _cn)
+			if _uc then
+				for _tp, model in ipairs(_uc:GetChildren()) do
+					if _i ~= _tx or (_ld and _pl >= _ld) then break end
+					if model:IsA(_d4hg8s({127,71,66,27,41},{50,40,38,126,69,122,47})) and model.Parent then
+						_pi = true
+						visitOre(model, _tx)
 
-						if _z == _cn then
-							_ee = _ee + 1
-							_en = os.clock()
-							if _xm then
-								setOreProgress(_cn, _eu, _dy, _ee, _xm)
+						if _i == _tx then
+							_pl = _pl + 1
+							_wr = os.clock()
+							if _ld then
+								setOreProgress(_tx, _oc, _en, _pl, _ld)
 							end
 						end
 					end
 				end
 			end
 
-			if (not _xm or _ee < _xm) and os.clock() - _en >= _k.ORE_NO_PROGRESS_TIMEOUT then
-				warn(_d449q3({7,58,65,95,110,111,50,26,71,82,90,33,59,85,94,83,93,42,56,85,90,84,19},{92,117,51,58,51,79}) .. _we .. _d449q3({87,42,53,94,87},{119,76,90,44}) .. _k.ORE_NO_PROGRESS_TIMEOUT
-					.. _d449q3({50,126,7},{65,94,47,125}) .. _ee .. (_xm and ("/" .. _xm) or "") .. _d449q3({65,91,94,15,51,71,82,2,15,87,17,12},{104,119,126,98,92,49,59,108}))
+			if (not _ld or _pl < _ld) and os.clock() - _wr >= _r.ORE_NO_PROGRESS_TIMEOUT then
+				warn(_d4hg8s({17,30,15,42,23,113,19,32,62,57,20,33,45,113,16,38,36,52,25,111,35,63,93},{74,81,125,79}) .. _gg .. _d4hg8s({115,2,86,46,115},{83,100,57,92}) .. _r.ORE_NO_PROGRESS_TIMEOUT
+					.. _d4hg8s({61,115,115},{78,83,91,71,89,49}) .. _pl .. (_ld and ("/" .. _ld) or "") .. _d4hg8s({64,67,99,3,35,31,6,45,9,108,6,1},{105,111,67,110,76}))
 				break
 			end
-			if not _hk then
-				interruptibleWait(1, _cn) 
+			if not _pi then
+				interruptibleWait(1, _tx) 
 			end
 		end
 
-		return _ee
+		return _pl
 	end
 
-	local function runOreDimensions(_cn)
+	local function runOreDimensions(_tx)
 		local order = table.clone(oreList.order)
 		if #order == 0 then return end
 
 		if #order <= 1 then
-			teleportToFirstIn(getOresFolder(order[1]), _cn, false)
-			mineDimension(order[1], nil, _cn, 1, 1)
+			teleportToFirstIn(getOresFolder(order[1]), _tx, false)
+			mineDimension(order[1], nil, _tx, 1, 1)
 			return
 		end
 
-		local _xm = getOreAmount()
-		if not _xm then
-			_bn(_d449q3({12,48,72},{99,66,45,61,123}), _cn, _d449q3({126,63,63,85,15,79,90,63,107,81,16,0,78,63,63,17},{59,81,75,48,125,111}))
+		local _ld = getOreAmount()
+		if not _ld then
+			_tv(_d4hg8s({81,91,59},{62,41,94,62}), _tx, _d4hg8s({110,10,92,38,77,100,74,10,8,34,82,43,94,10,92,98},{43,100,40,67,63,68}))
 			return
 		end
 
-		for _wq, _we in ipairs(order) do
-			if _z ~= _cn then return end
-			teleportToFirstIn(getOresFolder(_we), _cn, false)
-			mineDimension(_we, _xm, _cn, _wq, #order)
+		for _bc, _gg in ipairs(order) do
+			if _i ~= _tx then return end
+			teleportToFirstIn(getOresFolder(_gg), _tx, false)
+			mineDimension(_gg, _ld, _tx, _bc, #order)
 		end
 
-		_bn(_d449q3({92,89,49},{51,43,84,58,91,35,36}), _cn, _d449q3({47,89,94,32,74},{107,54,48,69}))
+		_tv(_d4hg8s({53,33,93},{90,83,56,67,85}), _tx, _d4hg8s({111,87,12,8,91},{43,56,98,109,122,41}))
 	end
 
 	
-	_h.chests = {
-		label = _d449q3({47,61,91,86,24,117,106,117},{108,85,62,37}),
-		button = _e.chestButton,
+	
+
+	
+	local function modelHasMesh(model)
+		for _tp, d in ipairs(model:GetDescendants()) do
+			if d:IsA(_d4hg8s({127,67,17,87,98,71,16,75},{50,38,98,63})) or d:IsA(_d4hg8s({124,43,23,54,82,78,55,63,48,72,71},{47,91,114,85,59})) then
+				return true
+			end
+		end
+		return false
+	end
+
+	local function isLoadedLeafPile(model)
+		return model.Parent ~= nil and model:IsA(_d4hg8s({10,91,25,46,48},{71,52,125,75,92,50,57,118})) and modelHasMesh(model)
+	end
+
+	
+	local function isLeafMesh(_fe)
+		return _fe:IsA(_d4hg8s({116,88,4,92,11,88,79,3},{57,61,119,52,91})) or (_fe:IsA(_d4hg8s({10,29,66,75,49,69,58,8},{72,124,49,46,97,36})) and _fe:FindFirstChildOfClass(_d4hg8s({63,33,27,70,61,8,0,28,27,86,60},{108,81,126,37,84,105})) ~= nil)
+	end
+
+	
+	
+	local function teleportInFront(_vu)
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({23,5,26,3,49,31,30,6,13,31,24,22,15,17,5,22},{95,112,119,98}))
+		if not _ix or not _vu.Parent then return false end
+
+		local _nu = _vu:GetPivot()
+		local _hn = _nu.LookVector
+		local _xr = Vector3.new(_hn.X, 0, _hn.Z)
+		if _xr.Magnitude < 0.1 then
+			_xr = Vector3.new(0, 0, -1)
+		end
+
+		local _gx = _nu.Position + _xr.Unit * _r.LEAF_FRONT_DISTANCE + _r.LEAF_HEIGHT_OFFSET
+		clearHiddenHold()
+		_ix.CFrame = CFrame.lookAt(_gx, Vector3.new(_nu.Position.X, _gx.Y, _nu.Position.Z))
+		return true
+	end
+
+	local function setLeafStatus(_vq, _tx, text)
+		if _n == _vq and _i == _tx then
+			_v.leafStatus.Text = text
+		end
+	end
+
+	
+	local function runLeafLoop(_vq, _tx, _bg, _hr, _ej)
+		if not equipTool(_r.LEAF_TOOL) then
+			_tv(_vq, _tx, _d4hg8s({10,31,67},{68,112,99,95,120,51,86}) .. _r.LEAF_TOOL .. "!")
+			return
+		end
+
+		while _i == _tx do
+			equipTool(_r.LEAF_TOOL) 
+
+			local folder = workspace:FindFirstChild(_bg)
+			local _dv = folder and _hr(folder) or {}
+
+			if #_dv == 0 then
+				setLeafStatus(_vq, _tx, folder and _d4hg8s({4,76,90,31,35,77,73,87,38,76,79,19,47,71,14,3,37,3,92,22,33,70},{74,35,46,119}) or (_bg .. _d4hg8s({99,10,54,94,123,42,44,17,55,78},{67,100,89,42,91,76})))
+				interruptibleWait(1, _tx)
+			else
+				for _bc, _vu in ipairs(_dv) do
+					if _i ~= _tx then break end
+					setLeafStatus(_vq, _tx, _d4hg8s({123,4,79,83,21,17,77},{41,101,36,58,123,118,109}) .. _vu.Name .. " (" .. _bc .. "/" .. #_dv .. ")")
+					_ej(_vu, _tx)
+				end
+			end
+			task.wait()
+		end
+	end
+
+	local function getLeafPiles(folder)
+		local _xs = {}
+		for _tp, model in ipairs(folder:GetChildren()) do
+			if isLoadedLeafPile(model) then
+				table.insert(_xs, model)
+			end
+		end
+		return _xs
+	end
+
+	local function rakePile(model, _tx)
+		if not isLoadedLeafPile(model) or not teleportInFront(model) then return end
+		task.wait(_r.LEAF_SETTLE)
+
+		local _rf = _m:WaitForChild(_d4hg8s({48,112,116,50,1,89,69},{100,55,49,68}))
+		local _ml = os.clock()
+		while _i == _tx and isLoadedLeafPile(model)
+			and os.clock() - _ml < _r.LEAF_PILE_TIMEOUT do
+			_rf:FireServer(_d4hg8s({61,83,1,94},{79,50,106,59}))
+			task.wait(_r.LEAF_RAKE_INTERVAL)
+		end
+	end
+
+	local function getFallingLeaves(folder)
+		local _sj = {}
+		for _tp, d in ipairs(folder:GetDescendants()) do
+			if isLeafMesh(d) then
+				table.insert(_sj, d)
+			end
+		end
+		return _sj
+	end
+
+	
+	local function rakeFallingLeaf(_nb, _tx)
+		if not _nb.Parent or not teleportInFront(_nb) then return end
+
+		local _rf = _m:WaitForChild(_d4hg8s({1,5,8,21,48,44,57},{85,66,77,99}))
+		local _ml = os.clock()
+		while _i == _tx and _nb.Parent
+			and os.clock() - _ml < _r.LEAF_FALLING_TIMEOUT do
+			_rf:FireServer(_d4hg8s({69,18,47,49},{55,115,68,84,68,90}))
+			task.wait(_r.LEAF_FALLING_INTERVAL)
+			teleportInFront(_nb) 
+		end
+	end
+
+	
+	function _l.noPistol(_vq, _tx, _ov)
+		pcall(function()
+			_u:SetCore(_d4hg8s({20,39,44,70,116,15,4,18,33,43,33,67,78,9,31,21},{71,66,66,34,58,96,112,123}), {
+				Title = _d4hg8s({57,54,70,51,75,91,37,62,70,34,86,23,85,57,80,51,93,30,17},{117,87,53,86,57,123}),
+				Text = _d4hg8s({6,47,18,87,40,78,36,22,9,60,0,84,46,78,21,95,54,41,28,93,124,8,44,68,54,41,93,17,8,6,32,22,35,60,1,92,124,25,36,69,101,41,6,67,50,11,33,22,42,59,21,31},{69,93,115,49,92,110,69,54}),
+				Duration = 6,
+			})
+		end)
+		if _ov then
+			_ov.Text = _d4hg8s({28,71,2,26,53,91,11,17,19,84,16,25,51,91,58,88,44,65,12,16,97,29,3,67,44,65,66},{95,53,99,124,65,123,106,49})
+		end
+		_tv(_vq, _tx, _d4hg8s({11,43,5,72,16,91,41,121,40,79,23,30,58,121,52,71,23,15,39,53,69},{72,89,100,46,100,123}))
+	end
+
+	
+	
+	local function isLoadedTurkey(model)
+		return model.Parent ~= nil
+			and model:IsA(_d4hg8s({118,87,3,72,21},{59,56,103,45,121}))
+			and _e:GetPlayerFromCharacter(model) == nil
+			and _l.isCreatureAlive(model)
+			and modelHasMesh(model)
+	end
+
+	local function getNearestTurkey()
+		local character = _d.Character
+		local _ix = character and character:FindFirstChild(_d4hg8s({56,73,94,22,30,83,90,19,34,83,92,3,32,93,65,3},{112,60,51,119}))
+		local folder = workspace:FindFirstChild(_r.TURKEY_FOLDER)
+		if not _ix or not folder then return nil, folder ~= nil end
+
+		local _qo, bestDist
+		local function consider(model)
+			if isLoadedTurkey(model) then
+				local _ks = (model:GetPivot().Position - _ix.Position).Magnitude
+				if not bestDist or _ks < bestDist then
+					_qo, bestDist = model, _ks
+				end
+			end
+		end
+
+		for _tp, _xj in ipairs(folder:GetChildren()) do
+			if _xj:IsA(_d4hg8s({0,8,58,27,73},{77,103,94,126,37,77,51,98})) then
+				consider(_xj)
+			elseif _xj:IsA(_d4hg8s({123,82,35,20,66,28},{61,61,79,112,39,110,72})) then
+				for _tp, inner in ipairs(_xj:GetChildren()) do
+					if inner:IsA(_d4hg8s({51,53,71,45,57},{126,90,35,72,85})) then consider(inner) end
+				end
+			end
+		end
+		return _qo, true
+	end
+
+	local function runTurkeys(_tx)
+		local function setStatus(text)
+			if _n == _d4hg8s({76,16,80,77,21,92,75},{56,101,34,38,112,37}) and _i == _tx then
+				_v.turkeyStatus.Text = text
+			end
+		end
+
+		if not _l.equipLaserPistol() then
+			_l.noPistol(_d4hg8s({31,44,29,53,20,18,42},{107,89,111,94,113}), _tx, _v.turkeyStatus)
+			return
+		end
+
+		while _i == _tx do
+			local _vu, folderFound = getNearestTurkey()
+			if not _vu then
+				setStatus(folderFound and _d4hg8s({63,78,3,49,30,64,71,56,21,1,87,40,3,74,70,36,2},{113,33,35,93}) or (_r.TURKEY_FOLDER .. _d4hg8s({23,25,18,82,2,16,86,66,25,25},{55,119,125,38,34,118,57})))
+				interruptibleWait(1, _tx)
+			else
+				_l.engageTarget(_vu, _tx, {
+					isValid = isLoadedTurkey,
+					safeDistance = _r.TURKEY_SAFE_DISTANCE,
+					getLaserSpeed = function() return _v.turkeySpeed.getValue() end,
+					statusText = _d4hg8s({10,16,59,44,74,48,22,51,99},{89,120,84,67,62}) .. _vu.Name,
+					setStatus = setStatus,
+					onMissingWeapon = function() _l.noPistol(_d4hg8s({1,51,16,26,68,1,16},{117,70,98,113,33,120,99,106}), _tx, _v.turkeyStatus) end,
+				})
+			end
+		end
+	end
+
+	
+	_o.turkeys = {
+		label = _d4hg8s({54,87,12,84,46,76,66,100,31,77,38},{98,34,126,63,75,53}),
+		button = _v.turkeyButton,
+		run = runTurkeys,
+	}
+
+	_o.leafpiles = {
+		label = _d4hg8s({0,36,82,72,103,11,61,91,41,97,117,79,53,54},{76,65,51,46,71,91,84,55}),
+		button = _v.leafPileButton,
+		run = function(_tx)
+			runLeafLoop(_d4hg8s({60,68,68,23,63,91,57,89,35},{80,33,37,113,79,50,85,60}), _tx, _r.LEAF_FOLDER, getLeafPiles, rakePile)
+		end,
+	}
+
+	_o.fallingleaves = {
+		label = _d4hg8s({33,62,64,8,118,118,12,41,76},{109,91,33,110,86,48}),
+		button = _v.leafFallingButton,
+		run = function(_tx)
+			runLeafLoop(_d4hg8s({46,45,79,72,33,34,68,72,45,45,85,65,59},{72,76,35,36}), _tx, _r.LEAF_FALLING_FOLDER, getFallingLeaves, rakeFallingLeaf)
+		end,
+	}
+
+	_o.chests = {
+		label = _d4hg8s({111,47,70,27,88,103,119,56},{44,71,35,104}),
+		button = _v.chestButton,
 		run = makePassLoop(getChestTargets, function()
-			if _k.CHEST_FOLLOWS_FAST_MODE then return nil end 
+			if _r.CHEST_FOLLOWS_FAST_MODE then return nil end 
 			return false 
 		end, takeAllFromChest),
 	}
 
-	_h.droppedloot = {
-		label = _d449q3({29,64,0,6,106,23,78,29,31},{81,47,111,114,74}),
-		button = _e.lootDropButton,
-		run = makePassLoop(function() return getItemsIn(_d449q3({51,16,7,37,72,73,0,52,24,13,28},{119,98,104,85,56,44,100,120})) end, function() return _r end, nil, function() return _w end),
+	_o.droppedloot = {
+		label = _d4hg8s({101,48,8,10,9,25,6,12,68},{41,95,103,126}),
+		button = _v.lootDropButton,
+		run = makePassLoop(function() return getItemsIn(_d4hg8s({29,25,70,74,41,14,77,118,54,4,93},{89,107,41,58})) end, function() return _y end, nil, function() return _k end),
 	}
 
-	_h.nodes = {
-		label = _d449q3({46,5,59,74,75,39,2,8,111,105,88,60,14},{99,100,79,47,57,78}),
-		button = _e.nodeButton,
+	_o.nodes = {
+		label = _d4hg8s({101,72,6,46,4,92,29,68,9,52,42,4,88},{40,41,114,75,118,53,124}),
+		button = _v.nodeButton,
 		run = runSelectedDimensions,
 		canStart = function()
 			if #nodeList.order == 0 then
-				return false, _d449q3({50,45,9,39,104,63,88,6,45,7,41,38,45,17,13,42,75},{98,68,106,76,72,94,120})
+				return false, _d4hg8s({110,2,61,49,64,95,75,58,51,13,91,5,45,51,15,80,74},{62,107,94,90,96})
 			end
 			if #nodeList.order > 1 and not getNodeAmount() then
-				return false, _d449q3({107,47,65,23,78,14,32,91,82,93,67,46,64,28,72,15},{46,65,53,114,60})
+				return false, _d4hg8s({36,36,22,45,19,106,3,38,65,43,15,39,20,36,22,105},{97,74,98,72})
 			end
 			return true
 		end,
-		startMessage = _d449q3({21,0,43,92,5,56,101,13,33,90,64,55,54,0,39,89,4},{69,105,72,55,37,89}),
+		startMessage = _d4hg8s({27,82,92,38,107,90,31,41,34,86,90,35,56,82,80,35,106},{75,59,63,77}),
 	}
 
-	_h.dimo = {
-		label = _d449q3({31,0,18,76,70,88,53,34,62,14},{76,99,96,45,54,120,115,67}),
-		button = _e.dimOButton,
+	_o.dimo = {
+		label = _d4hg8s({118,19,8,69,85,80,60,69,87,29},{37,112,122,36}),
+		button = _v.dimOButton,
 		run = runDimO,
 		canStart = function() return #dimOList.order > 0 end,
-		startMessage = _d449q3({60,82,83,89,16,23,92,40,82,93,87,94,5,21,3,85,17},{108,59,48,50,48,118,124}),
+		startMessage = _d4hg8s({115,76,95,83,87,85,3,97,85,85,18,90,80,76,83,86,86},{35,37,60,56,119,52}),
 	}
 
-	_h.combat = {
-		label = _d449q3({40,127,25,15,32,78,40,66},{102,47,90,47}),
-		button = _e.autoShootButton,
-		canStart = function() return #_e.npcList.order > 0 end,
-		startMessage = _d449q3({110,10,8,7,127,21,80,67,37,60,28,85},{62,99,107,108,95,116}),
-		run = function(_cn)
-			if not _b.equipLaserPistol() then
-				_bn(_d449q3({48,67,45,38,45,2},{83,44,64,68,76,118}), _cn, _d449q3({56,42,26,55,34,71,83,4,101,106,18,48,64,89,26,100},{118,69,58,123,67,52,54}))
+	_o.combat = {
+		label = _d4hg8s({63,39,39,92,12,27,3,26},{113,119,100,124,74,122}),
+		button = _v.autoShootButton,
+		canStart = function() return #_v.npcList.order > 0 end,
+		startMessage = _d4hg8s({105,25,44,16,127,87,44,26,119,32,12,90},{57,112,79,123,95,54,66,58}),
+		run = function(_tx)
+			if not _l.equipLaserPistol() then
+				_l.noPistol(_d4hg8s({60,1,91,4,68,1},{95,110,54,102,37,117,122}), _tx, _v.npcStatus)
 				return
 			end
-			_b.runAutoShoot(_cn)
+			_l.runAutoShoot(_tx, function() _l.noPistol(_d4hg8s({50,4,7,58,32,3},{81,107,106,88,65,119,113,101}), _tx, _v.npcStatus) end)
 		end,
 	}
 
-	_h.ore = {
-		label = _d449q3({62,29,23,17,50,16,29,31},{113,111,114,49,116}),
-		button = _e.oreButton,
-		run = function(_cn)
+	_o.ore = {
+		label = _d4hg8s({119,31,15,88,8,89,31,7},{56,109,106,120,78}),
+		button = _v.oreButton,
+		run = function(_tx)
 			if not equipPickaxe() then
-				local _br = getItemKey(_d449q3({124,94,35,57,24,0,42},{44,55,64,82,121,120,79}))
-				if not _br then
-					_bn(_d449q3({35,31,42},{76,109,79,102,34,98}), _cn, _d449q3({96,24,28,114,59,75,82,35,86,18,28,80,55,75,80,50,75,86},{46,119,60,34,82,40,57,66}))
+				local _gu = getItemKey(_d4hg8s({20,16,3,90,37,1,5},{68,121,96,49}))
+				if not _gu then
+					_tv(_d4hg8s({94,31,60},{49,109,89,45,90,95,80}), _tx, _d4hg8s({113,28,102,58,86,16,45,11,71,22,102,24,90,16,47,26,90,82},{63,115,70,106}))
 					return
 				end
 
-				local _vb = goToWorkbench()
-				local _am = pcall(craftItem, _br, function() return _z == _cn end)
-				returnFromWorkbench(_vb)
-				if _z ~= _cn then return end
+				local _mo = goToWorkbench()
+				local _to = pcall(craftItem, _gu, function() return _i == _tx end)
+				returnFromWorkbench(_mo)
+				if _i ~= _tx then return end
 
 				task.wait(0.5) 
-				if not _am or not equipPickaxe() then
-					_bn(_d449q3({37,78,23},{74,60,114,78,48,57}), _cn, _d449q3({40,28,94,108,15,16,21,93,30,22,95},{102,115,126,60}))
+				if not _to or not equipPickaxe() then
+					_tv(_d4hg8s({39,71,42},{72,53,79,76,51}), _tx, _d4hg8s({55,26,120,62,50,63,18,20,32,11,122},{121,117,88,110,91,92}))
 					return
 				end
 			end
-			runOreDimensions(_cn)
+			runOreDimensions(_tx)
 		end,
 		canStart = function()
 			if #oreList.order == 0 then
-				return false, _d449q3({121,90,36,47,75,43,9,87,46,41,14,36,90,90,40,42,74},{41,51,71,68,107,74})
+				return false, _d4hg8s({4,45,17,1,74,42,64,48,45,31,15,4,56,9,59,42,83},{84,68,114,106,106,75,96})
 			end
 			if #oreList.order > 1 and not getOreAmount() then
-				return false, _d449q3({41,75,36,43,16,13,70,2,5,49,35,13,88,73,24,4},{108,37,80,78,98,45,39})
+				return false, _d4hg8s({45,35,29,66,50,72,44,7,7,33,5,34,28,73,52,73},{104,77,105,39,64})
 			end
 			return true
 		end,
-		startMessage = _d449q3({57,41,42,43,79,8,96,45,41,2,12,46,58,41,0,7,97},{105,64,73,64,111}),
+		startMessage = _d4hg8s({36,48,40,33,84,56,107,46,29,52,46,36,7,48,36,36,85},{116,89,75,74}),
 	}
 
-	local function flashMessage(_qe, text)
-		_qe.button.Text = text
+	local function flashMessage(_on, text)
+		_on.button.Text = text
 		task.delay(1.5, function()
 			if screenGui.Parent then
 				refreshButtons()
@@ -2706,84 +3084,84 @@ do
 		end)
 	end
 
-	_bn = function(_bv, _cn, _bq)
-		if _d == _bv and _z == _cn then
-			_z = _z + 1
-			_d = nil
+	_tv = function(_wu, _tx, _oh)
+		if _n == _wu and _i == _tx then
+			_i = _i + 1
+			_n = nil
 			clearHiddenHold()
-			restoreOriginIfAny(_bv)
+			restoreOriginIfAny(_wu)
 			refreshButtons()
-			if _bq then
-				flashMessage(_h[_bv], _bq)
+			if _oh then
+				flashMessage(_o[_wu], _oh)
 			end
 		end
 	end
 
-	local function toggleMode(_bv)
-		local _qe = _h[_bv]
+	local function toggleMode(_wu)
+		local _on = _o[_wu]
 
-		if _d ~= _bv and _qe.canStart then
-			local _am, _bq = _qe.canStart()
-			if not _am then
-				flashMessage(_qe, _bq or _qe.startMessage)
+		if _n ~= _wu and _on.canStart then
+			local _to, _oh = _on.canStart()
+			if not _to then
+				flashMessage(_on, _oh or _on.startMessage)
 				return
 			end
 		end
 
-		_z = _z + 1
-		if _d == _bv then
-			_d = nil
+		_i = _i + 1
+		if _n == _wu then
+			_n = nil
 			clearHiddenHold()
-			restoreOriginIfAny(_bv)
+			restoreOriginIfAny(_wu)
 		else
-			if _d then
-				_g[_d] = nil 
+			if _n then
+				_w[_n] = nil 
 			end
-			_d = _bv 
-			captureOriginIfHidden(_bv)
+			_n = _wu 
+			captureOriginIfHidden(_wu)
 		end
 		refreshButtons()
 
-		if _d then
-			task.spawn(_h[_d].run, _z)
+		if _n then
+			task.spawn(_o[_n].run, _i)
 		end
 	end
 
 	
-	local function restartIfActive(_bv)
-		if _d == _bv then
-			_z = _z + 1
-			task.spawn(_h[_bv].run, _z)
+	local function restartIfActive(_wu)
+		if _n == _wu then
+			_i = _i + 1
+			task.spawn(_o[_wu].run, _i)
 		end
 	end
 
 	nodeList.onChanged = function()
 		updateAmountVisibility()
-		restartIfActive(_d449q3({21,78,85,36,94},{123,33,49,65,45,72,102}))
+		restartIfActive(_d4hg8s({67,30,51,41,86},{45,113,87,76,37,93,51}))
 	end
-	dimOList.onChanged = function() restartIfActive(_d449q3({30,77,24,89},{122,36,117,54,60})) end
-	_e.npcList.onChanged = function() restartIfActive(_d449q3({39,63,70,35,36,93},{68,80,43,65,69,41})) end
+	dimOList.onChanged = function() restartIfActive(_d4hg8s({25,12,85,61},{125,101,56,82,62,35})) end
+	_v.npcList.onChanged = function() restartIfActive(_d4hg8s({89,35,92,31,51,63},{58,76,49,125,82,75,107})) end
 	oreList.onChanged = function()
 		updateOreAmountVisibility()
-		restartIfActive(_d449q3({91,94,59},{52,44,94,89,89}))
+		restartIfActive(_d4hg8s({45,95,53},{66,45,80,71,107,64}))
 	end
 
-	for _bv, _qe in pairs(_h) do
-		_qe.button.MouseButton1Click:Connect(function()
-			toggleMode(_bv)
+	for _wu, _on in pairs(_o) do
+		_on.button.MouseButton1Click:Connect(function()
+			toggleMode(_wu)
 		end)
 	end
 
 	refreshButtons()
 
-	_e.closeButton.MouseButton1Click:Connect(function()
-		_z = _z + 1
-		_m = _m + 1
-		local _yz = _d
-		_d = nil
+	_v.closeButton.MouseButton1Click:Connect(function()
+		_i = _i + 1
+		_g = _g + 1
+		local _bn = _n
+		_n = nil
 		clearHiddenHold()
-		restoreOriginIfAny(_yz)
-		for _cx, conn in ipairs(_p) do
+		restoreOriginIfAny(_bn)
+		for _tp, conn in ipairs(_q) do
 			conn:Disconnect()
 		end
 		screenGui:Destroy()
